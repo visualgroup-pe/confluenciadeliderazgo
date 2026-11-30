@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confluencia de Liderazgo · Comunidad de líderes en la Selva Central del Perú</title>
+  <meta name="description" content="Confluencia de Liderazgo es la comunidad que encabeza Yuriko Rivas en la Selva Central del Perú: mentoría, formación y comunidad para crecer juntos en Pichanaki, La Merced, San Ramón, Satipo y Pangoa.">
+  <meta name="theme-color" content="#0B5961">
+
+  <!-- Open Graph / redes sociales.
+       PENDIENTE: cuando haya dominio, cambiar las rutas relativas por URLs absolutas (https://dominio/...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Confluencia de Liderazgo">
+  <meta property="og:title" content="Confluencia de Liderazgo · Donde los líderes se encuentran para crecer juntos">
+  <meta property="og:description" content="Comunidad de liderazgo en la Selva Central del Perú. Mentoría, formación, comunidad y bienestar.">
+  <meta property="og:image" content="assets/img/og/og-pichanaki.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vista panorámica de Pichanaki, en la Selva Central del Perú">
+  <!-- <meta property="og:url" content="https://DOMINIO-PENDIENTE/"> -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (derivado del emblema del logo) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logos/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/logos/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/logos/favicon-180.png">
+
+  <!-- Tipografías: Playfair Display (titulares) + Montserrat (texto, la misma familia visual del logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+
+  <!-- Primera foto del carrusel con prioridad -->
+  <link rel="preload" as="image" type="image/webp"
+        imagesrcset="assets/img/ciudades/web/pichanaki-960.webp 960w, assets/img/ciudades/web/pichanaki-1920.webp 1920w"
+        imagesizes="100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- =========================================================
+     SPRITE DE ÍCONOS SVG (propios, sin librerías)
+     Se usan con <svg><use href="#i-nombre"/></svg>
+     ========================================================= -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-flecha-izq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flecha-der" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pausa" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flecha-larga" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></symbol>
+  <symbol id="i-correo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6" stroke-linecap="round"/></g></symbol>
+  <symbol id="i-ubicacion" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3h-3v12.3a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.6a5.8 5.8 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4v-3A4.3 4.3 0 0 1 16.6 3z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+  <symbol id="i-comillas" viewBox="0 0 48 48"><path fill="currentColor" d="M20 12C11 15 6 21.5 6 30a7 7 0 1 0 7-7c-.6 0-1.2 0-1.7.2C12.4 18.8 15.8 16 21.4 14.6zm22 0c-9 3-14 9.5-14 18a7 7 0 1 0 7-7c-.6 0-1.2 0-1.7.2.9-4.4 4.3-7.2 9.9-8.6z"/></symbol>
+  <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z M11.5 13.5L20 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-ampliar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 8v5M8 10.5h5"/></g></symbol>
+
+  <!-- Íconos de pilares (trazo propio, 48×48) -->
+  <symbol id="i-mentoria" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="13" r="5.5"/><path d="M5 38v-6a10 10 0 0 1 20 0v6"/><circle cx="34" cy="20" r="4"/><path d="M27 38v-4a7 7 0 0 1 14 0v4"/><path d="M22 7c6-2 13 0 16 5" stroke-dasharray="0 0"/><path d="M38.5 7.5l-.5 4.6-4.5-.6"/></g></symbol>
+  <symbol id="i-formacion" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 15c-5-3.5-11-4-18-3v24c7-1 13-.5 18 3 5-3.5 11-4 18-3V12c-7-1-13-.5-18 3z"/><path d="M24 15v24"/><path d="M24 15c0-5 2.5-8.5 7-10-.2 4.8-2.6 8-7 10z"/></g></symbol>
+  <symbol id="i-comunidad" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 10c8 0 12 6 19 14"/><path d="M43 10c-8 0-12 6-19 14"/><path d="M24 4v20"/><path d="M24 24c0 7-4 11-4 18M24 24c0 7 4 11 4 18"/><circle cx="24" cy="24" r="3" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-bienestar" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38C8 22 18 9 40 8c1 20-10 31-26 30"/><path d="M10 38c6-10 13-16 22-21"/><circle cx="38" cy="36" r="2" fill="currentColor" stroke="none"/><path d="M38 28v2M38 42v2M30 36h2M44 36h2"/></g></symbol>
+</svg>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- =========================================================
+     HEADER FIJO
+     Transparente sobre el carrusel; sólido al hacer scroll (clase .is-solid)
+     ========================================================= -->
+<header class="header" id="header">
+  <div class="header__inner container">
+    <a class="header__brand" href="#inicio" aria-label="Confluencia de Liderazgo, ir al inicio">
+      <!-- Versión blanca (sobre el carrusel) y a color (header sólido) -->
+      <img class="header__logo header__logo--claro" src="assets/img/logos/logo-confluencia-blanco-480.webp" srcset="assets/img/logos/logo-confluencia-blanco-480.webp 480w, assets/img/logos/logo-confluencia-blanco-960.webp 960w" sizes="190px" width="480" height="162" alt="Confluencia de Liderazgo">
+      <img class="header__logo header__logo--color" src="assets/img/logos/logo-confluencia-480.webp" srcset="assets/img/logos/logo-confluencia-480.webp 480w, assets/img/logos/logo-confluencia-960.webp 960w" sizes="190px" width="480" height="162" alt="" aria-hidden="true">
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="visually-hidden">Abrir menú</span>
+    </button>
+
+    <nav class="nav" id="menu-principal" aria-label="Menú principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#inicio">Inicio</a></li>
+        <li><a class="nav__link" href="#por-que">Por qué Confluencia</a></li>
+        <li><a class="nav__link" href="#historia">Nuestra historia</a></li>
+        <li><a class="nav__link" href="#se-parte">Sé parte</a></li>
+        <li><a class="nav__link" href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm nav__cta" href="#se-parte">Quiero ser parte</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- =========================================================
+     1. INICIO
+     ========================================================= -->
+<section id="inicio" class="inicio" aria-labelledby="titulo-hero">
+
+  <!-- ---------- Carrusel de ciudades (hero) ----------
+       Para agregar/cambiar una ciudad: duplica un bloque .slide, cambia
+       las rutas de la foto, el alt, el nombre y la frase. El JS genera
+       solo los indicadores (dots) a partir de data-ciudad.
+       --pos = encuadre de la foto (object-position) -->
+  <div class="hero" id="carrusel" aria-roledescription="carrusel" aria-label="Ciudades de la Selva Central">
+
+    <div class="hero__slides" id="carrusel-slides" aria-live="off">
+
+      <!-- Slide 1 · Pichanaki -->
+      <div class="slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 5: Pichanaki" data-ciudad="Pichanaki" style="--pos: 50% 60%">
+        <picture class="slide__media">
+          <img src="assets/img/ciudades/web/pichanaki-1920.webp"
+               srcset="assets/img/ciudades/web/pichanaki-960.webp 960w, assets/img/ciudades/web/pichanaki-1920.webp 1920w"
+               sizes="100vw" width="1920" height="844" fetchpriority="high" decoding="async"
+               alt="Vista panorámica de Pichanaki junto al río Perené, rodeada de cerros verdes">
+        </picture>
+        <div class="slide__caption">
+          <p class="slide__region">Junín · Selva Central</p>
+          <p class="slide__ciudad">Pichanaki</p>
+          <!-- BRIEF (sin número): frase de la ciudad -->
+          <p class="slide__frase" data-brief="hero-frase-pichanaki">Donde el Perené nos recuerda que juntos llegamos más lejos.</p>
+        </div>
+      </div>
+
+      <!-- Slide 2 · La Merced (foto de baja resolución: reemplazar) -->
+      <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 5: La Merced" data-ciudad="La Merced" style="--pos: 35% 55%">
+        <picture class="slide__media">
+          <img data-src="assets/img/ciudades/web/la-merced-1920.webp"
+               data-srcset="assets/img/ciudades/web/la-merced-960.webp 960w, assets/img/ciudades/web/la-merced-1920.webp 1920w"
+               sizes="100vw" width="1920" height="1440" decoding="async"
+               alt="Iglesia de torre amarilla de La Merced entre palmeras, árboles en flor y cerros">
+        </picture>
+        <div class="slide__caption">
+          <p class="slide__region">Junín · Selva Central</p>
+          <p class="slide__ciudad">La Merced</p>
+          <p class="slide__frase" data-brief="hero-frase-la-merced">Capital de Chanchamayo, punto de encuentro de nuestra comunidad.</p>
+        </div>
+      </div>
+
+      <!-- Slide 3 · San Ramón -->
+      <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 5: San Ramón" data-ciudad="San Ramón" style="--pos: 40% 50%">
+        <picture class="slide__media">
+          <img data-src="assets/img/ciudades/web/san-ramon-1920.webp"
+               data-srcset="assets/img/ciudades/web/san-ramon-960.webp 960w, assets/img/ciudades/web/san-ramon-1920.webp 1920w"
+               sizes="100vw" width="1920" height="1272" decoding="async"
+               alt="Monumento de la avioneta naranja en la plaza de San Ramón, bajo un cielo azul">
+        </picture>
+        <div class="slide__caption">
+          <p class="slide__region">Junín · Selva Central</p>
+          <p class="slide__ciudad">San Ramón</p>
+          <p class="slide__frase" data-brief="hero-frase-san-ramon">La puerta de la selva, donde cada sueño toma vuelo.</p>
+        </div>
+      </div>
+
+      <!-- Slide 4 · Satipo (PLACEHOLDER: falta foto) -->
+      <div class="slide slide--placeholder" role="group" aria-roledescription="diapositiva" aria-label="4 de 5: Satipo" data-ciudad="Satipo">
+        <div class="slide__media slide__media--placeholder" aria-hidden="true">
+          <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+            <g fill="none" stroke="#fff" stroke-linecap="round">
+              <path d="M-50 640C250 560 420 720 700 610S1150 420 1650 480" stroke-width="70" opacity=".07"/>
+              <path d="M-50 760C300 700 480 820 760 700S1180 560 1650 600" stroke-width="40" opacity=".08"/>
+              <path d="M-50 520C260 470 460 560 720 500S1160 330 1650 360" stroke-width="3" opacity=".25"/>
+            </g>
+          </svg>
+          <span class="slide__marca-agua">Satipo</span>
+        </div>
+        <div class="slide__caption">
+          <p class="slide__region">Junín · Selva Central</p>
+          <p class="slide__ciudad">Satipo</p>
+          <p class="slide__frase" data-brief="hero-frase-satipo">Tierra de ríos y café, donde nuestra red sigue creciendo.</p>
+        </div>
+      </div>
+
+      <!-- Slide 5 · Pangoa -->
+      <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 5: Pangoa" data-ciudad="Pangoa" style="--pos: 62% 50%">
+        <picture class="slide__media">
+          <img data-src="assets/img/ciudades/web/pangoa-1920.webp"
+               data-srcset="assets/img/ciudades/web/pangoa-960.webp 960w, assets/img/ciudades/web/pangoa-1920.webp 1920w"
+               sizes="100vw" width="1920" height="1280" decoding="async"
+               alt="Catarata de aguas blancas sobre roca oscura en medio de la selva de Pangoa">
+        </picture>
+        <div class="slide__caption">
+          <p class="slide__region">Junín · Selva Central</p>
+          <p class="slide__ciudad">Pangoa</p>
+          <p class="slide__frase" data-brief="hero-frase-pangoa">Como sus cataratas, la fuerza nace de muchas corrientes.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Capa fija sobre todas las slides: titular + CTA -->
+    <div class="hero__inner container">
+      <p class="hero__eyebrow">Confluencia de Liderazgo · Selva Central del Perú</p>
+      <!-- BRIEF (sin número): titular principal -->
+      <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular">Donde los líderes se encuentran para <em>crecer juntos</em></h1>
+      <div class="hero__ctas">
+        <a class="btn btn--primary btn--lg" href="#se-parte">Quiero ser parte</a>
+        <a class="btn btn--ghost btn--lg" href="#historia">Conoce nuestra historia</a>
+      </div>
+    </div>
+
+    <!-- Controles: el JS los activa (sin JS quedan ocultos) -->
+    <div class="hero__controles" hidden>
+      <div class="hero__progreso" aria-hidden="true"><span class="hero__progreso-barra"></span></div>
+      <div class="container hero__controles-inner">
+        <button class="hero__btn hero__btn--pausa" type="button" aria-label="Pausar carrusel">
+          <svg class="icon-pausa" aria-hidden="true"><use href="#i-pausa"/></svg>
+          <svg class="icon-play" aria-hidden="true"><use href="#i-play"/></svg>
+        </button>
+        <div class="hero__dots" role="group" aria-label="Elegir ciudad"></div>
+        <div class="hero__flechas">
+          <button class="hero__btn hero__btn--prev" type="button" aria-label="Ciudad anterior"><svg aria-hidden="true"><use href="#i-flecha-izq"/></svg></button>
+          <button class="hero__btn hero__btn--next" type="button" aria-label="Ciudad siguiente"><svg aria-hidden="true"><use href="#i-flecha-der"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="visually-hidden" id="carrusel-anuncio" aria-live="polite" aria-atomic="true"></p>
+  </div>
+
+  <!-- ---------- Introducción ---------- -->
+  <div class="intro section">
+    <!-- Onda: dos corrientes que se unen -->
+    <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70C220 20 420 110 720 70S1200 10 1440 50V120H0z" fill="currentColor" opacity=".45"/>
+      <path d="M0 90C260 50 480 120 760 85S1220 40 1440 75V120H0z" fill="currentColor"/>
+    </svg>
+    <div class="container intro__grid">
+      <div class="intro__texto" data-reveal>
+        <p class="eyebrow">Qué es Confluencia</p>
+        <h2 class="titulo-seccion">Como los ríos de la selva, <em>juntos somos más</em></h2>
+      </div>
+      <div class="intro__cuerpo" data-reveal>
+        <!-- BRIEF 2.1 -->
+        <p class="lead" data-brief="2.1">Confluencia de Liderazgo es una comunidad de personas de la Selva Central que se reúnen para aprender, emprender y crecer juntas. Así como el Chanchamayo y el Paucartambo se unen para formar el Perené, aquí cada historia suma a una corriente más grande.</p>
+        <p data-brief="2.1">Te acompañamos con mentoría cercana, formación práctica y una red de líderes que comparten lo que saben. Avanzas a tu ritmo, pero nunca solo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- Cifras animadas ---------- -->
+  <div class="cifras" aria-label="Confluencia en cifras">
+    <div class="container">
+      <ul class="cifras__lista">
+        <!-- BRIEF 1.3 --> <li class="cifra" data-reveal><span class="cifra__num"><span data-contador="8" data-brief="1.3">8</span></span><span class="cifra__label">años de trayectoria</span></li>
+        <!-- BRIEF 1.4 --> <li class="cifra" data-reveal><span class="cifra__num"><span data-contador="10" data-brief="1.4">10</span></span><span class="cifra__label">ciudades</span></li>
+        <!-- BRIEF 1.5 --> <li class="cifra" data-reveal><span class="cifra__num">+<span data-contador="500" data-brief="1.5">500</span></span><span class="cifra__label">miembros</span></li>
+        <!-- BRIEF 3.4 --> <li class="cifra" data-reveal><span class="cifra__num">+<span data-contador="120" data-brief="3.4">120</span></span><span class="cifra__label">eventos realizados</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ---------- Presencia en la Selva Central ---------- -->
+  <div class="presencia section">
+    <div class="container presencia__grid">
+      <div class="presencia__texto" data-reveal>
+        <p class="eyebrow">Presencia</p>
+        <h2 class="titulo-seccion">Presentes en la <em>Selva Central</em></h2>
+        <p>Nuestra comunidad está donde los ríos se encuentran. Estas son las ciudades en las que hoy hay líderes de Confluencia.</p>
+        <!-- BRIEF 1.4: lista de ciudades con presencia -->
+        <ul class="chips" data-brief="1.4">
+          <li><button class="chip chip--principal" type="button" data-punto="pichanaki">Pichanaki</button></li>
+          <li><button class="chip chip--principal" type="button" data-punto="la-merced">La Merced</button></li>
+          <li><button class="chip chip--principal" type="button" data-punto="san-ramon">San Ramón</button></li>
+          <li><button class="chip chip--principal" type="button" data-punto="satipo">Satipo</button></li>
+          <li><button class="chip chip--principal" type="button" data-punto="pangoa">Pangoa</button></li>
+          <li><button class="chip" type="button" data-punto="perene">Perené</button></li>
+          <li><button class="chip" type="button" data-punto="mazamari">Mazamari</button></li>
+          <li><button class="chip" type="button" data-punto="rio-negro">Río Negro</button></li>
+          <li><button class="chip" type="button" data-punto="villa-rica">Villa Rica</button></li>
+          <li><button class="chip" type="button" data-punto="oxapampa">Oxapampa</button></li>
+        </ul>
+      </div>
+
+      <!-- Mapa estilizado (ilustrativo, no a escala) -->
+      <figure class="mapa" data-reveal>
+        <svg class="mapa__svg" viewBox="-70 0 710 500" role="img" aria-labelledby="mapa-titulo mapa-desc">
+          <title id="mapa-titulo">Mapa ilustrativo de la Selva Central</title>
+          <desc id="mapa-desc">Los ríos Chanchamayo y Paucartambo se unen para formar el río Perené. Puntos en Oxapampa, Villa Rica, San Ramón, La Merced, Perené, Pichanaki, Río Negro, Satipo, Mazamari y Pangoa.</desc>
+          <defs>
+            <linearGradient id="rio-grad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#5BBFD6"/><stop offset="1" stop-color="#2868A0"/>
+            </linearGradient>
+          </defs>
+          <!-- relieve suave -->
+          <g class="mapa__relieve" fill="none" stroke-width="1.2">
+            <path d="M-60 120C120 80 200 140 300 110S480 60 620 90"/>
+            <path d="M-60 330C120 300 220 380 340 330S520 270 620 300"/>
+            <path d="M-60 430C140 400 260 470 380 430S540 380 620 410"/>
+          </g>
+          <!-- ríos -->
+          <g class="mapa__rios" fill="none" stroke="url(#rio-grad)" stroke-linecap="round">
+            <path class="rio" d="M-30 380C20 362 60 345 85 330 110 314S118 292 124 284C135 268 148 258 162 252" stroke-width="5"/>
+            <path class="rio" d="M-20 160C20 172 50 182 70 192S100 205 120 222S148 244 162 252" stroke-width="5"/>
+            <path class="rio rio--principal" d="M162 252C200 240 250 222 300 226S370 232 420 236S520 238 625 222" stroke-width="9"/>
+            <path class="rio" d="M540 470C520 440 500 420 480 395S455 360 452 330S440 270 430 238" stroke-width="4"/>
+          </g>
+          <!-- confluencia -->
+          <g class="mapa__confluencia">
+            <circle cx="162" cy="252" r="14" fill="none" stroke="#BA893D" stroke-width="2" stroke-dasharray="3 4"/>
+            <text x="172" y="290" class="mapa__nota">Confluencia</text>
+            <text x="172" y="306" class="mapa__nota mapa__nota--sub">Chanchamayo + Paucartambo = Perené</text>
+          </g>
+          <!-- etiquetas de ríos -->
+          <text x="250" y="212" class="mapa__rio-label">Río Perené</text>
+          <!-- puntos (cx, cy aproximados por latitud/longitud) -->
+          <g class="mapa__puntos">
+            <g class="punto" data-punto="oxapampa"><circle cx="87" cy="74" r="6"/><text x="98" y="70">Oxapampa</text></g>
+            <g class="punto" data-punto="villa-rica"><circle cx="152" cy="145" r="6"/><text x="163" y="141">Villa Rica</text></g>
+            <g class="punto punto--principal" data-punto="la-merced"><circle cx="124" cy="284" r="8"/><text x="112" y="280" text-anchor="end">La Merced</text></g>
+            <g class="punto punto--principal" data-punto="san-ramon"><circle cx="110" cy="314" r="8"/><text x="97" y="326" text-anchor="end">San Ramón</text></g>
+            <g class="punto" data-punto="perene"><circle cx="190" cy="236" r="6"/><text x="168" y="222">Perené</text></g>
+            <g class="punto punto--principal" data-punto="pichanaki"><circle cx="345" cy="227" r="8"/><text x="322" y="262">Pichanaki</text></g>
+            <g class="punto" data-punto="rio-negro"><circle cx="440" cy="348" r="6"/><text x="352" y="352">Río Negro</text></g>
+            <g class="punto punto--principal" data-punto="satipo"><circle cx="462" cy="372" r="8"/><text x="476" y="376">Satipo</text></g>
+            <g class="punto" data-punto="mazamari"><circle cx="512" cy="403" r="6"/><text x="524" y="407">Mazamari</text></g>
+            <g class="punto punto--principal" data-punto="pangoa"><circle cx="532" cy="448" r="8"/><text x="452" y="482">Pangoa</text></g>
+          </g>
+        </svg>
+        <figcaption>Mapa ilustrativo, no a escala.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     2. POR QUÉ CONFLUENCIA
+     ========================================================= -->
+<section id="por-que" class="por-que section" aria-labelledby="titulo-por-que">
+  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 50C300 110 520 10 800 60S1250 110 1440 40V120H0z" fill="currentColor" opacity=".45"/>
+    <path d="M0 80C280 120 540 40 820 80S1260 110 1440 70V120H0z" fill="currentColor"/>
+  </svg>
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <p class="eyebrow">Por qué Confluencia</p>
+      <h2 class="titulo-seccion" id="titulo-por-que">Cuatro corrientes que <em>te impulsan</em></h2>
+      <p class="section__intro">Creemos en el crecimiento integral: como persona, como líder y como parte de una comunidad.</p>
+    </header>
+
+    <!-- Pilares · BRIEF 4.1–4.3 -->
+    <ul class="pilares">
+      <li class="pilar" data-reveal>
+        <span class="pilar__icono"><svg aria-hidden="true"><use href="#i-mentoria"/></svg></span>
+        <h3 class="pilar__titulo">Mentoría</h3>
+        <p data-brief="4.1">Líderes con experiencia te acompañan de cerca, resuelven tus dudas y te ayudan a dar cada paso con confianza.</p>
+      </li>
+      <li class="pilar" data-reveal>
+        <span class="pilar__icono"><svg aria-hidden="true"><use href="#i-formacion"/></svg></span>
+        <h3 class="pilar__titulo">Formación</h3>
+        <p data-brief="4.1">Talleres y capacitaciones en liderazgo, comunicación, atención al cliente y gestión de tu propio emprendimiento.</p>
+      </li>
+      <li class="pilar" data-reveal>
+        <span class="pilar__icono"><svg aria-hidden="true"><use href="#i-comunidad"/></svg></span>
+        <h3 class="pilar__titulo">Comunidad</h3>
+        <p data-brief="4.3">Un equipo que se apoya, celebra los avances de cada uno y comparte lo que aprende en cada ciudad.</p>
+      </li>
+      <li class="pilar" data-reveal>
+        <span class="pilar__icono"><svg aria-hidden="true"><use href="#i-bienestar"/></svg></span>
+        <h3 class="pilar__titulo">Bienestar</h3>
+        <p data-brief="4.3">Promovemos hábitos de autocuidado, equilibrio y una vida activa, para que crezcas sin descuidarte.</p>
+      </li>
+    </ul>
+
+    <!-- Qué recibes al unirte · BRIEF 4.2 -->
+    <div class="recibes" data-reveal>
+      <div class="recibes__head">
+        <h3 class="titulo-sub">Qué recibes al unirte</h3>
+        <p>Desde el primer día cuentas con un acompañamiento claro y honesto.</p>
+      </div>
+      <ul class="recibes__lista" data-brief="4.2">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Bienvenida personalizada</strong><span>Una conversación para conocerte y entender qué buscas.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Un mentor o mentora</strong><span>Una persona de referencia que te acompaña en tus primeros pasos.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Capacitaciones periódicas</strong><span>Sesiones presenciales y virtuales sobre liderazgo y productos.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Material de apoyo</strong><span>Guías prácticas para presentar los productos con información correcta.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Encuentros regionales</strong><span>Eventos para conocer a líderes de otras ciudades de la selva.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Grupo de comunidad</strong><span>Un espacio para compartir avances, dudas y celebraciones.</span></div></li>
+      </ul>
+    </div>
+
+    <!-- Respaldados por DXN · BRIEF 4.4 (logo DXN secundario) -->
+    <aside class="respaldo" aria-labelledby="titulo-respaldo" data-reveal>
+      <img class="respaldo__logo" src="assets/img/logos/logo-dxn.png" width="366" height="344" loading="lazy" decoding="async" alt="Logo de DXN">
+      <div class="respaldo__texto">
+        <h3 class="respaldo__titulo" id="titulo-respaldo">Respaldados por DXN</h3>
+        <p data-brief="4.4">Trabajamos con los productos de DXN, empresa fundada en Malasia en 1993 y presente en muchos países. Su respaldo nos permite ofrecer productos con trayectoria internacional, mientras Confluencia aporta lo nuestro: el acompañamiento y la comunidad.</p>
+        <p class="respaldo__nota">Yuriko Rivas es distribuidora independiente de DXN. Este sitio no es un sitio oficial de DXN.</p>
+      </div>
+    </aside>
+
+    <!-- Testimonios · BRIEF 4.6 (3 provisionales) -->
+    <div class="testimonios">
+      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Lo que dice nuestra comunidad</h3>
+      <ul class="testimonios__lista" aria-label="Testimonios">
+        <li class="testimonio" data-reveal>
+          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
+          <blockquote data-brief="4.6"><p>Llegué sin saber por dónde empezar. Lo que más valoro es que nunca me sentí sola: siempre hubo alguien para orientarme.</p></blockquote>
+          <div class="testimonio__autor">
+            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
+            <div><strong>Nombre Apellido</strong><span>Pichanaki</span></div>
+          </div>
+        </li>
+        <li class="testimonio" data-reveal>
+          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
+          <blockquote data-brief="4.6"><p>Las capacitaciones me ayudaron a perder el miedo a hablar en público. Hoy acompaño a otras personas de mi ciudad.</p></blockquote>
+          <div class="testimonio__autor">
+            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
+            <div><strong>Nombre Apellido</strong><span>Satipo</span></div>
+          </div>
+        </li>
+        <li class="testimonio" data-reveal>
+          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
+          <blockquote data-brief="4.6"><p>Encontré una comunidad que celebra cada logro, por pequeño que sea. Eso me motiva a seguir aprendiendo.</p></blockquote>
+          <div class="testimonio__autor">
+            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
+            <div><strong>Nombre Apellido</strong><span>La Merced</span></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     3. NUESTRA HISTORIA
+     ========================================================= -->
+<section id="historia" class="historia section" aria-labelledby="titulo-historia">
+  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 60C240 10 500 100 760 60S1220 0 1440 40V120H0z" fill="currentColor" opacity=".45"/>
+    <path d="M0 85C250 45 520 120 780 80S1230 35 1440 70V120H0z" fill="currentColor"/>
+  </svg>
+  <div class="container">
+
+    <!-- Relato de Yuriko · BRIEF 5.1–5.6 -->
+    <div class="relato">
+      <figure class="relato__foto" data-reveal>
+        <img src="assets/img/equipo/web/yuriko-rivas-retrato-600.webp"
+             srcset="assets/img/equipo/web/yuriko-rivas-retrato-600.webp 600w, assets/img/equipo/web/yuriko-rivas-retrato-1100.webp 1100w"
+             sizes="(min-width: 1024px) 460px, 90vw" width="600" height="750" loading="lazy" decoding="async"
+             alt="Yuriko Rivas sonriendo, con el polo de Confluencia de Liderazgo, frente a los cerros de la Selva Central">
+        <figcaption><strong>Yuriko Rivas</strong><span>Fundadora de Confluencia de Liderazgo</span></figcaption>
+      </figure>
+      <div class="relato__texto" data-reveal>
+        <p class="eyebrow">Nuestra historia</p>
+        <h2 class="titulo-seccion" id="titulo-historia">Mi camino hasta <em>Confluencia</em></h2>
+        <!-- BRIEF 5.1 --><p class="lead" data-brief="5.1">Soy Yuriko Rivas y crecí en la Selva Central, rodeada de ríos, cerros y gente trabajadora que no se rinde.</p>
+        <!-- BRIEF 5.2 --><p data-brief="5.2">Conocí DXN buscando una forma de crecer sin dejar mi tierra. Al principio tenía más preguntas que respuestas, pero encontré personas dispuestas a enseñarme.</p>
+        <!-- BRIEF 5.3 --><p data-brief="5.3">No fue un camino fácil: hubo días de dudas y metas que tardaron en llegar. Aprendí que la constancia y el acompañamiento hacen la diferencia.</p>
+        <!-- BRIEF 5.4 --><p data-brief="5.4">Con el tiempo entendí que lo más valioso no era avanzar sola, sino ayudar a otros a descubrir su propio liderazgo.</p>
+        <!-- BRIEF 5.5 --><p data-brief="5.5">Así nació Confluencia: un espacio donde personas de distintas ciudades se unen, como los ríos, para formar algo más grande.</p>
+        <!-- BRIEF 5.6 --><p data-brief="5.6">Hoy mi propósito es acompañarte para que descubras lo que eres capaz de lograr, a tu ritmo y con una comunidad a tu lado.</p>
+      </div>
+    </div>
+
+    <!-- Línea de tiempo · BRIEF 5.7 -->
+    <div class="timeline-wrap">
+      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Nuestro recorrido</h3>
+      <ol class="timeline" data-brief="5.7">
+        <li class="hito" data-reveal><span class="hito__anio">2018</span><div class="hito__card"><h4>Los inicios</h4><p>Yuriko da sus primeros pasos como distribuidora independiente en la Selva Central.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">2019</span><div class="hito__card"><h4>Primer equipo</h4><p>Se forma el primer grupo de líderes en Pichanaki y La Merced.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">2021</span><div class="hito__card"><h4>Formación constante</h4><p>Empiezan las capacitaciones periódicas, presenciales y virtuales.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">2023</span><div class="hito__card"><h4>Nace Confluencia</h4><p>La comunidad toma nombre e identidad propia: Confluencia de Liderazgo.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">2025</span><div class="hito__card"><h4>Más ciudades</h4><p>Llegamos a Satipo, Pangoa y otras ciudades de la Selva Central.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">Hoy</span><div class="hito__card"><h4>Seguimos creciendo</h4><p>Nuevos líderes se suman a la corriente cada mes.</p></div></li>
+      </ol>
+    </div>
+
+    <!-- Misión, visión y valores · BRIEF 2.4–2.6 -->
+    <div class="mvv">
+      <article class="mvv__card" data-reveal>
+        <h3>Misión</h3>
+        <p data-brief="2.4">Acompañar a las personas de la Selva Central a desarrollar su liderazgo y su emprendimiento, con formación, ética y una comunidad que las respalda.</p>
+      </article>
+      <article class="mvv__card" data-reveal>
+        <h3>Visión</h3>
+        <p data-brief="2.5">Ser la comunidad de liderazgo de referencia en la Selva Central, reconocida por formar personas íntegras que inspiran a otras.</p>
+      </article>
+      <article class="mvv__card mvv__card--valores" data-reveal>
+        <h3>Valores</h3>
+        <ul class="valores" data-brief="2.6">
+          <li>Honestidad</li><li>Compromiso</li><li>Trabajo en equipo</li><li>Gratitud</li><li>Perseverancia</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+
+  <!-- Cita destacada · BRIEF 5.8 -->
+  <figure class="cita" data-reveal>
+    <div class="container cita__inner">
+      <svg class="cita__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
+      <blockquote data-brief="5.8"><p>Ningún río llega solo al mar. Cuando unimos nuestras corrientes, todos llegamos más lejos.</p></blockquote>
+      <figcaption>Yuriko Rivas</figcaption>
+    </div>
+  </figure>
+
+  <!-- Mini galería de eventos (placeholders) · lightbox en JS -->
+  <div class="container galeria-wrap">
+    <h3 class="titulo-sub titulo-sub--centro" data-reveal>Momentos que nos unen</h3>
+    <ul class="galeria" data-reveal>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-01.svg" data-caption="Encuentro regional (foto pendiente)"><img src="assets/img/placeholders/evento-01.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: encuentro regional"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-02.svg" data-caption="Taller de liderazgo (foto pendiente)"><img src="assets/img/placeholders/evento-02.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: taller de liderazgo"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-03.svg" data-caption="Celebración de logros (foto pendiente)"><img src="assets/img/placeholders/evento-03.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: celebración de logros"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-04.svg" data-caption="Capacitación (foto pendiente)"><img src="assets/img/placeholders/evento-04.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: capacitación"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-05.svg" data-caption="Convivencia del equipo (foto pendiente)"><img src="assets/img/placeholders/evento-05.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: convivencia del equipo"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+      <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-06.svg" data-caption="Evento anual (foto pendiente)"><img src="assets/img/placeholders/evento-06.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: evento anual"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =========================================================
+     4. SÉ PARTE (sección que convierte)
+     ========================================================= -->
+<section id="se-parte" class="se-parte section" aria-labelledby="titulo-se-parte">
+  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40C260 100 520 20 780 60S1240 100 1440 50V120H0z" fill="currentColor" opacity=".45"/>
+    <path d="M0 75C270 115 530 50 800 85S1250 110 1440 80V120H0z" fill="currentColor"/>
+  </svg>
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <p class="eyebrow eyebrow--claro">Sé parte</p>
+      <h2 class="titulo-seccion" id="titulo-se-parte">Elige cómo <em>sumarte a la corriente</em></h2>
+      <p class="section__intro">Hay dos caminos. Los dos empiezan con una conversación sin compromiso.</p>
+    </header>
+
+    <!-- Dos caminos · BRIEF 6.1 -->
+    <div class="caminos">
+      <article class="camino" data-reveal>
+        <p class="camino__tag">Camino 1</p>
+        <h3 class="camino__titulo">Como cliente</h3>
+        <p data-brief="6.1">Conoce y disfruta los productos de DXN con la orientación de alguien cercano que te explica cada uno con claridad.</p>
+        <ul class="camino__lista" data-brief="6.1">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Asesoría para elegir los productos</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Atención directa por WhatsApp</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Invitación a charlas y eventos abiertos</li>
+        </ul>
+        <a class="btn btn--outline" href="#formulario-unete" data-interes="cliente">Quiero ser cliente</a>
+      </article>
+      <article class="camino camino--destacado" data-reveal>
+        <p class="camino__tag">Camino 2</p>
+        <h3 class="camino__titulo">Como emprendedor/a</h3>
+        <p data-brief="6.1">Desarrolla tu propio emprendimiento como distribuidor/a independiente, con formación, mentoría y una comunidad que te acompaña.</p>
+        <ul class="camino__lista" data-brief="6.1">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Mentoría y plan de inicio</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Capacitaciones en liderazgo y ventas</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Información transparente desde el inicio</li>
+        </ul>
+        <a class="btn btn--primary" href="#formulario-unete" data-interes="emprendedor">Quiero emprender</a>
+      </article>
+    </div>
+
+    <!-- 3 pasos · BRIEF 6.2 -->
+    <div class="pasos-wrap">
+      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Unirte es simple</h3>
+      <ol class="pasos" data-brief="6.2">
+        <li class="paso" data-reveal><span class="paso__num" aria-hidden="true">1</span><h4>Escríbenos</h4><p>Completa el formulario o envíanos un WhatsApp. Te respondemos pronto.</p></li>
+        <li class="paso" data-reveal><span class="paso__num" aria-hidden="true">2</span><h4>Conversemos</h4><p>Una charla breve para conocerte, resolver tus dudas y explicarte todo con claridad.</p></li>
+        <li class="paso" data-reveal><span class="paso__num" aria-hidden="true">3</span><h4>Empieza acompañado/a</h4><p>Si decides sumarte, te damos la bienvenida y tu mentor te guía en los primeros pasos.</p></li>
+      </ol>
+    </div>
+
+    <div class="se-parte__grid">
+      <!-- FAQ · BRIEF 6.4 (acordeón con <details>, accesible y funciona sin JS) -->
+      <div class="faq" data-reveal>
+        <h3 class="titulo-sub">Preguntas frecuentes</h3>
+        <details class="faq__item" name="faq">
+          <summary>¿Cuánto necesito invertir para empezar?</summary>
+          <div class="faq__resp" data-brief="6.4"><p>Depende del camino que elijas. Como cliente, solo pagas los productos que compras. Como emprendedor/a, antes de que decidas te explicamos con total transparencia los costos vigentes de inscripción de DXN en el Perú. No hay compromisos ocultos.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>¿Cuánto tiempo tengo que dedicarle?</summary>
+          <div class="faq__resp" data-brief="6.4"><p>Tú decides. Muchas personas empiezan con algunas horas a la semana y lo combinan con su trabajo o estudios. Te ayudamos a organizarte según tu realidad.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>¿Necesito experiencia previa?</summary>
+          <div class="faq__resp" data-brief="6.4"><p>No. La mayoría de nuestra comunidad empezó sin experiencia en ventas ni en liderazgo. Para eso están la formación y la mentoría.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>¿Es una pirámide?</summary>
+          <div class="faq__resp" data-brief="6.4"><p>No. En un esquema piramidal se gana por reclutar personas, sin un producto real de por medio. En DXN existen productos reales que las personas consumen, y cualquier ganancia de un distribuidor depende de la venta de esos productos y de las reglas del plan de la empresa. No prometemos ingresos: los resultados dependen del trabajo y las circunstancias de cada persona.</p></div>
+        </details>
+      </div>
+
+      <!-- Formulario principal → WhatsApp -->
+      <form class="form card-form" id="formulario-unete" novalidate data-reveal data-form="unete">
+        <h3 class="titulo-sub">Quiero ser parte</h3>
+        <p class="form__ayuda">Al enviar se abrirá WhatsApp con tu mensaje listo. Los campos con * son obligatorios.</p>
+
+        <div class="campo">
+          <label for="u-nombre">Nombre y apellido *</label>
+          <input id="u-nombre" name="nombre" type="text" autocomplete="name" required minlength="3" aria-describedby="u-nombre-error">
+          <p class="campo__error" id="u-nombre-error" aria-live="polite"></p>
+        </div>
+
+        <div class="campo">
+          <label for="u-whatsapp">WhatsApp *</label>
+          <div class="campo__prefijo"><span aria-hidden="true">+51</span>
+            <input id="u-whatsapp" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" required placeholder="9XX XXX XXX" aria-describedby="u-whatsapp-ayuda u-whatsapp-error">
+          </div>
+          <p class="campo__ayuda" id="u-whatsapp-ayuda">Celular de 9 dígitos que empiece con 9.</p>
+          <p class="campo__error" id="u-whatsapp-error" aria-live="polite"></p>
+        </div>
+
+        <div class="campo">
+          <label for="u-ciudad">Ciudad *</label>
+          <select id="u-ciudad" name="ciudad" required aria-describedby="u-ciudad-error">
+            <option value="">Elige tu ciudad</option>
+            <option>Pichanaki</option><option>La Merced</option><option>San Ramón</option>
+            <option>Satipo</option><option>Pangoa</option><option>Perené</option>
+            <option>Mazamari</option><option>Río Negro</option><option>Villa Rica</option>
+            <option>Oxapampa</option><option>Chanchamayo</option>
+            <option value="Otra">Otra</option>
+          </select>
+          <p class="campo__error" id="u-ciudad-error" aria-live="polite"></p>
+        </div>
+
+        <div class="campo campo--otra" hidden>
+          <label for="u-ciudad-otra">¿Cuál ciudad? *</label>
+          <input id="u-ciudad-otra" name="ciudadOtra" type="text" autocomplete="address-level2" aria-describedby="u-ciudad-otra-error">
+          <p class="campo__error" id="u-ciudad-otra-error" aria-live="polite"></p>
+        </div>
+
+        <fieldset class="campo campo--radios" aria-describedby="u-interes-error">
+          <legend>Me interesa *</legend>
+          <div class="radios">
+            <label class="radio"><input type="radio" name="interes" value="cliente" required><span>Ser cliente</span></label>
+            <label class="radio"><input type="radio" name="interes" value="emprendedor"><span>Emprender</span></label>
+          </div>
+          <p class="campo__error" id="u-interes-error" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="campo">
+          <label for="u-origen">¿Cómo nos conociste?</label>
+          <select id="u-origen" name="origen">
+            <option value="">Elige una opción</option>
+            <option>Redes sociales</option><option>Recomendación de un amigo/a o familiar</option>
+            <option>Un evento o charla</option><option>Búsqueda en internet</option><option>Otro</option>
+          </select>
+        </div>
+
+        <div class="campo campo--check">
+          <label class="check"><input type="checkbox" name="privacidad" required aria-describedby="u-privacidad-error"><span>Acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> *</span></label>
+          <p class="campo__error" id="u-privacidad-error" aria-live="polite"></p>
+        </div>
+
+        <button class="btn btn--whatsapp btn--block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Enviar por WhatsApp</button>
+        <p class="form__estado" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     5. CONTACTO
+     ========================================================= -->
+<section id="contacto" class="contacto section" aria-labelledby="titulo-contacto">
+  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70C260 20 500 110 760 60S1230 20 1440 60V120H0z" fill="currentColor" opacity=".45"/>
+    <path d="M0 90C270 55 520 120 790 85S1240 50 1440 85V120H0z" fill="currentColor"/>
+  </svg>
+  <div class="container contacto__grid">
+    <div class="contacto__info" data-reveal>
+      <p class="eyebrow">Contacto</p>
+      <h2 class="titulo-seccion" id="titulo-contacto">Conversemos, <em>estamos cerca</em></h2>
+      <p>Escríbenos por el medio que prefieras. Te respondemos personalmente.</p>
+
+      <!-- BRIEF 7.1: WhatsApp -->
+      <a class="btn btn--whatsapp btn--lg contacto__wa" href="https://wa.me/51960881653" data-wa-mensaje="contacto" target="_blank" rel="noopener" data-brief="7.1">
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        <span>Escríbenos por WhatsApp<small>+51 960 881 653</small></span>
+      </a>
+
+      <ul class="contacto__datos">
+        <!-- BRIEF 7.2: correo -->
+        <li><svg aria-hidden="true"><use href="#i-correo"/></svg><a href="mailto:hola@confluenciadeliderazgo.pe" data-brief="7.2">hola@confluenciadeliderazgo.pe</a></li>
+        <!-- BRIEF 7.4: dirección y horario -->
+        <li><svg aria-hidden="true"><use href="#i-ubicacion"/></svg><span data-brief="7.4">Av. Principal 123, Pichanaki, Junín (dirección provisional)</span></li>
+        <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><span data-brief="7.4">Lunes a sábado, de 9:00 a. m. a 7:00 p. m.</span></li>
+      </ul>
+
+      <!-- BRIEF 7.3: redes sociales (enlaces provisionales) -->
+      <ul class="redes" aria-label="Redes sociales" data-brief="7.3">
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+      </ul>
+    </div>
+
+    <!-- Formulario corto de contacto → WhatsApp -->
+    <form class="form card-form" id="formulario-contacto" novalidate data-reveal data-form="contacto">
+      <h3 class="titulo-sub">Envíanos un mensaje</h3>
+      <div class="campo">
+        <label for="c-nombre">Nombre *</label>
+        <input id="c-nombre" name="nombre" type="text" autocomplete="name" required minlength="3" aria-describedby="c-nombre-error">
+        <p class="campo__error" id="c-nombre-error" aria-live="polite"></p>
+      </div>
+      <div class="campo">
+        <label for="c-mensaje">Mensaje *</label>
+        <textarea id="c-mensaje" name="mensaje" rows="5" required minlength="10" aria-describedby="c-mensaje-error"></textarea>
+        <p class="campo__error" id="c-mensaje-error" aria-live="polite"></p>
+      </div>
+      <div class="campo campo--check">
+        <label class="check"><input type="checkbox" name="privacidad" required aria-describedby="c-privacidad-error"><span>Acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> *</span></label>
+        <p class="campo__error" id="c-privacidad-error" aria-live="polite"></p>
+      </div>
+      <button class="btn btn--whatsapp btn--block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Enviar por WhatsApp</button>
+      <p class="form__estado" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 50C280 100 520 20 800 60S1240 100 1440 50V120H0z" fill="currentColor" opacity=".45"/>
+    <path d="M0 80C280 115 540 55 820 85S1250 105 1440 80V120H0z" fill="currentColor"/>
+  </svg>
+  <div class="container footer__grid">
+    <div class="footer__marca">
+      <img src="assets/img/logos/logo-confluencia-blanco-480.webp" width="480" height="162" loading="lazy" alt="Confluencia de Liderazgo">
+      <p>Comunidad de liderazgo en la Selva Central del Perú.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Menú del pie de página">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#por-que">Por qué Confluencia</a></li>
+        <li><a href="#historia">Nuestra historia</a></li>
+        <li><a href="#se-parte">Sé parte</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="privacidad.html">Aviso de privacidad</a></li>
+      </ul>
+    </nav>
+    <div class="footer__redes">
+      <ul class="redes redes--claro" aria-label="Redes sociales">
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+      </ul>
+      <div class="footer__dxn">
+        <img src="assets/img/logos/logo-dxn-claro.png" width="366" height="344" loading="lazy" alt="DXN">
+        <span>Productos DXN</span>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <!-- Aviso obligatorio: no modificar -->
+    <p class="footer__aviso">Yuriko Rivas es distribuidora independiente de DXN. Este sitio no es un sitio oficial de DXN.</p>
+    <p>© <span data-anio>2026</span> Confluencia de Liderazgo · <a href="privacidad.html">Aviso de privacidad</a></p>
+  </div>
+</footer>
+
+<!-- =========================================================
+     ASESOR CONFLUENCIA · chat guiado sobre el botón de WhatsApp
+     Sin JS, el botón abre WhatsApp directamente.
+     Textos del chat: constante ASESOR en js/main.js · BRIEF 7.5
+     ========================================================= -->
+<div class="asesor" id="asesor">
+  <!-- Burbuja de saludo (aparece sola a los pocos segundos) -->
+  <div class="asesor__saludo" hidden>
+    <button class="asesor__saludo-abrir" type="button">
+      <span class="asesor__avatar asesor__avatar--sm" aria-hidden="true"><img src="assets/img/logos/favicon-192.png" width="192" height="192" alt=""></span>
+      <span class="asesor__saludo-texto"><strong>Asesor Confluencia</strong><span class="asesor__saludo-msg" data-brief="7.5">¡Hola! 👋 ¿Te ayudo a dar el primer paso?</span></span>
+    </button>
+    <button class="asesor__saludo-cerrar" type="button" aria-label="Cerrar saludo"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+  </div>
+
+  <!-- Ventana del chat -->
+  <section class="asesor__panel" id="asesor-panel" role="dialog" aria-labelledby="asesor-nombre" hidden>
+    <header class="asesor__head">
+      <span class="asesor__avatar" aria-hidden="true"><img src="assets/img/logos/favicon-192.png" width="192" height="192" alt=""></span>
+      <div class="asesor__id">
+        <p class="asesor__nombre" id="asesor-nombre">Asesor Confluencia</p>
+        <p class="asesor__estado"><span class="asesor__punto" aria-hidden="true"></span>En línea · vía WhatsApp</p>
+      </div>
+      <button class="asesor__cerrar" type="button" aria-label="Cerrar chat"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+    </header>
+    <div class="asesor__mensajes" role="log" aria-live="polite" aria-label="Conversación"></div>
+    <div class="asesor__opciones" role="group" aria-label="Respuestas rápidas"></div>
+    <form class="asesor__form" novalidate>
+      <label class="visually-hidden" for="asesor-input">Escribe tu mensaje</label>
+      <input id="asesor-input" type="text" placeholder="Escribe tu mensaje…" autocomplete="off" maxlength="500">
+      <button type="submit" aria-label="Enviar por WhatsApp"><svg aria-hidden="true"><use href="#i-enviar"/></svg></button>
+    </form>
+    <p class="asesor__legal">Al continuar se abrirá WhatsApp. <a href="privacidad.html" target="_blank" rel="noopener">Aviso de privacidad</a></p>
+  </section>
+
+  <!-- Botón flotante (BRIEF 7.5) -->
+  <a class="wa-flotante" href="https://wa.me/51960881653" data-wa-mensaje="flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-brief="7.5">
+    <svg class="wa-flotante__wa" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <svg class="wa-flotante__x" aria-hidden="true"><use href="#i-cerrar"/></svg>
+    <span class="wa-flotante__badge" aria-hidden="true" hidden>1</span>
+  </a>
+</div>
+
+<!-- Lightbox de la galería -->
+<dialog class="lightbox" id="lightbox" aria-label="Galería de eventos">
+  <figure class="lightbox__figura">
+    <img class="lightbox__img" src="" alt="">
+    <figcaption class="lightbox__caption"></figcaption>
+  </figure>
+  <button class="lightbox__btn lightbox__cerrar" type="button" aria-label="Cerrar galería"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+  <button class="lightbox__btn lightbox__prev" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-flecha-izq"/></svg></button>
+  <button class="lightbox__btn lightbox__next" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-flecha-der"/></svg></button>
+</dialog>
+
+</body>
+</html>

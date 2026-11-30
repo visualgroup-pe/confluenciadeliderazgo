@@ -11,18 +11,23 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 | `logo-confluencia-blanco*.{png,webp}` | Versión en blanco para el header sobre el carrusel y fondos oscuros, derivada del original |
 | `logo-confluencia-isotipo.png` | Solo el emblema circular, recortado del logo |
 | `favicon-32/180/192/512.png` | Favicon y apple-touch-icon, hechos a partir del isotipo |
-| `logo-dxn.png` | DXN con el fondo quitado y recortado (uso secundario, tamaño pequeño) |
+| `logo-dxn.png` | DXN sin fondo y recoloreado con la paleta (petróleo, dorado, marino) para el bloque "Respaldados por DXN" |
+| `logo-dxn-claro.png` | DXN en blanco y dorado para el footer oscuro |
 
 ## equipo/
 - `originales/yuriko-rivas-original.jpg`: foto de Yuriko (2000×1493).
-- `web/yuriko-rivas-800.webp`, `web/yuriko-rivas-1600.webp`: versiones optimizadas.
+- `web/yuriko-rivas-800.webp`, `web/yuriko-rivas-1600.webp`: versiones horizontales optimizadas.
+- `web/yuriko-rivas-retrato-600.webp`, `web/yuriko-rivas-retrato-1100.webp`: recorte vertical 4:5 para "Nuestra historia".
 
 ## ciudades/
-- `originales/`: **vacía, faltan las fotos de las ciudades.**
-- `web/`: aquí van las fotos elegidas y optimizadas (`<ciudad>-1920.webp` / `<ciudad>-960.webp`).
+- `originales/`: fotos recibidas, renombradas por ciudad (Pichanaki, La Merced, San Ramón, Pangoa). **Falta Satipo.**
+- `web/`: versiones WebP de 1920 y 960 px (`<ciudad>-1920.webp` / `<ciudad>-960.webp`).
+
+## og/
+- `og-pichanaki.jpg`: imagen de 1200×630 para compartir en redes (Open Graph).
 
 ## eventos/, testimonios/, placeholders/
-Vacías por ahora. Faltan las fotos de eventos y de testimonios. Los placeholders se generarán al construir el sitio.
+`eventos/` y `testimonios/` están vacías: faltan las fotos reales. Mientras tanto, el sitio usa `placeholders/evento-01…06.svg` y `placeholders/avatar.svg`.
 
 ## Paleta extraída del logo
 | Rol | Color | Origen |

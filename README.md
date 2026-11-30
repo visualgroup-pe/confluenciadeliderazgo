@@ -1,0 +1,72 @@
+# Confluencia de Liderazgo · Maqueta web
+
+Sitio de una sola página hecho en HTML, CSS y JavaScript, sin frameworks ni paso de build.
+**Para verlo, abre `index.html` con doble clic.** Las tipografías se cargan desde Google Fonts, así que se ven mejor con conexión a internet.
+
+```
+index.html          ← todo el contenido
+privacidad.html     ← aviso de privacidad (borrador)
+css/styles.css      ← estilos (colores y tipografías en :root)
+js/main.js          ← interacciones (WhatsApp y Asesor al inicio)
+assets/LEEME.md     ← qué hay en cada carpeta de imágenes
+```
+
+## Cambiar textos
+Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pregunta del brief (y muchos, un comentario `<!-- BRIEF x.x -->`). Busca el número en `index.html` (Ctrl+F `data-brief="5.1"`) y reemplaza el texto. Cuando termines, puedes quitar el atributo.
+
+| Marcador | Dónde está |
+|---|---|
+| `hero-titular` | Titular del carrusel ("Donde los líderes…") |
+| `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
+| 1.3 · 1.4 · 1.5 · 3.4 | Cifras animadas: cambia el número en `data-contador` y el texto. 1.4 también es la lista de ciudades (chips) |
+| 2.1 | Qué es Confluencia (introducción) |
+| 2.4 · 2.5 · 2.6 | Misión, visión y valores |
+| 4.1 · 4.3 | Textos de los 4 pilares |
+| 4.2 | "Qué recibes al unirte" |
+| 4.4 | Bloque "Respaldados por DXN" |
+| 4.6 | Testimonios (texto, nombre, ciudad y foto) |
+| 5.1 – 5.6 | Relato de Yuriko |
+| 5.7 | Línea de tiempo (años e hitos) |
+| 5.8 | Cita destacada |
+| 6.1 | Los dos caminos (cliente / emprendedor) |
+| 6.2 | Los 3 pasos |
+| 6.4 | Preguntas frecuentes |
+| 7.1 | Botón de WhatsApp de Contacto |
+| 7.2 | Correo (también en `privacidad.html`) |
+| 7.3 | Redes sociales: cambia los `href` en Contacto **y** en el footer |
+| 7.4 | Dirección y horario |
+| 7.5 | Botón flotante y Asesor Confluencia (textos en `js/main.js`) |
+| `privacidad-*` | Fecha, DNI/RUC y domicilio en `privacidad.html` |
+
+## Cambiar fotos del carrusel
+1. Guarda la foto original en `assets/img/ciudades/originales/` (no se modifica nunca).
+2. Crea dos versiones WebP (calidad ~80) en `assets/img/ciudades/web/`: `<ciudad>-1920.webp` (1920 px de ancho) y `<ciudad>-960.webp` (960 px). Sirve [Squoosh](https://squoosh.app) o cualquier editor.
+3. En `index.html`, dentro de `#carrusel-slides`, edita el bloque `.slide` de esa ciudad: rutas, `width`/`height`, `alt` y el encuadre `--pos` (por ejemplo `style="--pos: 40% 50%"` para mover el foco a la izquierda).
+4. **Primera slide:** usa `src`/`srcset` (carga con prioridad) y actualiza también el `<link rel="preload">` del `<head>`. **Las demás:** usan `data-src`/`data-srcset` (carga diferida).
+5. **Satipo** usa un placeholder: reemplaza `<div class="slide__media slide__media--placeholder">…</div>` por un `<picture class="slide__media">` igual al de las otras ciudades y quita la clase `slide--placeholder`.
+
+Para agregar una ciudad, duplica un bloque `.slide` y actualiza `aria-label="N de M"` en todas. Los puntos de navegación (dots) se generan solos.
+
+## Cambiar el número de WhatsApp
+En `js/main.js`, primera línea de configuración:
+```js
+const WHATSAPP_NUMERO = '51960881653'; // código de país + número, sin + ni espacios
+```
+Cambia también los `href="https://wa.me/51960881653"` y el número visible en `index.html` (sección Contacto) y en `privacidad.html`, que funcionan sin JavaScript.
+
+En el mismo archivo están los mensajes predefinidos (`WHATSAPP_MENSAJES`) y todo el guion del **Asesor Confluencia** (`ASESOR`): saludo, opciones, respuestas y el mensaje que se envía por WhatsApp en cada opción.
+
+## Cambiar colores y tipografías
+Todo está en `:root`, al inicio de `css/styles.css`:
+- `--c-petroleo`, `--c-marino`, `--c-rio`: colores del logo.
+- `--c-dorado` (decoración), `--c-dorado-claro` (botón principal y fondos oscuros), `--c-dorado-texto` (texto dorado sobre fondo claro, para cumplir AA).
+- `--c-crema`, `--c-tinta`, `--c-gris`: neutros.
+- `--f-titulos` / `--f-texto`: si cambias de fuente, actualiza también el `<link>` de Google Fonts en `index.html`.
+- `--autoplay`: duración de cada slide del carrusel (6 s).
+
+## Pendientes conocidos
+- Fotos de **La Merced** (640 px) y **Pichanaki** (1024 px) son de baja resolución para pantalla completa: conviene reemplazarlas por fotos de 1920 px o más.
+- Falta foto de **Satipo** (hoy es un placeholder).
+- Fotos de eventos y testimonios (hoy son placeholders) y textos del brief.
+- Dominio: cuando exista, poner URLs absolutas en las etiquetas Open Graph (`og:image`, `og:url`).
+- El aviso de privacidad es un borrador: completar datos y pedir revisión legal.

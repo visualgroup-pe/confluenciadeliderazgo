@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Foto de evento pendiente: Taller de liderazgo">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102868"/><stop offset="1" stop-color="#2868A0"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".16" stroke-width="10">
+    <path d="M-40 596C220 524 380 700 620 600S1000 440 1240 470"/>
+    <path d="M-40 740C260 690 420 800 640 690S1020 572 1240 600"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".75" transform="translate(540 330)">
+    <rect x="0" y="20" width="120" height="86" rx="14"/><circle cx="60" cy="63" r="24"/><path d="M38 20l10-18h24l10 18"/>
+  </g>
+  <text x="600" y="500" text-anchor="middle" fill="#fff" font-family="Montserrat, Arial, sans-serif" font-size="40" font-weight="600">Taller de liderazgo</text>
+  <text x="600" y="550" text-anchor="middle" fill="#fff" opacity=".8" font-family="Montserrat, Arial, sans-serif" font-size="26">Foto pendiente</text>
+</svg>
