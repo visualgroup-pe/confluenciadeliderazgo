@@ -18,6 +18,10 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 |---|---|
 | `hero-titular` | Titular del carrusel ("Donde los ríos se encuentran"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
 | `hero-lema` | Lema bajo el titular: "Expandiendo el propósito con DXN" |
+| `hero-desc` | Frase bajo el lema que explica qué es: "Comunidad de distribuidores independientes DXN…" |
+| `dxn-que-es`, `dxn-cifras` | Sección **Productos DXN**: qué es DXN y sus cifras (1993 · Malasia · +180 países). **Verificar con información oficial de DXN Perú** |
+| `productos` | Las 6 fichas de productos (nombre, tipo y descripción sin afirmaciones de salud) |
+| `dxn-modelo` | Cómo funciona la venta directa multinivel y el aviso "no prometemos ingresos" |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
 | `evento-calendario` | Ciclo trimestral (Mar · Jun · Set · Dic 2027): fechas y sedes de las próximas ediciones |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
@@ -26,7 +30,6 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | 2.4 · 2.5 · 2.6 | Misión, visión y valores |
 | 4.1 · 4.3 | Textos de los 4 pilares |
 | 4.2 | "Qué recibes al unirte" |
-| 4.4 | Bloque "Respaldados por DXN" |
 | 4.6 | Testimonios: 5 con fotos reales del equipo, pero **nombres y textos provisionales**. Reemplazar por los nombres reales y sus palabras, con su permiso |
 | 5.1 – 5.6 | Relato de Yuriko |
 | 5.7 | Línea de tiempo (años e hitos) |

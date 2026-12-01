@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Confluencia de Liderazgo · Comunidad de líderes en la Selva Central del Perú</title>
-  <meta name="description" content="Confluencia de Liderazgo: una gran comunidad de líderes de la Selva Central que se fortalece unida en un encuentro cada tres meses. Primera edición: marzo 2027 en Pichanaki.">
+  <title>Confluencia de Liderazgo · Comunidad de distribuidores independientes DXN en la Selva Central</title>
+  <meta name="description" content="Confluencia de Liderazgo: comunidad de distribuidores independientes DXN en la Selva Central del Perú. Café y bebidas con Ganoderma, formación y oportunidad de negocio. Primera edición: marzo 2027 en Pichanaki.">
   <meta name="theme-color" content="#0B5961">
 
   <!-- Open Graph / redes sociales.
@@ -63,6 +63,10 @@
   <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
   <symbol id="i-comillas" viewBox="0 0 48 48"><path fill="currentColor" d="M20 12C11 15 6 21.5 6 30a7 7 0 1 0 7-7c-.6 0-1.2 0-1.7.2C12.4 18.8 15.8 16 21.4 14.6zm22 0c-9 3-14 9.5-14 18a7 7 0 1 0 7-7c-.6 0-1.2 0-1.7.2.9-4.4 4.3-7.2 9.9-8.6z"/></symbol>
   <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z M11.5 13.5L20 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-ganoderma" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22c0-8 8-14 18-14s18 6 18 14c0 3-3 5-7 5H13c-4 0-7-2-7-5z"/><path d="M12 21c2-5 7-8 12-8s10 3 12 8"/><path d="M18 20c1.5-2.5 3.5-3.5 6-3.5s4.5 1 6 3.5"/><path d="M21 27c0 6-1 10-3 14h12c-2-4-3-8-3-14"/></g></symbol>
+  <symbol id="i-fabrica" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 41V21l10 6v-6l10 6v-6l10 6V9h8v32z"/><path d="M5 41h38M12 34h4M22 34h4M32 34h4"/></g></symbol>
+  <symbol id="i-persona" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="15" r="7"/><path d="M10 41v-3a14 14 0 0 1 28 0v3"/></g></symbol>
+  <symbol id="i-taza" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h26v8a12 12 0 0 1-12 12h-2A12 12 0 0 1 8 28z"/><path d="M34 23h3a5 5 0 0 1 0 10h-4"/><path d="M15 8c-2 3 2 4 0 7M22 7c-2 3 2 4 0 7M29 8c-2 3 2 4 0 7"/></g></symbol>
   <symbol id="i-ampliar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 8v5M8 10.5h5"/></g></symbol>
 
   <!-- Íconos de pilares (trazo propio, 48×48) -->
@@ -97,6 +101,7 @@
     <nav class="nav" id="menu-principal" aria-label="Menú principal">
       <ul class="nav__list">
         <li><a class="nav__link" href="#inicio">Inicio</a></li>
+        <li><a class="nav__link" href="#productos">Productos DXN</a></li>
         <li><a class="nav__link" href="#por-que">Por qué Confluencia</a></li>
         <li><a class="nav__link" href="#historia">Nuestra historia</a></li>
         <li><a class="nav__link" href="#se-parte">Sé parte</a></li>
@@ -203,16 +208,20 @@
     <!-- Capa fija sobre todas las slides: titular + CTA -->
     <div class="hero__inner container">
       <!-- Anuncio del evento -->
-      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span>Primera edición · Marzo 2027</p>
+      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span>Primera edición · Marzo 2027<span class="hero__badge-lugar"> · Pichanaki</span></p>
       <!-- BRIEF (sin número): titular principal -->
       <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular">Donde los ríos<br> <em>se encuentran</em></h1>
       <p class="hero__lema" data-brief="hero-lema">Expandiendo el propósito con DXN</p>
-      <p class="hero__sede"><svg aria-hidden="true"><use href="#i-ubicacion"/></svg><span>Te esperamos en <strong>Pichanaki</strong>, Selva Central del Perú</span></p>
+      <!-- Qué es, en una línea: deja claro que es una comunidad DXN -->
+      <p class="hero__desc" data-brief="hero-desc">Comunidad de <strong>distribuidores independientes DXN</strong> en la Selva Central: café y bebidas con Ganoderma, formación y tu propio negocio.</p>
       <div class="hero__ctas">
         <a class="btn btn--primary btn--lg" href="#se-parte">Quiero ser parte</a>
-        <a class="btn btn--ghost btn--lg" href="#historia">Conoce nuestra historia</a>
+        <a class="btn btn--ghost btn--lg" href="#productos">Ver productos DXN</a>
       </div>
     </div>
+
+    <!-- Productos DXN sobre el carrusel (solo pantallas grandes) -->
+    <img class="hero__productos" src="assets/img/productos/web/linea-1048.webp" srcset="assets/img/productos/web/linea-600.webp 600w, assets/img/productos/web/linea-1048.webp 1048w" sizes="(min-width: 1024px) 44vw, 1px" width="1048" height="396" alt="Línea de productos DXN: Zhi Mocha, Cocozhi, Spirulina Cereal, Lingzhi Coffee, Vita Café, Reishi Gano y Ganocelium" fetchpriority="high">
 
     <!-- Controles: el JS los activa (sin JS quedan ocultos) -->
     <div class="hero__controles" hidden>
@@ -239,6 +248,17 @@
       <path d="M0 70C220 20 420 110 720 70S1200 10 1440 50V120H0z" fill="currentColor" opacity=".45"/>
       <path d="M0 90C260 50 480 120 760 85S1220 40 1440 75V120H0z" fill="currentColor"/>
     </svg>
+    <!-- Franja de productos DXN (la lista se duplica para el desplazamiento continuo) -->
+    <a class="franja" href="#productos" aria-label="Ver productos DXN">
+      <div class="franja__pista">
+        <ul class="franja__lista">
+          <li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
+        </ul>
+        <ul class="franja__lista" aria-hidden="true">
+          <li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
+        </ul>
+      </div>
+    </a>
     <!-- Primera edición del evento -->
     <div class="container">
       <article class="evento" data-reveal aria-labelledby="titulo-evento">
@@ -280,7 +300,7 @@
       <div class="intro__cuerpo" data-reveal>
         <!-- BRIEF 2.1 -->
         <p class="lead" data-brief="2.1">Confluencia de Liderazgo es el resultado de la unión de ríos: una gran comunidad que se fortalece unida en un encuentro que se realiza cada tres meses. Así como el Chanchamayo y el Paucartambo se unen para formar el Perené, aquí cada historia suma a una corriente más grande.</p>
-        <p data-brief="2.1">Entre un encuentro y otro, te acompañamos con mentoría cercana, formación práctica y una red de líderes que comparten lo que saben. Avanzas a tu ritmo, pero nunca solo.</p>
+        <p data-brief="2.1">Reunimos a distribuidores independientes de <strong>DXN</strong> de toda la Selva Central. Entre un encuentro y otro, te acompañamos con mentoría cercana, formación práctica y una red de líderes que comparten lo que saben. Avanzas a tu ritmo, pero nunca solo.</p>
       </div>
     </div>
   </div>
@@ -375,6 +395,138 @@
 <!-- =========================================================
      2. POR QUÉ CONFLUENCIA
      ========================================================= -->
+<!-- =========================================================
+     PRODUCTOS DXN · qué es DXN, sus productos y cómo funciona
+     Reglas: sin afirmaciones médicas ni promesas de ingresos.
+     ========================================================= -->
+<section id="productos" class="productos section" aria-labelledby="titulo-productos">
+  <div class="container">
+
+    <!-- Qué es DXN -->
+    <div class="dxn">
+      <div class="dxn__texto" data-reveal>
+        <p class="eyebrow">Qué es DXN</p>
+        <h2 class="titulo-seccion" id="titulo-productos">La empresa del Ganoderma</h2>
+        <p class="lead" data-brief="dxn-que-es">DXN es una empresa fundada en Malasia en 1993 que cultiva y procesa su propio Ganoderma, un hongo muy usado en la tradición asiática, y con él elabora cafés, bebidas de cacao, cereales y suplementos alimenticios.</p>
+        <p data-brief="dxn-que-es">Sus productos no se venden en tiendas: llegan a las personas a través de <strong>distribuidores independientes</strong>, como Yuriko y su equipo.</p>
+        <!-- PENDIENTE: verificar las cifras con información oficial de DXN Perú -->
+        <ul class="dxn__datos" data-brief="dxn-cifras">
+          <li><strong>1993</strong><span>año de fundación</span></li>
+          <li><strong>Malasia</strong><span>país de origen</span></li>
+          <li><strong>+180</strong><span>países y regiones</span></li>
+        </ul>
+      </div>
+      <figure class="dxn__foto" data-reveal>
+        <img src="assets/img/productos/web/lingzhi-cocozhi-ganoderma-600.webp" srcset="assets/img/productos/web/lingzhi-cocozhi-ganoderma-600.webp 600w, assets/img/productos/web/lingzhi-cocozhi-ganoderma-1100.webp 1100w" sizes="(min-width: 1024px) 560px, 100vw" width="1100" height="746" loading="lazy" decoding="async" alt="Taza de café junto a los empaques de Lingzhi Coffee y Cocozhi y dos hongos Ganoderma">
+        <figcaption><svg aria-hidden="true"><use href="#i-ganoderma"/></svg>Ganoderma: el ingrediente que distingue a DXN</figcaption>
+      </figure>
+    </div>
+
+    <!-- Productos -->
+    <div class="catalogo">
+      <header class="catalogo__head" data-reveal>
+        <h3 class="titulo-sub">Productos que puedes conocer</h3>
+        <p>Para el día a día: se preparan en un minuto, en casa o en el trabajo.</p>
+      </header>
+      <ul class="productos__grid" data-brief="productos">
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/lingzhi-coffee-3en1-242.webp" width="242" height="364" loading="lazy" alt="Empaque de Lingzhi Coffee 3 en 1"></div>
+          <p class="producto__tipo">Café</p>
+          <h4 class="producto__nombre">Lingzhi Coffee 3 en 1</h4>
+          <p class="producto__desc">Café instantáneo con azúcar, cremora y extracto de Ganoderma.</p>
+        </li>
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/lingzhi-black-coffee-250.webp" srcset="assets/img/productos/web/lingzhi-black-coffee-250.webp 250w, assets/img/productos/web/lingzhi-black-coffee-500.webp 500w" sizes="200px" width="250" height="329" loading="lazy" alt="Empaque de Lingzhi Black Coffee"></div>
+          <p class="producto__tipo">Café</p>
+          <h4 class="producto__nombre">Lingzhi Black Coffee</h4>
+          <p class="producto__desc">Café negro instantáneo con extracto de Ganoderma.</p>
+        </li>
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/cocozhi-254.webp" width="254" height="344" loading="lazy" alt="Empaque de Cocozhi"></div>
+          <p class="producto__tipo">Cacao</p>
+          <h4 class="producto__nombre">Cocozhi</h4>
+          <p class="producto__desc">Bebida de cacao con extracto de Ganoderma.</p>
+        </li>
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/spirulina-cereal-250.webp" srcset="assets/img/productos/web/spirulina-cereal-250.webp 250w, assets/img/productos/web/spirulina-cereal-500.webp 500w" sizes="200px" width="250" height="325" loading="lazy" alt="Empaque de Spirulina Cereal"></div>
+          <p class="producto__tipo">Cereal</p>
+          <h4 class="producto__nombre">Spirulina Cereal</h4>
+          <p class="producto__desc">Cereal de trigo con espirulina, listo para preparar.</p>
+        </li>
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/vita-cafe-190.webp" width="190" height="347" loading="lazy" alt="Empaque de Vita Café"></div>
+          <p class="producto__tipo">Café</p>
+          <h4 class="producto__nombre">Vita Café</h4>
+          <p class="producto__desc">Café instantáneo 6 en 1 con extracto de Ganoderma.</p>
+        </li>
+        <li class="producto" data-reveal>
+          <div class="producto__img"><img src="assets/img/productos/web/reishi-ganocelium-154.webp" width="154" height="134" loading="lazy" alt="Frascos de Reishi Gano y Ganocelium"></div>
+          <p class="producto__tipo">Suplemento alimenticio</p>
+          <h4 class="producto__nombre">Reishi Gano y Ganocelium</h4>
+          <p class="producto__desc">Cápsulas elaboradas con Ganoderma.</p>
+        </li>
+      </ul>
+      <div class="catalogo__pie" data-reveal>
+        <p class="catalogo__aviso">Los productos DXN son alimentos y suplementos alimenticios: no son medicamentos ni reemplazan una alimentación equilibrada o la indicación de un profesional de la salud. La disponibilidad y las presentaciones pueden variar en el Perú.</p>
+        <a class="btn btn--whatsapp" href="https://wa.me/51960881653" data-wa-mensaje="catalogo" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pide el catálogo y precios</a>
+      </div>
+    </div>
+
+    <!-- Cómo funciona: venta directa / multinivel -->
+    <div class="modelo">
+      <header class="modelo__head" data-reveal>
+        <p class="eyebrow">Cómo funciona</p>
+        <h3 class="titulo-sub">Venta directa: de DXN a tu mesa, a través de personas</h3>
+        <p data-brief="dxn-modelo">DXN trabaja con un sistema de venta directa multinivel. En lugar de vender en supermercados, confía sus productos a distribuidores independientes que los recomiendan a su entorno. Cada distribuidor puede, si lo desea, formar y capacitar a su propio equipo.</p>
+      </header>
+      <ol class="flujo" data-reveal>
+        <li class="flujo__paso">
+          <span class="flujo__icono"><svg aria-hidden="true"><use href="#i-fabrica"/></svg></span>
+          <h4>DXN produce</h4>
+          <p>Cultiva el Ganoderma y elabora los productos.</p>
+        </li>
+        <li class="flujo__paso flujo__paso--tu">
+          <span class="flujo__icono"><svg aria-hidden="true"><use href="#i-persona"/></svg></span>
+          <h4>Tú los compartes</h4>
+          <p>Como distribuidor/a independiente, recomiendas y vendes los productos.</p>
+        </li>
+        <li class="flujo__paso">
+          <span class="flujo__icono"><svg aria-hidden="true"><use href="#i-taza"/></svg></span>
+          <h4>Tus clientes los disfrutan</h4>
+          <p>Familia, vecinos y amigos los reciben de alguien de confianza.</p>
+        </li>
+      </ol>
+      <div class="red" data-reveal>
+        <!-- Ilustración: tu equipo como ríos que confluyen -->
+        <svg class="red__svg" viewBox="0 0 520 260" role="img" aria-labelledby="red-titulo">
+          <title id="red-titulo">Ilustración: tú en el centro, tu equipo a tu alrededor y la comunidad Confluencia que los une</title>
+          <g fill="none" stroke-linecap="round">
+            <path class="red__rio" d="M40 40C120 60 180 90 260 130"/>
+            <path class="red__rio" d="M40 220C120 200 180 170 260 130"/>
+            <path class="red__rio" d="M480 40C400 60 340 90 260 130"/>
+            <path class="red__rio" d="M480 220C400 200 340 170 260 130"/>
+            <path class="red__rio red__rio--fino" d="M130 20C150 50 170 70 190 95"/>
+            <path class="red__rio red__rio--fino" d="M390 240C370 210 350 190 330 165"/>
+          </g>
+          <g class="red__nodos">
+            <circle cx="40" cy="40" r="14"/><circle cx="40" cy="220" r="14"/><circle cx="480" cy="40" r="14"/><circle cx="480" cy="220" r="14"/>
+            <circle cx="130" cy="20" r="9"/><circle cx="390" cy="240" r="9"/>
+          </g>
+          <circle class="red__centro" cx="260" cy="130" r="34"/>
+          <text x="260" y="136" text-anchor="middle" class="red__tu">Tú</text>
+        </svg>
+        <div class="red__texto">
+          <h4>Y no lo haces solo/a</h4>
+          <p data-brief="dxn-modelo">Si decides emprender, puedes invitar a otras personas y acompañarlas como hoy te acompañamos a ti. Confluencia es la comunidad que une todas esas corrientes: formación, mentoría y un gran encuentro cada tres meses.</p>
+          <p class="red__nota">Según el plan de DXN, un distribuidor gana por la venta de productos, propia y de su equipo; no por inscribir personas. No prometemos ingresos: los resultados dependen del trabajo de cada uno.</p>
+        </div>
+      </div>
+      <!-- Respaldo y aviso obligatorio -->
+      <p class="modelo__aviso"><img src="assets/img/logos/logo-dxn.png" width="366" height="344" loading="lazy" alt="DXN">Yuriko Rivas es distribuidora independiente de DXN. Este sitio no es un sitio oficial de DXN.</p>
+    </div>
+  </div>
+</section>
+
 <section id="por-que" class="por-que section" aria-labelledby="titulo-por-que">
   <div class="container">
     <header class="section__header" data-reveal>
@@ -421,15 +573,6 @@
       </ul>
     </div>
 
-    <!-- Respaldados por DXN · BRIEF 4.4 (logo DXN secundario) -->
-    <aside class="respaldo" aria-labelledby="titulo-respaldo" data-reveal>
-      <img class="respaldo__logo" src="assets/img/logos/logo-dxn.png" width="366" height="344" loading="lazy" decoding="async" alt="Logo de DXN">
-      <div class="respaldo__texto">
-        <h3 class="respaldo__titulo" id="titulo-respaldo">Respaldados por DXN</h3>
-        <p data-brief="4.4">Trabajamos con los productos de DXN, empresa fundada en Malasia en 1993 y presente en muchos países. Su respaldo nos permite ofrecer productos con trayectoria internacional, mientras Confluencia aporta lo nuestro: el acompañamiento y la comunidad.</p>
-        <p class="respaldo__nota">Yuriko Rivas es distribuidora independiente de DXN. Este sitio no es un sitio oficial de DXN.</p>
-      </div>
-    </aside>
 
     <!-- Testimonios · BRIEF 4.6 (3 provisionales) -->
     <div class="testimonios">
@@ -769,6 +912,7 @@
     <nav class="footer__nav" aria-label="Menú del pie de página">
       <ul>
         <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos DXN</a></li>
         <li><a href="#por-que">Por qué Confluencia</a></li>
         <li><a href="#historia">Nuestra historia</a></li>
         <li><a href="#se-parte">Sé parte</a></li>

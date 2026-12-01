@@ -31,6 +31,11 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 - `originales/`: fotos recibidas de las sesiones de liderazgo y la graduación 2026 (con los textos y logos superpuestos de la página de Facebook).
 - `web/`: versiones recortadas **sin** esos textos superpuestos, en 1200 px (visor) y 600 px (miniatura).
 
+## productos/
+- `originales/`: imágenes recibidas de los productos DXN (con licencia de uso).
+- `web/`: versiones sin fondo (WebP con transparencia) para la portada y las fichas: `linea-*` (toda la línea), `lingzhi-black-coffee-*`, `spirulina-cereal-*`, y recortes de la línea (`lingzhi-coffee-3en1`, `cocozhi`, `vita-cafe`, `reishi-ganocelium`). Los recortes son de baja resolución: conviene reemplazarlos por fotos oficiales individuales.
+- `lingzhi-cocozhi-ganoderma-*`: foto de ambiente para "Qué es DXN".
+
 ## testimonios/
 - `originales/testimonio-01…05.webp`: fotos recibidas.
 - `web/testimonio-0N-480.webp` y `-240.webp`: recortes verticales 4:5 centrados en la persona.

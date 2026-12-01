@@ -23,6 +23,7 @@ const WHATSAPP_MENSAJES = {
   // BRIEF 7.5: mensaje del botón flotante
   flotante: '¡Hola! Vi la web de Confluencia de Liderazgo y me gustaría recibir más información.',
   contacto: '¡Hola! Me gustaría conversar con Confluencia de Liderazgo.',
+  catalogo: '¡Hola! Me gustaría recibir el catálogo y los precios de los productos DXN.',
   evento: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).'
 };
 
@@ -91,7 +92,7 @@ const ASESOR = {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && header.classList.contains('menu-abierto')) cerrarMenu(true);
   });
-  window.matchMedia('(min-width: 1024px)').addEventListener('change', (mq) => { if (mq.matches) cerrarMenu(); });
+  window.matchMedia('(min-width: 1200px)').addEventListener('change', (mq) => { if (mq.matches) cerrarMenu(); });
 
   // Resaltado de la sección activa en el menú
   const links = $$('.nav__link');
