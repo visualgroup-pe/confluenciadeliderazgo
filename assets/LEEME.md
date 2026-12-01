@@ -12,7 +12,8 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 | `logo-confluencia-isotipo.png` | Solo el emblema circular, recortado del logo |
 | `favicon-32/180/192/512.png` | Favicon y apple-touch-icon, hechos a partir del isotipo |
 | `logo-dxn.png` | DXN sin fondo y recoloreado con la paleta (petróleo, dorado, marino) para el bloque "Respaldados por DXN" |
-| `logo-dxn-claro.png` | DXN en blanco y dorado para el footer oscuro |
+| `logo-dxn-claro.png` | DXN en blanco y dorado (reserva, hoy no se usa) |
+| `logo-dxn-blanco.png` | DXN todo en blanco, al costado del logo de Confluencia en header y footer |
 
 ## equipo/
 - `originales/yuriko-rivas-original.jpg`: foto de Yuriko (2000×1493).

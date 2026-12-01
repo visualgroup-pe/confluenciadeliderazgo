@@ -22,23 +22,24 @@ const WHATSAPP_NUMERO = '51960881653';
 const WHATSAPP_MENSAJES = {
   // BRIEF 7.5: mensaje del botón flotante
   flotante: '¡Hola! Vi la web de Confluencia de Liderazgo y me gustaría recibir más información.',
-  contacto: '¡Hola! Me gustaría conversar con Confluencia de Liderazgo.'
+  contacto: '¡Hola! Me gustaría conversar con Confluencia de Liderazgo.',
+  evento: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).'
 };
 
 // Asesor Confluencia: chat guiado que saluda desde el botón de WhatsApp (BRIEF 7.5).
 // Cada opción muestra una respuesta y ofrece seguir la conversación en WhatsApp
 // con el mensaje "wa" ya escrito. Si "wa" es null, se invita a escribir.
 const ASESOR = {
-  burbuja: '¡Hola! 👋 ¿Te ayudo a dar el primer paso?',
+  burbuja: '¡Hola! 👋 Te esperamos en Pichanaki en marzo 2027. ¿Te cuento más?',
   demoraBurbuja: 4000, // ms antes de mostrar el saludo (una vez por sesión)
   saludo: [
     '¡Hola! 👋 Soy el Asesor Confluencia.',
-    'Estoy aquí para ayudarte a conocer nuestra comunidad. ¿Qué te gustaría hacer?'
+    'La primera edición de Confluencia será en marzo de 2027, en Pichanaki. ¿En qué te puedo ayudar?'
   ],
   opciones: [
+    { texto: 'Primera edición 2027', respuesta: '¡Nos vemos en Pichanaki, Selva Central del Perú, en marzo de 2027! Escríbenos y te contamos todos los detalles apenas estén listos.', wa: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).' },
     { texto: 'Conocer los productos', respuesta: '¡Excelente elección! Te contamos qué productos hay y cómo adquirirlos, con información clara y sin compromiso.', wa: '¡Hola! Me gustaría conocer los productos DXN y cómo adquirirlos.' },
     { texto: 'Quiero emprender', respuesta: '¡Qué bueno que quieras crecer con nosotros! Te explicamos cómo funciona, paso a paso y con total transparencia.', wa: '¡Hola! Me interesa emprender con Confluencia de Liderazgo. ¿Podemos conversar?' },
-    { texto: 'Próximos eventos', respuesta: 'Te compartimos las fechas de las próximas charlas y encuentros en tu ciudad.', wa: '¡Hola! Quisiera información sobre los próximos eventos de Confluencia.' },
     { texto: 'Tengo otra pregunta', respuesta: 'Claro, escríbela aquí abajo y te la hacemos llegar por WhatsApp. 😊', wa: null }
   ],
   cta: 'Continuar en WhatsApp',

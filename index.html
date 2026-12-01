@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Confluencia de Liderazgo · Comunidad de líderes en la Selva Central del Perú</title>
-  <meta name="description" content="Confluencia de Liderazgo es la comunidad que encabeza Yuriko Rivas en la Selva Central del Perú: mentoría, formación y comunidad para crecer juntos en Pichanaki, La Merced, San Ramón, Satipo y Pangoa.">
+  <meta name="description" content="Confluencia de Liderazgo, primera edición: marzo 2027 en Pichanaki, Selva Central del Perú. Mentoría, formación y comunidad para líderes que quieren crecer juntos.">
   <meta name="theme-color" content="#0B5961">
 
   <!-- Open Graph / redes sociales.
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="es_PE">
   <meta property="og:site_name" content="Confluencia de Liderazgo">
   <meta property="og:title" content="Confluencia de Liderazgo · Donde los líderes se encuentran para crecer juntos">
-  <meta property="og:description" content="Comunidad de liderazgo en la Selva Central del Perú. Mentoría, formación, comunidad y bienestar.">
+  <meta property="og:description" content="Primera edición · Marzo 2027. Te esperamos en Pichanaki, Selva Central del Perú.">
   <meta property="og:image" content="assets/img/og/og-pichanaki.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -80,11 +80,14 @@
      ========================================================= -->
 <header class="header" id="header">
   <div class="header__inner container">
-    <a class="header__brand" href="#inicio" aria-label="Confluencia de Liderazgo, ir al inicio">
-      <!-- Versión blanca (sobre el carrusel) y a color (header sólido) -->
-      <img class="header__logo header__logo--claro" src="assets/img/logos/logo-confluencia-blanco-480.webp" srcset="assets/img/logos/logo-confluencia-blanco-480.webp 480w, assets/img/logos/logo-confluencia-blanco-960.webp 960w" sizes="190px" width="480" height="162" alt="Confluencia de Liderazgo">
-      <img class="header__logo header__logo--color" src="assets/img/logos/logo-confluencia-480.webp" srcset="assets/img/logos/logo-confluencia-480.webp 480w, assets/img/logos/logo-confluencia-960.webp 960w" sizes="190px" width="480" height="162" alt="" aria-hidden="true">
-    </a>
+    <!-- Marcas: Confluencia (principal) + DXN en blanco al costado -->
+    <div class="header__marcas">
+      <a class="header__brand" href="#inicio" aria-label="Confluencia de Liderazgo, ir al inicio">
+        <img class="header__logo" src="assets/img/logos/logo-confluencia-blanco-480.webp" srcset="assets/img/logos/logo-confluencia-blanco-480.webp 480w, assets/img/logos/logo-confluencia-blanco-960.webp 960w" sizes="190px" width="480" height="162" alt="Confluencia de Liderazgo">
+      </a>
+      <span class="header__sep" aria-hidden="true"></span>
+      <img class="header__dxn" src="assets/img/logos/logo-dxn-blanco.png" width="366" height="344" alt="DXN">
+    </div>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -132,7 +135,7 @@
           <p class="slide__region">Junín · Selva Central</p>
           <p class="slide__ciudad">Pichanaki</p>
           <!-- BRIEF (sin número): frase de la ciudad -->
-          <p class="slide__frase" data-brief="hero-frase-pichanaki">Donde el Perené nos recuerda que juntos llegamos más lejos.</p>
+          <p class="slide__frase" data-brief="hero-frase-pichanaki">Sede de la primera edición, en marzo de 2027.</p>
         </div>
       </div>
 
@@ -203,9 +206,11 @@
 
     <!-- Capa fija sobre todas las slides: titular + CTA -->
     <div class="hero__inner container">
-      <p class="hero__eyebrow">Confluencia de Liderazgo · Selva Central del Perú</p>
+      <!-- Anuncio del evento -->
+      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span>Primera edición · Marzo 2027</p>
       <!-- BRIEF (sin número): titular principal -->
       <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular">Donde los líderes se encuentran para <em>crecer juntos</em></h1>
+      <p class="hero__sede"><svg aria-hidden="true"><use href="#i-ubicacion"/></svg><span>Te esperamos en <strong>Pichanaki</strong>, Selva Central del Perú</span></p>
       <div class="hero__ctas">
         <a class="btn btn--primary btn--lg" href="#se-parte">Quiero ser parte</a>
         <a class="btn btn--ghost btn--lg" href="#historia">Conoce nuestra historia</a>
@@ -237,6 +242,27 @@
       <path d="M0 70C220 20 420 110 720 70S1200 10 1440 50V120H0z" fill="currentColor" opacity=".45"/>
       <path d="M0 90C260 50 480 120 760 85S1220 40 1440 75V120H0z" fill="currentColor"/>
     </svg>
+    <!-- Primera edición del evento -->
+    <div class="container">
+      <article class="evento" data-reveal aria-labelledby="titulo-evento">
+        <div class="evento__fecha" aria-hidden="true">
+          <span class="evento__mes">Marzo</span>
+          <span class="evento__anio">2027</span>
+        </div>
+        <div class="evento__texto">
+          <p class="evento__tag">Primera edición</p>
+          <h2 class="evento__titulo" id="titulo-evento">Te esperamos en <em>Pichanaki</em></h2>
+          <p class="evento__lugar"><svg aria-hidden="true"><use href="#i-ubicacion"/></svg>Pichanaki, Selva Central del Perú · Marzo 2027</p>
+          <!-- PENDIENTE: fecha exacta, lugar y programa -->
+          <p class="evento__nota" data-brief="evento-detalle">Fecha exacta, lugar y programa: muy pronto.</p>
+        </div>
+        <div class="evento__ctas">
+          <a class="btn btn--primary" href="#se-parte">Quiero ser parte</a>
+          <a class="btn btn--ghost" href="https://wa.me/51960881653" data-wa-mensaje="evento" target="_blank" rel="noopener">Pide información</a>
+        </div>
+      </article>
+    </div>
+
     <div class="container intro__grid">
       <div class="intro__texto" data-reveal>
         <p class="eyebrow">Qué es Confluencia</p>
@@ -471,9 +497,9 @@
         <li class="hito" data-reveal><span class="hito__anio">2018</span><div class="hito__card"><h4>Los inicios</h4><p>Yuriko da sus primeros pasos como distribuidora independiente en la Selva Central.</p></div></li>
         <li class="hito" data-reveal><span class="hito__anio">2019</span><div class="hito__card"><h4>Primer equipo</h4><p>Se forma el primer grupo de líderes en Pichanaki y La Merced.</p></div></li>
         <li class="hito" data-reveal><span class="hito__anio">2021</span><div class="hito__card"><h4>Formación constante</h4><p>Empiezan las capacitaciones periódicas, presenciales y virtuales.</p></div></li>
-        <li class="hito" data-reveal><span class="hito__anio">2023</span><div class="hito__card"><h4>Nace Confluencia</h4><p>La comunidad toma nombre e identidad propia: Confluencia de Liderazgo.</p></div></li>
+        <li class="hito" data-reveal><span class="hito__anio">2023</span><div class="hito__card"><h4>Un sueño en común</h4><p>Surge la idea de reunir a líderes de toda la Selva Central en un gran encuentro.</p></div></li>
         <li class="hito" data-reveal><span class="hito__anio">2025</span><div class="hito__card"><h4>Más ciudades</h4><p>Llegamos a Satipo, Pangoa y otras ciudades de la Selva Central.</p></div></li>
-        <li class="hito" data-reveal><span class="hito__anio">Hoy</span><div class="hito__card"><h4>Seguimos creciendo</h4><p>Nuevos líderes se suman a la corriente cada mes.</p></div></li>
+        <li class="hito hito--destacado" data-reveal><span class="hito__anio">Marzo 2027</span><div class="hito__card"><h4>Primera edición de Confluencia</h4><p>Nos reunimos por primera vez en Pichanaki, Selva Central del Perú. ¡Te esperamos!</p></div></li>
       </ol>
     </div>
 
@@ -733,8 +759,12 @@
   </svg>
   <div class="container footer__grid">
     <div class="footer__marca">
-      <img src="assets/img/logos/logo-confluencia-blanco-480.webp" width="480" height="162" loading="lazy" alt="Confluencia de Liderazgo">
-      <p>Comunidad de liderazgo en la Selva Central del Perú.</p>
+      <div class="footer__logos">
+        <img class="footer__logo" src="assets/img/logos/logo-confluencia-blanco-480.webp" width="480" height="162" loading="lazy" alt="Confluencia de Liderazgo">
+        <span class="footer__sep" aria-hidden="true"></span>
+        <img class="footer__dxn" src="assets/img/logos/logo-dxn-blanco.png" width="366" height="344" loading="lazy" alt="DXN">
+      </div>
+      <p>Primera edición · Marzo 2027 · Pichanaki, Selva Central del Perú.</p>
     </div>
     <nav class="footer__nav" aria-label="Menú del pie de página">
       <ul>
@@ -753,10 +783,6 @@
         <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
         <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
       </ul>
-      <div class="footer__dxn">
-        <img src="assets/img/logos/logo-dxn-claro.png" width="366" height="344" loading="lazy" alt="DXN">
-        <span>Productos DXN</span>
-      </div>
     </div>
   </div>
   <div class="container footer__legal">

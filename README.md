@@ -16,7 +16,8 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 
 | Marcador | Dónde está |
 |---|---|
-| `hero-titular` | Titular del carrusel ("Donde los líderes…") |
+| `hero-titular` | Titular del carrusel ("Donde los líderes…"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
+| `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
 | 1.3 · 1.4 · 1.5 · 3.4 | Cifras animadas: cambia el número en `data-contador` y el texto. 1.4 también es la lista de ciudades (chips) |
 | 2.1 | Qué es Confluencia (introducción) |
@@ -62,6 +63,7 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 - `--c-dorado` (decoración), `--c-dorado-claro` (botón principal y fondos oscuros), `--c-dorado-texto` (texto dorado sobre fondo claro, para cumplir AA).
 - `--c-crema`, `--c-tinta`, `--c-gris`: neutros.
 - `--f-titulos` / `--f-texto`: si cambias de fuente, actualiza también el `<link>` de Google Fonts en `index.html`.
+- Logos del header y del footer: Confluencia y, a su costado, DXN en blanco (`logo-dxn-blanco.png`). Por eso el header, al hacer scroll, se vuelve oscuro (`.header.is-solid`).
 - `--autoplay`: duración de cada slide del carrusel (6 s).
 
 ## Pendientes conocidos
