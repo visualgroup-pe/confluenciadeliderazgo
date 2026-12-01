@@ -63,7 +63,7 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 - `--c-petroleo`, `--c-marino`, `--c-rio`: colores del logo.
 - `--c-dorado` (decoración), `--c-dorado-claro` (botón principal y fondos oscuros), `--c-dorado-texto` (texto dorado sobre fondo claro, para cumplir AA).
 - `--c-crema`, `--c-tinta`, `--c-gris`: neutros.
-- `--f-titulos` / `--f-texto`: si cambias de fuente, actualiza también el `<link>` de Google Fonts en `index.html`.
+- `--f-titulos` / `--f-texto` (Montserrat, la familia del logo) y `--f-lectura` (Newsreader, para párrafos y citas). Si cambias de fuente, actualiza también el `<link>` de Google Fonts en `index.html` y `privacidad.html`.
 - Logos del header y del footer: Confluencia y, a su costado, DXN en blanco (`logo-dxn-blanco.png`). Por eso el header, al hacer scroll, se vuelve oscuro (`.header.is-solid`).
 - `--autoplay`: duración de cada slide del carrusel (6 s).
 

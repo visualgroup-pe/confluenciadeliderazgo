@@ -30,17 +30,17 @@ const WHATSAPP_MENSAJES = {
 // Cada opción muestra una respuesta y ofrece seguir la conversación en WhatsApp
 // con el mensaje "wa" ya escrito. Si "wa" es null, se invita a escribir.
 const ASESOR = {
-  burbuja: '¡Hola! 👋 Te esperamos en Pichanaki en marzo 2027. ¿Te cuento más?',
+  burbuja: '¡Hola! Te esperamos en Pichanaki en marzo 2027. ¿Te cuento más?',
   demoraBurbuja: 4000, // ms antes de mostrar el saludo (una vez por sesión)
   saludo: [
-    '¡Hola! 👋 Soy el Asesor Confluencia.',
+    '¡Hola! Soy el Asesor Confluencia.',
     'Somos una gran comunidad que se reúne cada tres meses. La primera edición será en marzo de 2027, en Pichanaki. ¿En qué te puedo ayudar?'
   ],
   opciones: [
     { texto: 'Primera edición 2027', respuesta: '¡Nos vemos en Pichanaki, en marzo de 2027! Será la primera de muchas: nos reuniremos cada tres meses. Escríbenos y te contamos los detalles.', wa: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).' },
     { texto: 'Conocer los productos', respuesta: '¡Excelente elección! Te contamos qué productos hay y cómo adquirirlos, con información clara y sin compromiso.', wa: '¡Hola! Me gustaría conocer los productos DXN y cómo adquirirlos.' },
     { texto: 'Quiero emprender', respuesta: '¡Qué bueno que quieras crecer con nosotros! Te explicamos cómo funciona, paso a paso y con total transparencia.', wa: '¡Hola! Me interesa emprender con Confluencia de Liderazgo. ¿Podemos conversar?' },
-    { texto: 'Tengo otra pregunta', respuesta: 'Claro, escríbela aquí abajo y te la hacemos llegar por WhatsApp. 😊', wa: null }
+    { texto: 'Tengo otra pregunta', respuesta: 'Claro, escríbela aquí abajo y te la hacemos llegar por WhatsApp.', wa: null }
   ],
   cta: 'Continuar en WhatsApp',
   despedida: '¡Listo! Abrimos WhatsApp con tu mensaje. Solo falta que lo envíes.',

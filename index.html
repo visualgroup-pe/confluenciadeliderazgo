@@ -26,10 +26,10 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/logos/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/logos/favicon-180.png">
 
-  <!-- Tipografías: Playfair Display (titulares) + Montserrat (texto, la misma familia visual del logo) -->
+  <!-- Tipografías: Montserrat (titulares e interfaz, la misma familia visual del logo) + Newsreader (lectura) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 
   <!-- Primera foto del carrusel con prioridad -->
   <link rel="preload" as="image" type="image/webp"
@@ -247,7 +247,7 @@
         </div>
         <div class="evento__texto">
           <p class="evento__tag">Primera edición</p>
-          <h2 class="evento__titulo" id="titulo-evento">Te esperamos en <em>Pichanaki</em></h2>
+          <h2 class="evento__titulo" id="titulo-evento">Te esperamos en Pichanaki</h2>
           <p class="evento__lugar"><svg aria-hidden="true"><use href="#i-ubicacion"/></svg>Pichanaki, Selva Central del Perú · Marzo 2027</p>
           <!-- PENDIENTE: fecha exacta, lugar y programa -->
           <p class="evento__nota" data-brief="evento-detalle">Fecha exacta, lugar y programa: muy pronto.</p>
@@ -274,7 +274,7 @@
     <div class="container intro__grid">
       <div class="intro__texto" data-reveal>
         <p class="eyebrow">Qué es Confluencia</p>
-        <h2 class="titulo-seccion">Como los ríos de la selva, <em>juntos somos más</em></h2>
+        <h2 class="titulo-seccion">Una comunidad que se reúne cada tres meses</h2>
       </div>
       <div class="intro__cuerpo" data-reveal>
         <!-- BRIEF 2.1 -->
@@ -300,9 +300,9 @@
   <div class="presencia section">
     <div class="container presencia__grid">
       <div class="presencia__texto" data-reveal>
-        <p class="eyebrow">Presencia</p>
-        <h2 class="titulo-seccion">Presentes en la <em>Selva Central</em></h2>
-        <p>Cada ciudad es un río que suma su corriente. Estas son las ciudades en las que hoy hay líderes de Confluencia.</p>
+        <p class="eyebrow">Ciudades</p>
+        <h2 class="titulo-seccion">Dónde estamos</h2>
+        <p>Hoy hay líderes de Confluencia en estas ciudades de la Selva Central.</p>
         <!-- BRIEF 1.4: lista de ciudades con presencia -->
         <ul class="chips" data-brief="1.4">
           <li><button class="chip chip--principal" type="button" data-punto="pichanaki">Pichanaki</button></li>
@@ -336,7 +336,7 @@
           </g>
           <!-- ríos -->
           <g class="mapa__rios" fill="none" stroke="url(#rio-grad)" stroke-linecap="round">
-            <path class="rio" d="M-30 380C20 362 60 345 85 330 110 314S118 292 124 284C135 268 148 258 162 252" stroke-width="5"/>
+            <path class="rio" d="M-30 380C20 362 60 345 85 330S105 318 110 314S118 292 124 284C135 268 148 258 162 252" stroke-width="5"/>
             <path class="rio" d="M-20 160C20 172 50 182 70 192S100 205 120 222S148 244 162 252" stroke-width="5"/>
             <path class="rio rio--principal" d="M162 252C200 240 250 222 300 226S370 232 420 236S520 238 625 222" stroke-width="9"/>
             <path class="rio" d="M540 470C520 440 500 420 480 395S455 360 452 330S440 270 430 238" stroke-width="4"/>
@@ -373,15 +373,10 @@
      2. POR QUÉ CONFLUENCIA
      ========================================================= -->
 <section id="por-que" class="por-que section" aria-labelledby="titulo-por-que">
-  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 50C300 110 520 10 800 60S1250 110 1440 40V120H0z" fill="currentColor" opacity=".45"/>
-    <path d="M0 80C280 120 540 40 820 80S1260 110 1440 70V120H0z" fill="currentColor"/>
-  </svg>
   <div class="container">
     <header class="section__header" data-reveal>
       <p class="eyebrow">Por qué Confluencia</p>
-      <h2 class="titulo-seccion" id="titulo-por-que">Cuatro corrientes que <em>te impulsan</em></h2>
-      <p class="section__intro">Creemos en el crecimiento integral: como persona, como líder y como parte de una comunidad.</p>
+      <h2 class="titulo-seccion" id="titulo-por-que">Lo que encuentras en Confluencia</h2>
     </header>
 
     <!-- Pilares · BRIEF 4.1–4.3 -->
@@ -412,7 +407,6 @@
     <div class="recibes" data-reveal>
       <div class="recibes__head">
         <h3 class="titulo-sub">Qué recibes al unirte</h3>
-        <p>Desde el primer día cuentas con un acompañamiento claro y honesto.</p>
       </div>
       <ul class="recibes__lista" data-brief="4.2">
         <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Bienvenida personalizada</strong><span>Una conversación para conocerte y entender qué buscas.</span></div></li>
@@ -436,7 +430,7 @@
 
     <!-- Testimonios · BRIEF 4.6 (3 provisionales) -->
     <div class="testimonios">
-      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Lo que dice nuestra comunidad</h3>
+      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Testimonios</h3>
       <ul class="testimonios__lista" aria-label="Testimonios">
         <li class="testimonio" data-reveal>
           <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
@@ -471,10 +465,6 @@
      3. NUESTRA HISTORIA
      ========================================================= -->
 <section id="historia" class="historia section" aria-labelledby="titulo-historia">
-  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 60C240 10 500 100 760 60S1220 0 1440 40V120H0z" fill="currentColor" opacity=".45"/>
-    <path d="M0 85C250 45 520 120 780 80S1230 35 1440 70V120H0z" fill="currentColor"/>
-  </svg>
   <div class="container">
 
     <!-- Relato de Yuriko · BRIEF 5.1–5.6 -->
@@ -487,8 +477,8 @@
         <figcaption><strong>Yuriko Rivas</strong><span>Fundadora de Confluencia de Liderazgo</span></figcaption>
       </figure>
       <div class="relato__texto" data-reveal>
-        <p class="eyebrow">Nuestra historia</p>
-        <h2 class="titulo-seccion" id="titulo-historia">Mi camino hasta <em>Confluencia</em></h2>
+        <p class="eyebrow">Yuriko Rivas</p>
+        <h2 class="titulo-seccion" id="titulo-historia">Mi historia</h2>
         <!-- BRIEF 5.1 --><p class="lead" data-brief="5.1">Soy Yuriko Rivas y crecí en la Selva Central, rodeada de ríos, cerros y gente trabajadora que no se rinde.</p>
         <!-- BRIEF 5.2 --><p data-brief="5.2">Conocí DXN buscando una forma de crecer sin dejar mi tierra. Al principio tenía más preguntas que respuestas, pero encontré personas dispuestas a enseñarme.</p>
         <!-- BRIEF 5.3 --><p data-brief="5.3">No fue un camino fácil: hubo días de dudas y metas que tardaron en llegar. Aprendí que la constancia y el acompañamiento hacen la diferencia.</p>
@@ -541,7 +531,7 @@
 
   <!-- Mini galería de eventos (placeholders) · lightbox en JS -->
   <div class="container galeria-wrap">
-    <h3 class="titulo-sub titulo-sub--centro" data-reveal>Momentos que nos unen</h3>
+    <h3 class="titulo-sub titulo-sub--centro" data-reveal>Galería</h3>
     <ul class="galeria" data-reveal>
       <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-01.svg" data-caption="Encuentro regional (foto pendiente)"><img src="assets/img/placeholders/evento-01.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: encuentro regional"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
       <li><button class="galeria__item" type="button" data-full="assets/img/placeholders/evento-02.svg" data-caption="Taller de liderazgo (foto pendiente)"><img src="assets/img/placeholders/evento-02.svg" width="1200" height="900" loading="lazy" alt="Foto pendiente: taller de liderazgo"><span class="galeria__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span></button></li>
@@ -557,14 +547,10 @@
      4. SÉ PARTE (sección que convierte)
      ========================================================= -->
 <section id="se-parte" class="se-parte section" aria-labelledby="titulo-se-parte">
-  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 40C260 100 520 20 780 60S1240 100 1440 50V120H0z" fill="currentColor" opacity=".45"/>
-    <path d="M0 75C270 115 530 50 800 85S1250 110 1440 80V120H0z" fill="currentColor"/>
-  </svg>
   <div class="container">
     <header class="section__header" data-reveal>
       <p class="eyebrow eyebrow--claro">Sé parte</p>
-      <h2 class="titulo-seccion" id="titulo-se-parte">Elige cómo <em>sumarte a la corriente</em></h2>
+      <h2 class="titulo-seccion" id="titulo-se-parte">Dos formas de sumarte</h2>
       <p class="section__intro">Hay dos caminos. Los dos empiezan con una conversación sin compromiso.</p>
     </header>
 
@@ -596,7 +582,7 @@
 
     <!-- 3 pasos · BRIEF 6.2 -->
     <div class="pasos-wrap">
-      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Unirte es simple</h3>
+      <h3 class="titulo-sub titulo-sub--centro" data-reveal>Cómo unirte</h3>
       <ol class="pasos" data-brief="6.2">
         <li class="paso" data-reveal><span class="paso__num" aria-hidden="true">1</span><h4>Escríbenos</h4><p>Completa el formulario o envíanos un WhatsApp. Te respondemos pronto.</p></li>
         <li class="paso" data-reveal><span class="paso__num" aria-hidden="true">2</span><h4>Conversemos</h4><p>Una charla breve para conocerte, resolver tus dudas y explicarte todo con claridad.</p></li>
@@ -703,15 +689,11 @@
      5. CONTACTO
      ========================================================= -->
 <section id="contacto" class="contacto section" aria-labelledby="titulo-contacto">
-  <svg class="onda onda--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 70C260 20 500 110 760 60S1230 20 1440 60V120H0z" fill="currentColor" opacity=".45"/>
-    <path d="M0 90C270 55 520 120 790 85S1240 50 1440 85V120H0z" fill="currentColor"/>
-  </svg>
   <div class="container contacto__grid">
     <div class="contacto__info" data-reveal>
       <p class="eyebrow">Contacto</p>
-      <h2 class="titulo-seccion" id="titulo-contacto">Conversemos, <em>estamos cerca</em></h2>
-      <p>Escríbenos por el medio que prefieras. Te respondemos personalmente.</p>
+      <h2 class="titulo-seccion" id="titulo-contacto">Escríbenos</h2>
+      <p>Por WhatsApp, correo o redes. Te responde una persona del equipo.</p>
 
       <!-- BRIEF 7.1: WhatsApp -->
       <a class="btn btn--whatsapp btn--lg contacto__wa" href="https://wa.me/51960881653" data-wa-mensaje="contacto" target="_blank" rel="noopener" data-brief="7.1">
@@ -814,7 +796,7 @@
   <div class="asesor__saludo" hidden>
     <button class="asesor__saludo-abrir" type="button">
       <span class="asesor__avatar asesor__avatar--sm" aria-hidden="true"><img src="assets/img/logos/favicon-192.png" width="192" height="192" alt=""></span>
-      <span class="asesor__saludo-texto"><strong>Asesor Confluencia</strong><span class="asesor__saludo-msg" data-brief="7.5">¡Hola! 👋 ¿Te ayudo a dar el primer paso?</span></span>
+      <span class="asesor__saludo-texto"><strong>Asesor Confluencia</strong><span class="asesor__saludo-msg" data-brief="7.5">¡Hola! Te esperamos en Pichanaki en marzo 2027. ¿Te cuento más?</span></span>
     </button>
     <button class="asesor__saludo-cerrar" type="button" aria-label="Cerrar saludo"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
   </div>
