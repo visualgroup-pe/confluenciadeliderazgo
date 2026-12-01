@@ -556,6 +556,7 @@ const ASESOR = {
     const abrir = () => {
       ocultarSaludo();
       panel.hidden = false;
+      raiz.classList.add('is-abierto');
       boton.setAttribute('aria-expanded', 'true');
       boton.setAttribute('aria-label', 'Cerrar chat con el Asesor Confluencia');
       $('.asesor__cerrar', panel).focus();
@@ -563,6 +564,7 @@ const ASESOR = {
     };
     const cerrar = (devolverFoco = true) => {
       panel.hidden = true;
+      raiz.classList.remove('is-abierto');
       boton.setAttribute('aria-expanded', 'false');
       boton.setAttribute('aria-label', 'Abrir chat con el Asesor Confluencia');
       if (devolverFoco) boton.focus();
