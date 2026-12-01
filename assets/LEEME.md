@@ -31,8 +31,12 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 - `originales/`: fotos recibidas de las sesiones de liderazgo y la graduación 2026 (con los textos y logos superpuestos de la página de Facebook).
 - `web/`: versiones recortadas **sin** esos textos superpuestos, en 1200 px (visor) y 600 px (miniatura).
 
-## testimonios/, placeholders/
-`testimonios/` está vacía: faltan las fotos. Mientras tanto se usa `placeholders/avatar.svg`.
+## testimonios/
+- `originales/testimonio-01…05.webp`: fotos recibidas.
+- `web/testimonio-0N-480.webp` y `-240.webp`: recortes verticales 4:5 centrados en la persona.
+
+## placeholders/
+`avatar.svg`: avatar neutro de reserva.
 
 ## Paleta extraída del logo
 | Rol | Color | Origen |

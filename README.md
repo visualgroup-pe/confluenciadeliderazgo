@@ -26,7 +26,7 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | 4.1 · 4.3 | Textos de los 4 pilares |
 | 4.2 | "Qué recibes al unirte" |
 | 4.4 | Bloque "Respaldados por DXN" |
-| 4.6 | Testimonios (texto, nombre, ciudad y foto) |
+| 4.6 | Testimonios: 5 con fotos reales del equipo, pero **nombres y textos provisionales**. Reemplazar por los nombres reales y sus palabras, con su permiso |
 | 5.1 – 5.6 | Relato de Yuriko |
 | 5.7 | Línea de tiempo (años e hitos) |
 | 5.8 | Cita destacada |
@@ -70,6 +70,6 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 ## Pendientes conocidos
 - Fotos de **La Merced** (640 px), **Satipo** (1000 px) y **Pichanaki** (1024 px) son de baja resolución para pantalla completa: conviene reemplazarlas por fotos de 1920 px o más.
 - La foto de **Satipo** muestra a tres mujeres reconocibles en primer plano: confirmar que hay permiso de las personas y licencia de uso de la foto.
-- Fotos de testimonios (hoy son placeholders) y textos del brief. La galería ya usa fotos reales; para cambiarlas, edita los `<li>` de `.galeria` en `index.html`.
+- Nombres y textos reales de los testimonios, y textos del brief. La galería ya usa fotos reales; para cambiarlas, edita los `<li>` de `.galeria` en `index.html`.
 - Dominio: cuando exista, poner URLs absolutas en las etiquetas Open Graph (`og:image`, `og:url`).
 - El aviso de privacidad es un borrador: completar datos y pedir revisión legal.

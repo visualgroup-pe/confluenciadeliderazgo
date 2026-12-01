@@ -315,6 +315,7 @@
           <li><button class="chip" type="button" data-punto="rio-negro">Río Negro</button></li>
           <li><button class="chip" type="button" data-punto="villa-rica">Villa Rica</button></li>
           <li><button class="chip" type="button" data-punto="oxapampa">Oxapampa</button></li>
+          <li><button class="chip" type="button" data-punto="tarma">Tarma</button></li>
         </ul>
       </div>
 
@@ -322,7 +323,7 @@
       <figure class="mapa" data-reveal>
         <svg class="mapa__svg" viewBox="-70 0 710 500" role="img" aria-labelledby="mapa-titulo mapa-desc">
           <title id="mapa-titulo">Mapa ilustrativo de la Selva Central</title>
-          <desc id="mapa-desc">Los ríos Chanchamayo y Paucartambo se unen para formar el río Perené. Puntos en Oxapampa, Villa Rica, San Ramón, La Merced, Perené, Pichanaki, Río Negro, Satipo, Mazamari y Pangoa.</desc>
+          <desc id="mapa-desc">Los ríos Chanchamayo y Paucartambo se unen para formar el río Perené. Puntos en Tarma, Oxapampa, Villa Rica, San Ramón, La Merced, Perené, Pichanaki, Río Negro, Satipo, Mazamari y Pangoa.</desc>
           <defs>
             <linearGradient id="rio-grad" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stop-color="#5BBFD6"/><stop offset="1" stop-color="#2868A0"/>
@@ -351,6 +352,7 @@
           <text x="250" y="212" class="mapa__rio-label">Río Perené</text>
           <!-- puntos (cx, cy aproximados por latitud/longitud) -->
           <g class="mapa__puntos">
+            <g class="punto" data-punto="tarma"><circle cx="-26" cy="378" r="6"/><text x="-50" y="405">Tarma</text></g>
             <g class="punto" data-punto="oxapampa"><circle cx="87" cy="74" r="6"/><text x="98" y="70">Oxapampa</text></g>
             <g class="punto" data-punto="villa-rica"><circle cx="152" cy="145" r="6"/><text x="163" y="141">Villa Rica</text></g>
             <g class="punto punto--principal" data-punto="la-merced"><circle cx="124" cy="284" r="8"/><text x="112" y="280" text-anchor="end">La Merced</text></g>
@@ -431,30 +433,33 @@
     <!-- Testimonios · BRIEF 4.6 (3 provisionales) -->
     <div class="testimonios">
       <h3 class="titulo-sub titulo-sub--centro" data-reveal>Testimonios</h3>
+      <!-- BRIEF 4.6 · Fotos reales del equipo. NOMBRES Y TEXTOS PROVISIONALES: reemplazar por los nombres
+           reales y las palabras de cada persona (con su permiso) antes de publicar -->
       <ul class="testimonios__lista" aria-label="Testimonios">
         <li class="testimonio" data-reveal>
-          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
-          <blockquote data-brief="4.6"><p>Llegué sin saber por dónde empezar. Lo que más valoro es que nunca me sentí sola: siempre hubo alguien para orientarme.</p></blockquote>
-          <div class="testimonio__autor">
-            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
-            <div><strong>Nombre Apellido</strong><span>Pichanaki</span></div>
-          </div>
+          <img class="testimonio__foto" src="assets/img/testimonios/web/testimonio-01-240.webp" srcset="assets/img/testimonios/web/testimonio-01-240.webp 240w, assets/img/testimonios/web/testimonio-01-480.webp 480w" sizes="(min-width: 1100px) 230px, (min-width: 768px) 40vw, 75vw" width="480" height="600" loading="lazy" decoding="async" alt="Mujer sonriente con saco verde saludando con la mano">
+          <blockquote data-brief="4.6"><p>Empecé con muchas dudas y hoy acompaño a otras mujeres de mi barrio. Lo que más valoro es que aquí nadie camina solo.</p></blockquote>
+          <p class="testimonio__autor"><strong data-brief="4.6">Rosa Quispe</strong><span>Pichanaki</span></p>
         </li>
         <li class="testimonio" data-reveal>
-          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
-          <blockquote data-brief="4.6"><p>Las capacitaciones me ayudaron a perder el miedo a hablar en público. Hoy acompaño a otras personas de mi ciudad.</p></blockquote>
-          <div class="testimonio__autor">
-            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
-            <div><strong>Nombre Apellido</strong><span>Satipo</span></div>
-          </div>
+          <img class="testimonio__foto" src="assets/img/testimonios/web/testimonio-02-240.webp" srcset="assets/img/testimonios/web/testimonio-02-240.webp 240w, assets/img/testimonios/web/testimonio-02-480.webp 480w" sizes="(min-width: 1100px) 230px, (min-width: 768px) 40vw, 75vw" width="480" height="600" loading="lazy" decoding="async" alt="Hombre con polo negro haciendo el gesto de pulgar arriba">
+          <blockquote data-brief="4.6"><p>Las sesiones de liderazgo me enseñaron a organizar mi tiempo y a hablar en público con más seguridad.</p></blockquote>
+          <p class="testimonio__autor"><strong data-brief="4.6">Carlos Mendoza</strong><span>Pichanaki</span></p>
         </li>
         <li class="testimonio" data-reveal>
-          <svg class="testimonio__comillas" aria-hidden="true"><use href="#i-comillas"/></svg>
-          <blockquote data-brief="4.6"><p>Encontré una comunidad que celebra cada logro, por pequeño que sea. Eso me motiva a seguir aprendiendo.</p></blockquote>
-          <div class="testimonio__autor">
-            <img src="assets/img/placeholders/avatar.svg" width="64" height="64" loading="lazy" alt="Foto pendiente del testimonio">
-            <div><strong>Nombre Apellido</strong><span>La Merced</span></div>
-          </div>
+          <img class="testimonio__foto" src="assets/img/testimonios/web/testimonio-03-240.webp" srcset="assets/img/testimonios/web/testimonio-03-240.webp 240w, assets/img/testimonios/web/testimonio-03-480.webp 480w" sizes="(min-width: 1100px) 230px, (min-width: 768px) 40vw, 75vw" width="480" height="600" loading="lazy" decoding="async" alt="Hombre sonriente sosteniendo su certificado de graduación">
+          <blockquote data-brief="4.6"><p>Mi graduación fue un día especial. Me demostró que con constancia y buenos mentores sí se puede aprender.</p></blockquote>
+          <p class="testimonio__autor"><strong data-brief="4.6">Luis Huamán</strong><span>Tarma</span></p>
+        </li>
+        <li class="testimonio" data-reveal>
+          <img class="testimonio__foto" src="assets/img/testimonios/web/testimonio-04-240.webp" srcset="assets/img/testimonios/web/testimonio-04-240.webp 240w, assets/img/testimonios/web/testimonio-04-480.webp 480w" sizes="(min-width: 1100px) 230px, (min-width: 768px) 40vw, 75vw" width="480" height="600" loading="lazy" decoding="async" alt="Mujer joven con abrigo azul sentada y sonriendo">
+          <blockquote data-brief="4.6"><p>Llegué tímida y sin experiencia. La comunidad me dio confianza y hoy me animo a guiar a otras personas.</p></blockquote>
+          <p class="testimonio__autor"><strong data-brief="4.6">Milagros Ccahuana</strong><span>Satipo</span></p>
+        </li>
+        <li class="testimonio" data-reveal>
+          <img class="testimonio__foto" src="assets/img/testimonios/web/testimonio-05-240.webp" srcset="assets/img/testimonios/web/testimonio-05-240.webp 240w, assets/img/testimonios/web/testimonio-05-480.webp 480w" sizes="(min-width: 1100px) 230px, (min-width: 768px) 40vw, 75vw" width="480" height="600" loading="lazy" decoding="async" alt="Mujer con lentes y polo blanco saludando junto a su puesto">
+          <blockquote data-brief="4.6"><p>Atiendo a mis clientes con información clara y honesta. Eso lo aprendí desde el primer día en Confluencia.</p></blockquote>
+          <p class="testimonio__autor"><strong data-brief="4.6">Elena Torres</strong><span>Pangoa</span></p>
         </li>
       </ul>
     </div>
@@ -643,7 +648,7 @@
             <option>Pichanaki</option><option>La Merced</option><option>San Ramón</option>
             <option>Satipo</option><option>Pangoa</option><option>Perené</option>
             <option>Mazamari</option><option>Río Negro</option><option>Villa Rica</option>
-            <option>Oxapampa</option><option>Chanchamayo</option>
+            <option>Oxapampa</option><option>Chanchamayo</option><option>Tarma</option>
             <option value="Otra">Otra</option>
           </select>
           <p class="campo__error" id="u-ciudad-error" aria-live="polite"></p>

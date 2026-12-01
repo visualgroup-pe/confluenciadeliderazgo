@@ -509,19 +509,19 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* Testimonios: grilla en escritorio, deslizable en móvil */
 .testimonios { margin-top: var(--sp-8); }
 .testimonios__lista {
-  display: grid; grid-auto-flow: column; grid-auto-columns: 86%; gap: var(--sp-4); margin-inline: calc(var(--gutter) * -1);
+  display: grid; grid-auto-flow: column; grid-auto-columns: 75%; gap: var(--sp-5); margin-inline: calc(var(--gutter) * -1);
   padding: var(--sp-2) var(--gutter) var(--sp-4); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
 }
-.testimonio { display: flex; flex-direction: column; scroll-snap-align: start; padding: var(--sp-2) 0 var(--sp-2) var(--sp-5); border-left: 3px solid var(--c-dorado); }
-.testimonio__comillas { display: none; }
-.testimonio blockquote { margin: 0 0 var(--sp-4); flex: 1; }
-.testimonio blockquote p { margin: 0; font-style: italic; font-size: 1.2rem !important; line-height: 1.5; color: var(--c-petroleo-900); }
-.testimonio__autor { display: flex; align-items: center; gap: var(--sp-3); }
-.testimonio__autor img { width: 48px; height: 48px; border-radius: 50%; }
+.testimonio { display: flex; flex-direction: column; scroll-snap-align: start; }
+.testimonio__foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-lg); margin-bottom: var(--sp-4); }
+.testimonio blockquote { margin: 0 0 var(--sp-3); padding-left: var(--sp-3); border-left: 3px solid var(--c-dorado); flex: 1; }
+.testimonio blockquote p { margin: 0; font-style: italic; font-size: 1.05rem !important; line-height: 1.5; color: var(--c-petroleo-900); }
+.testimonio__autor { margin: 0; padding-left: calc(var(--sp-3) + 3px); }
 .testimonio__autor strong { display: block; color: var(--c-tinta); }
 .testimonio__autor span { font-size: .875rem; color: var(--c-gris); }
-@media (min-width: 768px) {
-  .testimonios__lista { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding-inline: 0; }
+@media (min-width: 768px) { .testimonios__lista { grid-auto-columns: 38%; } }
+@media (min-width: 1100px) {
+  .testimonios__lista { grid-auto-flow: row; grid-template-columns: repeat(5, 1fr); grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding-inline: 0; }
 }
 
 /* ---------- 8. NUESTRA HISTORIA ---------- */
