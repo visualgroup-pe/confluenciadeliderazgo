@@ -23,6 +23,7 @@ const WHATSAPP_MENSAJES = {
   // BRIEF 7.5: mensaje del botón flotante
   flotante: '¡Hola! Vi la web de Confluencia de Liderazgo y me gustaría recibir más información.',
   contacto: '¡Hola! Me gustaría conversar con Confluencia de Liderazgo.',
+  pedido: '¡Hola! Quiero hacer un pedido de productos DXN con delivery. Estoy en: ',
   catalogo: '¡Hola! Me gustaría recibir el catálogo y los precios de los productos DXN.',
   evento: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).'
 };
@@ -39,7 +40,7 @@ const ASESOR = {
   ],
   opciones: [
     { texto: 'Primera edición 2027', respuesta: '¡Nos vemos en Pichanaki, en marzo de 2027! Será la primera de muchas: nos reuniremos cada tres meses. Escríbenos y te contamos los detalles.', wa: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).' },
-    { texto: 'Conocer los productos', respuesta: '¡Excelente elección! Te contamos qué productos hay y cómo adquirirlos, con información clara y sin compromiso.', wa: '¡Hola! Me gustaría conocer los productos DXN y cómo adquirirlos.' },
+    { texto: 'Conocer los productos', respuesta: '¡Excelente elección! Te contamos qué productos hay y sus precios. Además, tenemos delivery a toda la Selva Central.', wa: '¡Hola! Me gustaría conocer los productos DXN y cómo adquirirlos.' },
     { texto: 'Quiero emprender', respuesta: '¡Qué bueno que quieras crecer con nosotros! Te explicamos cómo funciona, paso a paso y con total transparencia.', wa: '¡Hola! Me interesa emprender con Confluencia de Liderazgo. ¿Podemos conversar?' },
     { texto: 'Tengo otra pregunta', respuesta: 'Claro, escríbela aquí abajo y te la hacemos llegar por WhatsApp.', wa: null }
   ],

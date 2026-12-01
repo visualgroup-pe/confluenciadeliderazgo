@@ -36,8 +36,8 @@
         imagesrcset="assets/img/ciudades/web/pichanaki-960.webp 960w, assets/img/ciudades/web/pichanaki-1920.webp 1920w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261201b">
-  <script src="js/main.js?v=20261201b" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261201c">
+  <script src="js/main.js?v=20261201c" defer></script>
 </head>
 <body>
 
@@ -67,6 +67,7 @@
   <symbol id="i-fabrica" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 41V21l10 6v-6l10 6v-6l10 6V9h8v32z"/><path d="M5 41h38M12 34h4M22 34h4M32 34h4"/></g></symbol>
   <symbol id="i-persona" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="15" r="7"/><path d="M10 41v-3a14 14 0 0 1 28 0v3"/></g></symbol>
   <symbol id="i-taza" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h26v8a12 12 0 0 1-12 12h-2A12 12 0 0 1 8 28z"/><path d="M34 23h3a5 5 0 0 1 0 10h-4"/><path d="M15 8c-2 3 2 4 0 7M22 7c-2 3 2 4 0 7M29 8c-2 3 2 4 0 7"/></g></symbol>
+  <symbol id="i-delivery" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h26v22H3z"/><path d="M29 18h8l6 7v8h-14"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/><path d="M8 18h10M8 24h6"/></g></symbol>
   <symbol id="i-ampliar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 8v5M8 10.5h5"/></g></symbol>
 
   <!-- Íconos de pilares (trazo propio, 48×48) -->
@@ -252,10 +253,10 @@
     <a class="franja" href="#productos" aria-label="Ver productos DXN">
       <div class="franja__pista">
         <ul class="franja__lista">
-          <li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
+          <li class="franja__destacado">Delivery a toda la Selva Central</li><li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
         </ul>
         <ul class="franja__lista" aria-hidden="true">
-          <li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
+          <li class="franja__destacado">Delivery a toda la Selva Central</li><li>Lingzhi Coffee 3 en 1</li><li>Lingzhi Black Coffee</li><li>Cocozhi</li><li>Spirulina Cereal</li><li>Zhi Mocha</li><li>Vita Café</li><li>Reishi Gano</li><li>Ganocelium</li>
         </ul>
       </div>
     </a>
@@ -466,6 +467,19 @@
           <p class="producto__desc">Cápsulas elaboradas con Ganoderma.</p>
         </li>
       </ul>
+      <!-- Delivery · BRIEF: confirmar ciudades, costos y tiempos de entrega -->
+      <div class="delivery" data-reveal data-brief="delivery">
+        <span class="delivery__icono"><svg aria-hidden="true"><use href="#i-delivery"/></svg></span>
+        <div class="delivery__texto">
+          <h3 class="delivery__titulo">Delivery de productos a toda la Selva Central</h3>
+          <p>Haz tu pedido por WhatsApp y te lo llevamos.</p>
+          <ul class="delivery__ciudades" aria-label="Ciudades con delivery">
+            <li>Pichanaki</li><li>La Merced</li><li>San Ramón</li><li>Satipo</li><li>Pangoa</li><li>Perené</li><li>Mazamari</li><li>Río Negro</li><li>Villa Rica</li><li>Oxapampa</li><li>Tarma</li>
+          </ul>
+        </div>
+        <a class="btn btn--primary btn--lg delivery__cta" href="https://wa.me/51960881653" data-wa-mensaje="pedido" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Haz tu pedido</a>
+      </div>
+
       <div class="catalogo__pie" data-reveal>
         <p class="catalogo__aviso">Los productos DXN son alimentos y suplementos alimenticios: no son medicamentos ni reemplazan una alimentación equilibrada o la indicación de un profesional de la salud. La disponibilidad y las presentaciones pueden variar en el Perú.</p>
         <a class="btn btn--whatsapp" href="https://wa.me/51960881653" data-wa-mensaje="catalogo" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pide el catálogo y precios</a>

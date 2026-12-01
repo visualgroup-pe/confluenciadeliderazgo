@@ -20,6 +20,7 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | `hero-lema` | Lema bajo el titular: "Expandiendo el propósito con DXN" |
 | `hero-desc` | Frase bajo el lema que explica qué es: "Comunidad de distribuidores independientes DXN…" |
 | `dxn-que-es`, `dxn-cifras` | Sección **Productos DXN**: qué es DXN y sus cifras (1993 · Malasia · +180 países). **Verificar con información oficial de DXN Perú** |
+| `delivery` | Bloque "Delivery de productos a toda la Selva Central": confirmar ciudades, costos y tiempos de entrega |
 | `productos` | Las 6 fichas de productos (nombre, tipo y descripción sin afirmaciones de salud) |
 | `dxn-modelo` | Cómo funciona la venta directa multinivel y el aviso "no prometemos ingresos" |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
