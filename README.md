@@ -77,3 +77,6 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 - Nombres y textos reales de los testimonios, y textos del brief. La galería ya usa fotos reales; para cambiarlas, edita los `<li>` de `.galeria` en `index.html`.
 - Dominio: cuando exista, poner URLs absolutas en las etiquetas Open Graph (`og:image`, `og:url`).
 - El aviso de privacidad es un borrador: completar datos y pedir revisión legal.
+
+## Si los cambios no se ven en el sitio publicado
+El sitio se publica con GitHub Pages desde la rama de trabajo y tarda 1 o 2 minutos en actualizarse. Para que los navegadores no sigan usando una versión guardada de los estilos, `index.html` y `privacidad.html` cargan `css/styles.css?v=…` y `js/main.js?v=…`: **cambia ese número cada vez que modifiques el CSS o el JS** (por ejemplo, la fecha). Si aun así no ves el cambio, recarga con Ctrl+F5 (Cmd+Shift+R en Mac).
