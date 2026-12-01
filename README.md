@@ -16,7 +16,7 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 
 | Marcador | Dónde está |
 |---|---|
-| `hero-titular` | Titular del carrusel ("Donde los líderes…"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
+| `hero-titular` | Titular del carrusel ("Donde los ríos se encuentran"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
 | `evento-calendario` | Ciclo trimestral (Mar · Jun · Set · Dic 2027): fechas y sedes de las próximas ediciones |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
