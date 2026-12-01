@@ -304,7 +304,13 @@ button, input, select, textarea { font: inherit; color: inherit; }
   font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--c-dorado-claro);
 }
 .hero__badge-punto { display: none; }
-.hero__sede { display: flex; align-items: flex-start; gap: var(--sp-2); max-width: 34rem; margin: calc(var(--sp-2) * -1) 0 var(--sp-5); font-size: var(--fs-lead); line-height: 1.4; text-shadow: 0 1px 10px rgba(0, 0, 0, .45); }
+.hero__lema {
+  display: flex; align-items: center; gap: var(--sp-3); margin: calc(var(--sp-2) * -1) 0 var(--sp-4);
+  font-size: clamp(.8rem, .72rem + .35vw, 1rem); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, .5);
+}
+.hero__lema::before { content: ""; width: 32px; height: 2px; flex: none; background: var(--c-dorado-claro); }
+.hero__sede { display: flex; align-items: flex-start; gap: var(--sp-2); max-width: 34rem; margin: 0 0 var(--sp-5); font-size: var(--fs-lead); line-height: 1.4; text-shadow: 0 1px 10px rgba(0, 0, 0, .45); }
 .hero__sede svg { width: 22px; height: 22px; flex: none; margin-top: 2px; color: var(--c-dorado-claro); }
 .hero__sede strong { color: var(--c-dorado-claro); font-weight: 700; }
 .hero__titulo { max-width: 15ch; margin-bottom: var(--sp-5); color: #fff; font-size: var(--fs-h1); line-height: 1.08; text-shadow: 0 2px 24px rgba(0, 0, 0, .35); }
@@ -315,6 +321,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero__ctas .btn { flex: 1 1 100%; min-height: 48px; padding-block: .7rem; }
   .hero__titulo { margin-bottom: var(--sp-4); }
   .hero__sede { font-size: .95rem; margin-bottom: var(--sp-4); }
+  .hero__lema { margin-bottom: var(--sp-3); gap: var(--sp-2); font-size: .72rem; letter-spacing: .08em; white-space: nowrap; }
+  .hero__lema::before { width: 18px; }
   .slide__frase { display: none; } /* en móvil la ciudad se muestra sin frase para dar aire al anuncio */
   .hero__inner { padding-bottom: calc(var(--onda-h) + 64px + 74px); }
 }
