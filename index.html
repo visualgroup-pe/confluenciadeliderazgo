@@ -169,18 +169,14 @@
         </div>
       </div>
 
-      <!-- Slide 4 · Satipo (PLACEHOLDER: falta foto) -->
-      <div class="slide slide--placeholder" role="group" aria-roledescription="diapositiva" aria-label="4 de 5: Satipo" data-ciudad="Satipo">
-        <div class="slide__media slide__media--placeholder" aria-hidden="true">
-          <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
-            <g fill="none" stroke="#fff" stroke-linecap="round">
-              <path d="M-50 640C250 560 420 720 700 610S1150 420 1650 480" stroke-width="70" opacity=".07"/>
-              <path d="M-50 760C300 700 480 820 760 700S1180 560 1650 600" stroke-width="40" opacity=".08"/>
-              <path d="M-50 520C260 470 460 560 720 500S1160 330 1650 360" stroke-width="3" opacity=".25"/>
-            </g>
-          </svg>
-          <span class="slide__marca-agua">Satipo</span>
-        </div>
+      <!-- Slide 4 · Satipo (foto de baja resolución: 1000 px) -->
+      <div class="slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 5: Satipo" data-ciudad="Satipo" style="--pos: 62% 50%">
+        <picture class="slide__media">
+          <img data-src="assets/img/ciudades/web/satipo-1920.webp"
+               data-srcset="assets/img/ciudades/web/satipo-960.webp 960w, assets/img/ciudades/web/satipo-1920.webp 1920w"
+               sizes="100vw" width="1920" height="1279" decoding="async"
+               alt="Río de aguas rápidas entre rocas y selva en Satipo, con tres mujeres sentadas en la orilla">
+        </picture>
         <div class="slide__caption">
           <p class="slide__region">Junín · Selva Central</p>
           <p class="slide__ciudad">Satipo</p>

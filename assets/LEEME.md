@@ -21,7 +21,7 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 - `web/yuriko-rivas-retrato-600.webp`, `web/yuriko-rivas-retrato-1100.webp`: recorte vertical 4:5 para "Nuestra historia".
 
 ## ciudades/
-- `originales/`: fotos recibidas, renombradas por ciudad (Pichanaki, La Merced, San Ramón, Pangoa). **Falta Satipo.**
+- `originales/`: fotos recibidas, renombradas por ciudad (Pichanaki, La Merced, San Ramón, Satipo, Pangoa).
 - `web/`: versiones WebP de 1920 y 960 px (`<ciudad>-1920.webp` / `<ciudad>-960.webp`).
 
 ## og/

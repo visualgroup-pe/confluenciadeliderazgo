@@ -45,7 +45,7 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 2. Crea dos versiones WebP (calidad ~80) en `assets/img/ciudades/web/`: `<ciudad>-1920.webp` (1920 px de ancho) y `<ciudad>-960.webp` (960 px). Sirve [Squoosh](https://squoosh.app) o cualquier editor.
 3. En `index.html`, dentro de `#carrusel-slides`, edita el bloque `.slide` de esa ciudad: rutas, `width`/`height`, `alt` y el encuadre `--pos` (por ejemplo `style="--pos: 40% 50%"` para mover el foco a la izquierda).
 4. **Primera slide:** usa `src`/`srcset` (carga con prioridad) y actualiza también el `<link rel="preload">` del `<head>`. **Las demás:** usan `data-src`/`data-srcset` (carga diferida).
-5. **Satipo** usa un placeholder: reemplaza `<div class="slide__media slide__media--placeholder">…</div>` por un `<picture class="slide__media">` igual al de las otras ciudades y quita la clase `slide--placeholder`.
+5. **Ciudad sin foto:** existe un estilo de placeholder (degradado de la marca con el nombre de la ciudad): usa `class="slide slide--placeholder"` y un `<div class="slide__media slide__media--placeholder">` en lugar del `<picture>`.
 
 Para agregar una ciudad, duplica un bloque `.slide` y actualiza `aria-label="N de M"` en todas. Los puntos de navegación (dots) se generan solos.
 
@@ -68,8 +68,8 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 - `--autoplay`: duración de cada slide del carrusel (6 s).
 
 ## Pendientes conocidos
-- Fotos de **La Merced** (640 px) y **Pichanaki** (1024 px) son de baja resolución para pantalla completa: conviene reemplazarlas por fotos de 1920 px o más.
-- Falta foto de **Satipo** (hoy es un placeholder).
+- Fotos de **La Merced** (640 px), **Satipo** (1000 px) y **Pichanaki** (1024 px) son de baja resolución para pantalla completa: conviene reemplazarlas por fotos de 1920 px o más.
+- La foto de **Satipo** muestra a tres mujeres reconocibles en primer plano: confirmar que hay permiso de las personas y licencia de uso de la foto.
 - Fotos de eventos y testimonios (hoy son placeholders) y textos del brief.
 - Dominio: cuando exista, poner URLs absolutas en las etiquetas Open Graph (`og:image`, `og:url`).
 - El aviso de privacidad es un borrador: completar datos y pedir revisión legal.
