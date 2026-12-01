@@ -18,8 +18,9 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 |---|---|
 | `hero-titular` | Titular del carrusel ("Donde los líderes…"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
+| `evento-calendario` | Ciclo trimestral (Mar · Jun · Set · Dic 2027): fechas y sedes de las próximas ediciones |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
-| 1.3 · 1.4 · 1.5 · 3.4 | Cifras animadas: cambia el número en `data-contador` y el texto. 1.4 también es la lista de ciudades (chips) |
+| 1.3 · 1.4 · 1.5 · 3.4 | Cifras animadas (3.4 hoy muestra "4 encuentros al año"): cambia el número en `data-contador` y el texto. 1.4 también es la lista de ciudades (chips) |
 | 2.1 | Qué es Confluencia (introducción) |
 | 2.4 · 2.5 · 2.6 | Misión, visión y valores |
 | 4.1 · 4.3 | Textos de los 4 pilares |

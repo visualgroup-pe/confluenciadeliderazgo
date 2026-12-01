@@ -392,7 +392,31 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .evento__nota { margin: 0; font-size: .875rem; color: #CFE6E8; }
 .evento__ctas { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
 .evento__ctas .btn { flex: 1 1 180px; }
+/* Ciclo trimestral */
+.evento__ciclo { padding-top: var(--sp-5); border-top: 1px solid rgba(255, 255, 255, .16); }
+.evento__ciclo-titulo { margin-bottom: var(--sp-4); font-family: var(--f-titulos); font-size: 1.25rem; }
+.evento__ciclo-titulo strong { color: var(--c-dorado-claro); font-weight: 600; }
+.ciclo { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-4); margin-bottom: var(--sp-3); }
+.ciclo__item { position: relative; display: grid; gap: 2px; padding-left: 26px; }
+.ciclo__item::before { /* punto del río */
+  content: ""; position: absolute; left: 0; top: 4px; width: 14px; height: 14px; border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, .7); background: transparent;
+}
+.ciclo__item.is-actual::before { border-color: var(--c-dorado-claro); background: var(--c-dorado-claro); box-shadow: 0 0 0 5px rgba(224, 179, 90, .25); }
+.ciclo__mes { font-weight: 700; }
+.ciclo__item.is-actual .ciclo__mes { color: var(--c-dorado-claro); }
+.ciclo__label { font-size: .8rem; color: #CFE6E8; }
+@media (min-width: 768px) {
+  .ciclo { grid-template-columns: repeat(4, 1fr); padding-top: 26px; }
+  .ciclo::before { /* corriente que une las ediciones */
+    content: ""; position: absolute; left: 7px; right: 12%; top: 6px; height: 2px;
+    background: linear-gradient(90deg, var(--c-dorado-claro), rgba(255, 255, 255, .35));
+  }
+  .ciclo__item { padding-left: 0; }
+  .ciclo__item::before { top: -27px; }
+}
 @media (min-width: 1024px) {
+  .evento__ciclo { grid-column: 1 / -1; }
   .evento { grid-template-columns: auto 1fr auto; align-items: center; gap: var(--sp-7); padding: var(--sp-7); }
   .evento__fecha { width: 150px; height: 150px; }
   .evento__anio { font-size: 2.6rem; }
