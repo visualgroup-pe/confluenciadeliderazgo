@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Foto de evento pendiente: Taller de liderazgo">
-  <rect width="1200" height="900" fill="#E9E1D2"/>
-  <g fill="none" stroke="#8C8172" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(552 352)">
-    <rect x="0" y="16" width="96" height="70" rx="10"/><circle cx="48" cy="51" r="19"/><path d="M30 16l8-14h20l8 14"/>
-  </g>
-  <text x="600" y="500" text-anchor="middle" fill="#5E5650" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="600">Taller de liderazgo</text>
-  <text x="600" y="545" text-anchor="middle" fill="#7A6F62" font-family="Montserrat, Arial, sans-serif" font-size="24">Foto pendiente</text>
-</svg>

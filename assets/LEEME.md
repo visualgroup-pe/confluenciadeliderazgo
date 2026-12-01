@@ -27,8 +27,12 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 ## og/
 - `og-pichanaki.jpg`: imagen de 1200×630 para compartir en redes (Open Graph).
 
-## eventos/, testimonios/, placeholders/
-`eventos/` y `testimonios/` están vacías: faltan las fotos reales. Mientras tanto, el sitio usa `placeholders/evento-01…06.svg` y `placeholders/avatar.svg`.
+## eventos/
+- `originales/`: fotos recibidas de las sesiones de liderazgo y la graduación 2026 (con los textos y logos superpuestos de la página de Facebook).
+- `web/`: versiones recortadas **sin** esos textos superpuestos, en 1200 px (visor) y 600 px (miniatura).
+
+## testimonios/, placeholders/
+`testimonios/` está vacía: faltan las fotos. Mientras tanto se usa `placeholders/avatar.svg`.
 
 ## Paleta extraída del logo
 | Rol | Color | Origen |
