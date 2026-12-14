@@ -16,13 +16,14 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 
 | Marcador | Dónde está |
 |---|---|
-| `hero-titular` | Titular del carrusel ("Donde los ríos se encuentran"). Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
+| `hero-titular` | Titular de la portada: "Estás invitado a la Confluencia de Liderazgo". Encima va el distintivo "Primera edición · Marzo 2027" y debajo "Te esperamos en Pichanaki…" |
 | `hero-lema` | Lema bajo el titular: "Expandiendo el propósito con DXN" |
 | `hero-desc` | Frase bajo el lema que explica qué es: "Comunidad de distribuidores independientes DXN…" |
 | `dxn-que-es`, `dxn-cifras` | Sección **Productos DXN**: qué es DXN y sus cifras (1993 · Malasia · +180 países). **Verificar con información oficial de DXN Perú** |
 | `delivery` | Bloque "Delivery de productos a toda la Selva Central": confirmar ciudades, costos y tiempos de entrega |
 | `productos` | Las 6 fichas de productos (nombre, tipo y descripción sin afirmaciones de salud) |
 | `dxn-modelo` | Cómo funciona la venta directa multinivel y el aviso "no prometemos ingresos" |
+| (sin marcador) `#invitacion` | Tarjeta "Déjanos tus datos y te contactaremos" con formulario (nombre, WhatsApp, ciudad). En escritorio flota a la derecha de la portada; en móvil va justo debajo. Envía los datos por WhatsApp |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
 | `evento-calendario` | Ciclo trimestral (Mar · Jun · Set · Dic 2027): fechas y sedes de las próximas ediciones |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |

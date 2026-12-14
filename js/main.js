@@ -32,7 +32,7 @@ const WHATSAPP_MENSAJES = {
 // Cada opción muestra una respuesta y ofrece seguir la conversación en WhatsApp
 // con el mensaje "wa" ya escrito. Si "wa" es null, se invita a escribir.
 const ASESOR = {
-  burbuja: '¡Hola! Te esperamos en Pichanaki en marzo 2027. ¿Te cuento más?',
+  burbuja: '¡Hola! Estás invitado a la Confluencia de Liderazgo, marzo 2027. ¿Te cuento más?',
   demoraBurbuja: 4000, // ms antes de mostrar el saludo (una vez por sesión)
   saludo: [
     '¡Hola! Soy el Asesor Confluencia.',
@@ -392,6 +392,28 @@ const ASESOR = {
         : `Si WhatsApp no se abrió, <a href="${url}" target="_blank" rel="noopener">toca aquí para enviarlo</a>.`;
     }
   };
+
+  // Formulario de invitación (portada): "Déjanos tus datos y te contactaremos"
+  const fInv = $('#formulario-invitacion');
+  if (fInv) {
+    fInv.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = fInv.elements;
+      let ok = mostrarError(f.nombre, 'inv-nombre-error', f.nombre.value.trim().length < 3 ? 'Escribe tu nombre (mínimo 3 letras).' : '');
+      const tel = limpiarTel(f.whatsapp.value);
+      ok = mostrarError(f.whatsapp, 'inv-whatsapp-error', !/^9\d{8}$/.test(tel) ? 'Ingresa un celular válido de 9 dígitos que empiece con 9.' : '') && ok;
+      ok = mostrarError(f.ciudad, 'inv-ciudad-error', !f.ciudad.value ? 'Elige tu ciudad.' : '') && ok;
+      ok = mostrarError(f.privacidad, 'inv-privacidad-error', !f.privacidad.checked ? 'Debes aceptar el aviso de privacidad.' : '') && ok;
+      if (!ok) { fInv.querySelector('[aria-invalid="true"]').focus(); return; }
+      abrirWhatsApp(fInv, [
+        '¡Hola! Quiero mi invitación a la Confluencia de Liderazgo (marzo 2027, Pichanaki).',
+        '',
+        `• Nombre: ${f.nombre.value.trim()}`,
+        `• WhatsApp: +51 ${tel}`,
+        `• Ciudad: ${f.ciudad.value}`
+      ].join('\n'));
+    });
+  }
 
   // Formulario "Quiero ser parte"
   const fUnete = $('#formulario-unete');

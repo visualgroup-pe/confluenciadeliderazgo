@@ -306,31 +306,22 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hero__badge-punto { display: none; }
 .hero__desc { max-width: 34rem; margin: 0 0 var(--sp-5); font-size: var(--fs-lead); line-height: 1.45; text-shadow: 0 1px 10px rgba(0, 0, 0, .5); }
 .hero__desc strong { color: var(--c-dorado-claro); font-weight: 700; }
-/* Productos sobre el carrusel: solo en pantallas grandes */
-.hero__productos { display: none; }
-@media (min-width: 1024px) {
-  .hero__productos {
-    /* Ocupa solo el espacio libre entre el header y el rótulo de la ciudad: en pantallas bajas se achica */
-    display: block; position: absolute; z-index: 3; right: var(--gutter);
-    top: calc(var(--header-h) + 24px); bottom: calc(var(--onda-h) + 196px);
-    width: min(40vw, 560px); height: calc(100% - var(--header-h) - var(--onda-h) - 220px); max-height: 340px;
-    margin-block: auto; /* centrada en el espacio libre */
-    object-fit: contain; object-position: center; filter: drop-shadow(0 24px 30px rgba(0, 0, 0, .55)); pointer-events: none;
-  }
-  /* Rótulo de la ciudad compacto, debajo de los productos */
-  .slide__caption { bottom: calc(var(--onda-h) + 76px); padding: var(--sp-2) var(--sp-4); max-width: 30rem; }
-  .slide__ciudad { font-size: 1.75rem; }
-  .slide__frase { font-size: .9rem; }
-  .hero__inner > * { max-width: min(46vw, 600px); }
+/* Titular de invitación: "Confluencia de Liderazgo" en su propia línea */
+.hero__titulo em { display: block; }
+@media (min-width: 768px) { .hero .hero__titulo { font-size: clamp(2.6rem, 1.4rem + 3.2vw, 4.1rem); } }
+/* Pantallas de altura media (laptops): portada más compacta */
+@media (min-width: 768px) and (max-height: 879px) {
+  .hero .hero__titulo { font-size: clamp(2.2rem, 1.3rem + 2.2vw, 2.9rem); margin-bottom: var(--sp-3); }
+  .hero__badge, .hero__lema { margin-bottom: var(--sp-3); }
+  .hero__desc { font-size: 1rem; margin-bottom: var(--sp-4); }
 }
 /* Pantallas anchas pero bajas (laptops, zoom del navegador): titular y textos más compactos */
 @media (min-width: 768px) and (max-height: 720px) {
-  .hero__titulo { font-size: clamp(2.2rem, 1.2rem + 3vw, 3.4rem); margin-bottom: var(--sp-3); }
+  .hero .hero__titulo { font-size: clamp(2.2rem, 1.2rem + 3vw, 3.4rem); margin-bottom: var(--sp-3); }
   .hero__badge { margin-bottom: var(--sp-3); }
   .hero__desc { font-size: 1rem; margin-bottom: var(--sp-4); }
   .hero__inner { padding-bottom: calc(var(--onda-h) + 96px); }
 }
-@media (min-width: 1440px) { .hero__productos { right: calc((100vw - var(--max-w)) / 2); } }
 .hero__lema {
   display: flex; align-items: center; gap: var(--sp-3); margin: calc(var(--sp-2) * -1) 0 var(--sp-4);
   font-size: clamp(.8rem, .72rem + .35vw, 1rem); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
@@ -402,6 +393,53 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 1024px) {
   .intro__grid { grid-template-columns: 5fr 6fr; gap: var(--sp-8); align-items: start; }
   .intro__texto .titulo-seccion { margin-bottom: 0; }
+}
+
+/* ---------- Invitación: "Déjanos tus datos y te contactaremos" ----------
+   Móvil y tablet: primer bloque bajo la portada.
+   Escritorio (≥1024 px de ancho y ≥700 px de alto): flota a la derecha del carrusel. */
+.invitacion { position: relative; z-index: 5; padding: var(--sp-6) var(--gutter) var(--sp-7); }
+.invitacion__card {
+  max-width: 520px; margin: 0 auto; padding: var(--sp-5); border-top: 6px solid var(--c-dorado-claro);
+  border-radius: var(--r-lg); background: #fff; color: var(--c-tinta); box-shadow: 0 24px 50px -24px rgba(5, 30, 36, .55);
+}
+.invitacion__productos { display: block; width: 100%; height: auto; margin: 0 auto var(--sp-3); filter: drop-shadow(0 12px 14px rgba(23, 41, 44, .25)); }
+.invitacion__fecha { display: inline-block; margin: 0 0 var(--sp-2); padding: .3rem .7rem; border-radius: var(--r-sm); background: var(--c-petroleo-900); color: var(--c-dorado-claro); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.invitacion__titulo { margin-bottom: var(--sp-4); font-size: clamp(1.3rem, 1.15rem + .6vw, 1.55rem); }
+.invitacion__form .campo { margin-bottom: var(--sp-3); }
+.invitacion__form .campo label { font-size: .85rem; }
+.invitacion__ayuda { margin: var(--sp-2) 0 0; font-size: .8rem; text-align: center; color: var(--c-gris); }
+@media (min-width: 1024px) and (min-height: 700px) {
+  .invitacion {
+    position: absolute; padding: 0; width: min(400px, 36vw);
+    right: max(var(--gutter), calc((100% - var(--max-w)) / 2));
+    bottom: calc(100% + var(--onda-h) + 76px);
+  }
+  .invitacion__card { max-width: none; padding: var(--sp-4) var(--sp-5) var(--sp-4); }
+  .invitacion__productos { width: 94%; margin-top: -72px; } /* los productos "asoman" sobre la tarjeta */
+  .hero__inner > * { max-width: min(50vw, 620px); }
+  /* El rótulo de la ciudad pasa abajo a la izquierda para no chocar con la tarjeta */
+  .slide__caption {
+    left: max(var(--gutter), calc((100% - var(--max-w)) / 2)); right: auto; max-width: 24rem; text-align: left;
+    bottom: calc(var(--onda-h) + 76px); padding: var(--sp-2) var(--sp-4);
+    border-right: 0; border-left: 3px solid var(--c-dorado-claro); background: linear-gradient(90deg, rgba(5, 30, 36, .6), rgba(5, 30, 36, 0));
+  }
+  .slide__ciudad { font-size: 1.4rem; }
+  .slide__frase { display: none; }
+  .hero__inner { padding-bottom: calc(var(--onda-h) + 160px); }
+}
+/* Escritorio bajo (laptops): tarjeta compacta, sin imagen de productos ni etiqueta de fecha */
+@media (min-width: 1024px) and (min-height: 700px) and (max-height: 879px) {
+  .invitacion__productos, .invitacion__fecha { display: none; }
+  .invitacion__card { padding: var(--sp-4) var(--sp-5); }
+  .invitacion__titulo { font-size: 1.15rem; margin-bottom: var(--sp-3); }
+  .invitacion__form .campo { margin-bottom: var(--sp-2); }
+  .invitacion__form .campo label { margin-bottom: 2px; }
+  .invitacion__form .campo input:not([type="checkbox"]), .invitacion__form .campo select { min-height: 42px; padding-block: .5rem; }
+  .invitacion__ayuda { margin-top: 6px; }
+}
+@media (min-width: 1024px) and (min-height: 700px) and (max-height: 879px) {
+  .invitacion__card { max-height: calc(100vh - var(--header-h) - var(--onda-h) - 92px); overflow-y: auto; }
 }
 
 /* Franja de productos */
