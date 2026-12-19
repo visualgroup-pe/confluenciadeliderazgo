@@ -5,7 +5,7 @@
      0. Configuración (número de WhatsApp y mensajes)
      1. Utilidades
      2. Header: fondo sólido, menú móvil y sección activa
-     3. Carrusel de ciudades
+     3. Carrusel de la comunidad
      4. Animaciones de aparición y contadores
      5. Mapa de presencia (chips ↔ puntos)
      6. Línea de tiempo
@@ -170,8 +170,8 @@ const ASESOR = {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'dot';
-      b.setAttribute('aria-label', `Ver ${slide.dataset.ciudad}`);
-      b.innerHTML = `<span class="dot__label" aria-hidden="true">${slide.dataset.ciudad}</span>`;
+      b.setAttribute('aria-label', `Ver ${(slide.dataset.titulo || slide.dataset.ciudad)}`);
+      b.innerHTML = `<span class="dot__label" aria-hidden="true">${(slide.dataset.titulo || slide.dataset.ciudad)}</span>`;
       b.addEventListener('click', () => { irA(i, true); });
       dotsWrap.appendChild(b);
       return b;
@@ -207,7 +207,7 @@ const ASESOR = {
       marcar();
       reiniciarProgreso();
       // Anuncio para lectores de pantalla solo cuando el cambio lo hace la persona
-      if (manual) anuncio.textContent = `${slides[nuevo].dataset.ciudad}, ${nuevo + 1} de ${slides.length}`;
+      if (manual) anuncio.textContent = `${(slides[nuevo].dataset.titulo || slides[nuevo].dataset.ciudad)}, ${nuevo + 1} de ${slides.length}`;
       cargarSlide(slides[(nuevo + 1) % slides.length]);
     }
 

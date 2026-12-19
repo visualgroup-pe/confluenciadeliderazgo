@@ -48,6 +48,8 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | `privacidad-*` | Fecha, DNI/RUC y domicilio en `privacidad.html` |
 
 ## Cambiar fotos del carrusel
+El carrusel de la portada usa fotos reales de la comunidad (`assets/img/eventos/hero/`), no paisajes. Los pasos son los mismos con esas rutas; el título de cada foto va en `data-titulo`.
+
 1. Guarda la foto original en `assets/img/ciudades/originales/` (no se modifica nunca).
 2. Crea dos versiones WebP (calidad ~80) en `assets/img/ciudades/web/`: `<ciudad>-1920.webp` (1920 px de ancho) y `<ciudad>-960.webp` (960 px). Sirve [Squoosh](https://squoosh.app) o cualquier editor.
 3. En `index.html`, dentro de `#carrusel-slides`, edita el bloque `.slide` de esa ciudad: rutas, `width`/`height`, `alt` y el encuadre `--pos` (por ejemplo `style="--pos: 40% 50%"` para mover el foco a la izquierda).
