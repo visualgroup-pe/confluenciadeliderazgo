@@ -940,6 +940,33 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .form__estado { margin: var(--sp-3) 0 0; font-size: .9rem; font-weight: 600; color: var(--c-petroleo); }
 .form__estado:empty { display: none; }
 
+/* ---------- 9b. SÍGUENOS (redes) ---------- */
+.redes-sec { background: #fff; }
+.redes-cards { display: grid; gap: var(--sp-4); }
+@media (min-width: 768px) { .redes-cards { grid-template-columns: repeat(3, 1fr); } }
+.red-card {
+  display: grid; gap: 2px; padding: var(--sp-5); border-radius: var(--r-lg); color: #fff; text-decoration: none;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+}
+.red-card:hover { color: #fff; transform: translateY(-3px); box-shadow: var(--sombra-2); }
+.red-card svg { width: 36px; height: 36px; margin-bottom: var(--sp-3); }
+.red-card--ig { background: linear-gradient(135deg, #7B2D8E 0%, #C1355B 55%, #E07A2E 100%); }
+.red-card--tt { background: #111; }
+.red-card--fb { background: #1B5BC4; }
+.red-card__red { font-size: 1.35rem; font-weight: 800; }
+.red-card__user { font-size: .9rem; opacity: .9; overflow-wrap: anywhere; }
+.red-card__cta { margin-top: var(--sp-3); font-size: .85rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.tiktok-embed-wrap { margin-top: var(--sp-6); }
+.tiktok-embed-wrap__aviso {
+  display: grid; gap: var(--sp-4); align-items: center; padding: var(--sp-5); border: 1px dashed var(--c-borde); border-radius: var(--r-lg); background: var(--c-crema);
+}
+.tiktok-embed-wrap__aviso p { margin: 0; color: var(--c-gris); }
+.tiktok-embed-wrap__aviso p strong { color: var(--c-tinta); }
+@media (min-width: 768px) { .tiktok-embed-wrap__aviso { grid-template-columns: 1fr auto; } }
+.tiktok-embed-wrap__contenido { display: flex; justify-content: center; }
+.tiktok-embed-wrap__contenido[hidden], .tiktok-embed-wrap__aviso[hidden] { display: none; }
+.nav__link, .nav__cta { white-space: nowrap; }
+
 /* ---------- 10. CONTACTO ---------- */
 .contacto { background: var(--c-crema); }
 .contacto .onda { color: var(--c-crema); }

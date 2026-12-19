@@ -36,8 +36,8 @@
         imagesrcset="assets/img/eventos/hero/graduacion-2026-grupo-800.webp 800w, assets/img/eventos/hero/graduacion-2026-grupo-1600.webp 1600w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261221">
-  <script src="js/main.js?v=20261221" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261222">
+  <script src="js/main.js?v=20261222" defer></script>
 </head>
 <body>
 
@@ -981,6 +981,53 @@
 <!-- =========================================================
      5. CONTACTO
      ========================================================= -->
+<!-- =========================================================
+     SÍGUENOS · redes oficiales, reels y posts
+     Los videos de TikTok se cargan solo si la persona lo pide
+     (así no se cargan servicios externos sin permiso).
+     ========================================================= -->
+<section id="redes" class="redes-sec section" aria-labelledby="titulo-redes">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <p class="eyebrow">Síguenos</p>
+      <h2 class="titulo-seccion" id="titulo-redes">Vive la Confluencia en redes</h2>
+      <p class="section__intro">Reels, fotos y novedades del evento, día a día.</p>
+    </header>
+    <ul class="redes-cards" data-reveal>
+      <li><a class="red-card red-card--ig" href="https://www.instagram.com/confluenciadeliderazgo.dxnperu/" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-instagram"/></svg>
+        <span class="red-card__red">Instagram</span>
+        <span class="red-card__user">@confluenciadeliderazgo.dxnperu</span>
+        <span class="red-card__cta">Ver reels y posts</span>
+      </a></li>
+      <li><a class="red-card red-card--tt" href="https://www.tiktok.com/@confluenciadeliderazgo" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+        <span class="red-card__red">TikTok</span>
+        <span class="red-card__user">@confluenciadeliderazgo</span>
+        <span class="red-card__cta">Ver videos</span>
+      </a></li>
+      <li><a class="red-card red-card--fb" href="https://www.facebook.com/profile.php?id=61597021473082" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-facebook"/></svg>
+        <span class="red-card__red">Facebook</span>
+        <span class="red-card__user">Confluencia de Liderazgo</span>
+        <span class="red-card__cta">Ver publicaciones</span>
+      </a></li>
+    </ul>
+    <!-- Videos de TikTok dentro de la página (bajo demanda) -->
+    <div class="tiktok-embed-wrap" data-reveal>
+      <div class="tiktok-embed-wrap__aviso">
+        <p><strong>Mira nuestros últimos videos de TikTok aquí mismo.</strong> Al cargarlos, TikTok puede usar cookies propias.</p>
+        <button class="btn btn--primary" type="button" id="cargar-tiktok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>Cargar videos</button>
+      </div>
+      <div class="tiktok-embed-wrap__contenido" hidden>
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@confluenciadeliderazgo" data-unique-id="confluenciadeliderazgo" data-embed-type="creator" style="max-width: 780px; min-width: 288px;">
+          <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@confluenciadeliderazgo">@confluenciadeliderazgo</a></section>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="contacto" class="contacto section" aria-labelledby="titulo-contacto">
   <div class="container contacto__grid">
     <div class="contacto__info" data-reveal>
@@ -1002,12 +1049,11 @@
         <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><span data-brief="7.4">Lunes a sábado, de 9:00 a. m. a 7:00 p. m.</span></li>
       </ul>
 
-      <!-- BRIEF 7.3: redes sociales (enlaces provisionales) -->
+      <!-- Redes sociales oficiales de Confluencia de Liderazgo -->
       <ul class="redes" aria-label="Redes sociales" data-brief="7.3">
-        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
-        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
-        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
-        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="https://www.instagram.com/confluenciadeliderazgo.dxnperu/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61597021473082" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@confluenciadeliderazgo" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
       </ul>
     </div>
 
@@ -1066,10 +1112,9 @@
     </nav>
     <div class="footer__redes">
       <ul class="redes redes--claro" aria-label="Redes sociales">
-        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
-        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
-        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
-        <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="https://www.instagram.com/confluenciadeliderazgo.dxnperu/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61597021473082" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@confluenciadeliderazgo" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
       </ul>
     </div>
   </div>

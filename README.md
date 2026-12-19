@@ -42,7 +42,7 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | 6.4 | Preguntas frecuentes |
 | 7.1 | Botón de WhatsApp de Contacto |
 | 7.2 | Correo (también en `privacidad.html`) |
-| 7.3 | Redes sociales: cambia los `href` en Contacto **y** en el footer |
+| 7.3 | Redes oficiales (Instagram @confluenciadeliderazgo.dxnperu, TikTok @confluenciadeliderazgo, Facebook): enlaces en la sección Síguenos, en Contacto y en el footer |
 | 7.4 | Dirección y horario |
 | 7.5 | Botón flotante y Asesor Confluencia (textos en `js/main.js`) |
 | `privacidad-*` | Fecha, DNI/RUC y domicilio en `privacidad.html` |
@@ -94,3 +94,6 @@ El guion está en la constante `ASESOR` de `js/main.js`. Primero pregunta qué q
 
 ## Video
 `assets/video/confluencia-2027-720p.mp4` (720p, H.264 + AAC, ~16 MB) y su portada `confluencia-2027-poster.webp`. El original (.mov de 258 MB) no se sube al repositorio: GitHub no acepta archivos de más de 100 MB. Para cambiar el video, conviértelo a MP4 720p con [HandBrake](https://handbrake.fr) (preset "Fast 720p30") y reemplaza el archivo con el mismo nombre.
+
+## Redes sociales (sección «Síguenos»)
+Tarjetas con enlace a Instagram, TikTok y Facebook, y los videos de TikTok del perfil, que se cargan solo cuando la persona pulsa «Cargar videos» (así no se cargan servicios externos sin su permiso). Para mostrar un reel o post concreto de Instagram o Facebook dentro de la página, se necesita el enlace de cada publicación.

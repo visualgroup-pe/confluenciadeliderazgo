@@ -650,6 +650,20 @@ const ASESOR = {
     }
   })();
 
+  /* ---------- 11. VIDEOS DE TIKTOK (se cargan solo al pedirlo) ---------- */
+  const btnTikTok = $('#cargar-tiktok');
+  if (btnTikTok) {
+    btnTikTok.addEventListener('click', () => {
+      const wrap = btnTikTok.closest('.tiktok-embed-wrap');
+      $('.tiktok-embed-wrap__aviso', wrap).hidden = true;
+      $('.tiktok-embed-wrap__contenido', wrap).hidden = false;
+      const sc = document.createElement('script');
+      sc.src = 'https://www.tiktok.com/embed.js';
+      sc.async = true;
+      document.body.appendChild(sc);
+    });
+  }
+
   /* ---------- 9. ENLACES DE WHATSAPP CON MENSAJE PREDEFINIDO ---------- */
   $$('[data-wa-mensaje]').forEach((a) => {
     const msg = WHATSAPP_MENSAJES[a.dataset.waMensaje];
