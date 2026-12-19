@@ -25,23 +25,38 @@ const WHATSAPP_MENSAJES = {
   contacto: '¡Hola! Me gustaría conversar con Confluencia de Liderazgo.',
   pedido: '¡Hola! Quiero hacer un pedido de productos DXN con delivery. Estoy en: ',
   catalogo: '¡Hola! Me gustaría recibir el catálogo y los precios de los productos DXN.',
-  evento: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).'
+  evento: '¡Hola! Tengo una consulta sobre la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).'
 };
 
 // Asesor Confluencia: chat guiado que saluda desde el botón de WhatsApp (BRIEF 7.5).
 // Cada opción muestra una respuesta y ofrece seguir la conversación en WhatsApp
 // con el mensaje "wa" ya escrito. Si "wa" es null, se invita a escribir.
 const ASESOR = {
-  burbuja: '¡Hola! Estás invitado a la Confluencia de Liderazgo, marzo 2027. ¿Te cuento más?',
+  burbuja: '¡Hola! ¿Compras tu entrada para la Confluencia o te afilias a DXN?',
   demoraBurbuja: 4000, // ms antes de mostrar el saludo (una vez por sesión)
   saludo: [
     '¡Hola! Soy el Asesor Confluencia.',
-    'Somos una gran comunidad que se reúne cada tres meses. La primera edición será en marzo de 2027, en Pichanaki. ¿En qué te puedo ayudar?'
+    'La primera edición es el 26, 27 y 28 de marzo de 2027 en Pichanaki. ¿Qué quieres hacer?'
   ],
   opciones: [
-    { texto: 'Primera edición 2027', respuesta: '¡Nos vemos en Pichanaki, en marzo de 2027! Será la primera de muchas: nos reuniremos cada tres meses. Escríbenos y te contamos los detalles.', wa: '¡Hola! Quiero información sobre la primera edición de Confluencia de Liderazgo (marzo 2027, Pichanaki).' },
-    { texto: 'Conocer los productos', respuesta: '¡Excelente elección! Te contamos qué productos hay y sus precios. Además, tenemos delivery a toda la Selva Central.', wa: '¡Hola! Me gustaría conocer los productos DXN y cómo adquirirlos.' },
-    { texto: 'Quiero emprender', respuesta: '¡Qué bueno que quieras crecer con nosotros! Te explicamos cómo funciona, paso a paso y con total transparencia.', wa: '¡Hola! Me interesa emprender con Confluencia de Liderazgo. ¿Podemos conversar?' },
+    {
+      texto: 'Compra tu entrada ya',
+      respuesta: '¡Excelente! La preventa está a S/ 50 (luego, S/ 70). ¿Qué entrada te interesa?',
+      // Sub-opciones: tipos de entrada del afiche oficial
+      sub: [
+        { texto: 'General', respuesta: 'Entrada General: calificas con 100 PV mensual. Reserva tu lugar por WhatsApp.', wa: '¡Hola! Quiero comprar mi entrada GENERAL para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).', cta: 'Comprar por WhatsApp' },
+        { texto: 'Gala', respuesta: 'Entrada Gala: desarrollar 3 líneas Agentes Estrellas QSA o Nuevo Estrella Rubí. Reserva tu lugar por WhatsApp.', wa: '¡Hola! Quiero comprar mi entrada GALA para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).', cta: 'Comprar por WhatsApp' },
+        { texto: 'VIP', respuesta: 'Entrada VIP: desarrollar 6 líneas Agentes Estrellas QSA o Nueva Estrella Diamante. Reserva tu lugar por WhatsApp.', wa: '¡Hola! Quiero comprar mi entrada VIP para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).', cta: 'Comprar por WhatsApp' },
+        { texto: 'No sé cuál me corresponde', respuesta: 'Te ayudamos a ver qué entrada te corresponde según tu calificación.', wa: '¡Hola! Quiero comprar mi entrada para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki), pero no sé cuál me corresponde. ¿Me ayudas?', cta: 'Consultar por WhatsApp' }
+      ]
+    },
+    {
+      texto: 'Afíliate y sé distribuidor independiente de DXN',
+      respuesta: '¡Gran decisión! Te acompañamos paso a paso en tu afiliación a DXN, con formación y mentoría desde el primer día.',
+      // El mensaje va al WhatsApp de Yuriko: la afiliación se hace con ella
+      wa: '¡Hola, Yuriko! Vi la web de Confluencia de Liderazgo y quiero afiliarme a DXN como distribuidor/a independiente. ¿Me ayudas con mi inscripción?',
+      cta: 'Afiliarme por WhatsApp'
+    },
     { texto: 'Tengo otra pregunta', respuesta: 'Claro, escríbela aquí abajo y te la hacemos llegar por WhatsApp.', wa: null }
   ],
   cta: 'Continuar en WhatsApp',
@@ -393,7 +408,7 @@ const ASESOR = {
     }
   };
 
-  // Formulario de invitación (portada): "Déjanos tus datos y te contactaremos"
+  // Formulario de compra de entrada (portada)
   const fInv = $('#formulario-invitacion');
   if (fInv) {
     fInv.addEventListener('submit', (e) => {
@@ -403,14 +418,16 @@ const ASESOR = {
       const tel = limpiarTel(f.whatsapp.value);
       ok = mostrarError(f.whatsapp, 'inv-whatsapp-error', !/^9\d{8}$/.test(tel) ? 'Ingresa un celular válido de 9 dígitos que empiece con 9.' : '') && ok;
       ok = mostrarError(f.ciudad, 'inv-ciudad-error', !f.ciudad.value ? 'Elige tu ciudad.' : '') && ok;
+      ok = mostrarError(f.entrada, 'inv-entrada-error', !f.entrada.value ? 'Elige tu entrada.' : '') && ok;
       ok = mostrarError(f.privacidad, 'inv-privacidad-error', !f.privacidad.checked ? 'Debes aceptar el aviso de privacidad.' : '') && ok;
       if (!ok) { fInv.querySelector('[aria-invalid="true"]').focus(); return; }
       abrirWhatsApp(fInv, [
-        '¡Hola! Quiero mi invitación a la Confluencia de Liderazgo (marzo 2027, Pichanaki).',
+        '¡Hola! Quiero comprar mi entrada para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).',
         '',
         `• Nombre: ${f.nombre.value.trim()}`,
         `• WhatsApp: +51 ${tel}`,
-        `• Ciudad: ${f.ciudad.value}`
+        `• Ciudad: ${f.ciudad.value}`,
+        `• Entrada: ${f.entrada.value}`
       ].join('\n'));
     });
   }
@@ -526,13 +543,13 @@ const ASESOR = {
       typing.remove();
       return burbuja(texto, 'bot');
     };
-    const ctaWhatsApp = (burbujaBot, mensaje) => {
+    const ctaWhatsApp = (burbujaBot, mensaje, etiqueta = ASESOR.cta) => {
       const a = document.createElement('a');
       a.className = 'btn btn--whatsapp msg__cta';
       a.href = waUrl(mensaje);
       a.target = '_blank';
       a.rel = 'noopener';
-      a.innerHTML = `<svg aria-hidden="true"><use href="#i-whatsapp"/></svg>${ASESOR.cta}`;
+      a.innerHTML = `<svg aria-hidden="true"><use href="#i-whatsapp"/></svg>${etiqueta}`;
       burbujaBot.appendChild(a);
       bajar();
     };
@@ -556,7 +573,8 @@ const ASESOR = {
       burbuja(op.texto, 'user');
       if (op.volver) { await botDice(ASESOR.saludo[ASESOR.saludo.length - 1]); mostrarOpciones(ASESOR.opciones); ocupado = false; return; }
       const b = await botDice(op.respuesta);
-      if (op.wa) ctaWhatsApp(b, op.wa); else input.focus();
+      if (op.sub) { mostrarOpciones([...op.sub, { texto: ASESOR.volver, volver: true }]); ocupado = false; return; }
+      if (op.wa) ctaWhatsApp(b, op.wa, op.cta); else input.focus();
       mostrarOpciones([{ texto: ASESOR.volver, volver: true }]);
       ocupado = false;
     }

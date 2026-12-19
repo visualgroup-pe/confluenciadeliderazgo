@@ -12,8 +12,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
   <meta property="og:site_name" content="Confluencia de Liderazgo">
-  <meta property="og:title" content="Estás invitado a la Confluencia de Liderazgo · Muy pronto, marzo 2027">
-  <meta property="og:description" content="Encuentro de empresarios de DXN en Pichanaki, Selva Central del Perú. Déjanos tus datos y te contactaremos.">
+  <meta property="og:title" content="Confluencia de Liderazgo · 26, 27 y 28 de marzo de 2027 · Pichanaki">
+  <meta property="og:description" content="DXN Perú – Pichanaki 2027. Compra tu entrada: preventa S/ 50. Calle Mellizas s/n, Nueva Esperanza, Pichanaki.">
   <meta property="og:image" content="assets/img/og/og-pichanaki.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -36,8 +36,8 @@
         imagesrcset="assets/img/ciudades/web/pichanaki-960.webp 960w, assets/img/ciudades/web/pichanaki-1920.webp 1920w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261214">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261219b">
+  <script src="js/main.js?v=20261219b" defer></script>
 </head>
 <body>
 
@@ -101,14 +101,14 @@
 
     <nav class="nav" id="menu-principal" aria-label="Menú principal">
       <ul class="nav__list">
-        <li><a class="nav__link" href="#inicio">Inicio</a></li>
+        <li><a class="nav__link" href="#evento">Evento</a></li>
         <li><a class="nav__link" href="#productos">Productos DXN</a></li>
         <li><a class="nav__link" href="#por-que">Por qué Confluencia</a></li>
         <li><a class="nav__link" href="#historia">Nuestra historia</a></li>
         <li><a class="nav__link" href="#se-parte">Sé parte</a></li>
         <li><a class="nav__link" href="#contacto">Contacto</a></li>
       </ul>
-      <a class="btn btn--primary btn--sm nav__cta" href="#invitacion">Quiero mi invitación</a>
+      <a class="btn btn--primary btn--sm nav__cta" href="#invitacion">Compra tu entrada</a>
     </nav>
   </div>
 </header>
@@ -209,15 +209,15 @@
     <!-- Capa fija sobre todas las slides: titular + CTA -->
     <div class="hero__inner container">
       <!-- Invitación al evento -->
-      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span>Muy pronto · Marzo 2027<span class="hero__badge-lugar"> · Pichanaki</span></p>
+      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span><span class="hero__badge-ed">Primera edición · </span>26, 27 y 28 de marzo 2027<span class="hero__badge-lugar"> · Pichanaki</span></p>
       <!-- BRIEF (sin número): titular principal -->
       <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular">Estás invitado a&nbsp;la <em>Confluencia de Liderazgo</em></h1>
       <p class="hero__lema" data-brief="hero-lema">Expandiendo el propósito con DXN</p>
       <!-- Qué es, en una línea: deja claro que es una comunidad DXN -->
-      <p class="hero__desc" data-brief="hero-desc"><strong>Déjanos tus datos y te contactaremos.</strong> El gran encuentro de empresarios de DXN de la Selva Central llega a Pichanaki.</p>
+      <p class="hero__desc" data-brief="hero-desc"><strong>DXN Perú – Pichanaki 2027.</strong> Tres días con líderes Embajador Corona y Diamante. Preventa: <strong>S/ 50</strong>.</p>
       <div class="hero__ctas">
-        <a class="btn btn--primary btn--lg" href="#invitacion">Quiero mi invitación</a>
-        <a class="btn btn--ghost btn--lg" href="#productos">Ver productos DXN</a>
+        <a class="btn btn--primary btn--lg" href="#invitacion">Compra tu entrada</a>
+        <a class="btn btn--ghost btn--lg" href="#evento"><svg aria-hidden="true"><use href="#i-play"/></svg>Ver el video</a>
       </div>
     </div>
 
@@ -247,15 +247,19 @@
       <path d="M0 90C260 50 480 120 760 85S1220 40 1440 75V120H0z" fill="currentColor"/>
     </svg>
     <!-- =====================================================
-         INVITACIÓN · "Déjanos tus datos y te contactaremos"
+         COMPRA DE ENTRADAS (id "invitacion")
          En escritorio flota a la derecha del carrusel (primera vista);
          en móvil y tablet aparece justo debajo de la portada.
          ===================================================== -->
     <div class="invitacion" id="invitacion">
       <div class="invitacion__card">
         <img class="invitacion__productos" src="assets/img/productos/web/linea-600.webp" srcset="assets/img/productos/web/linea-600.webp 600w, assets/img/productos/web/linea-1048.webp 1048w" sizes="(min-width: 1024px) 400px, 92vw" width="1048" height="396" alt="Línea de productos DXN: Zhi Mocha, Cocozhi, Spirulina Cereal, Lingzhi Coffee, Vita Café, Reishi Gano y Ganocelium">
-        <p class="invitacion__fecha">Muy pronto · Marzo 2027</p>
-        <h2 class="invitacion__titulo">Déjanos tus datos y te contactaremos</h2>
+        <p class="invitacion__fecha">26 · 27 · 28 de marzo 2027 · Pichanaki</p>
+        <h2 class="invitacion__titulo">Compra tu entrada</h2>
+        <div class="invitacion__precios" aria-label="Precios">
+          <p><span>Preventa</span><strong>S/ 50</strong></p>
+          <p><span>Venta</span><strong>S/ 70</strong></p>
+        </div>
         <form class="form invitacion__form" id="formulario-invitacion" novalidate data-form="invitacion">
           <div class="campo">
             <label for="inv-nombre">Nombre y apellido *</label>
@@ -269,10 +273,11 @@
             </div>
             <p class="campo__error" id="inv-whatsapp-error" aria-live="polite"></p>
           </div>
+          <div class="invitacion__fila">
           <div class="campo">
             <label for="inv-ciudad">Ciudad *</label>
             <select id="inv-ciudad" name="ciudad" required aria-describedby="inv-ciudad-error">
-              <option value="">Elige tu ciudad</option>
+              <option value="">Elige</option>
               <option>Pichanaki</option><option>La Merced</option><option>San Ramón</option>
               <option>Satipo</option><option>Pangoa</option><option>Perené</option>
               <option>Mazamari</option><option>Río Negro</option><option>Villa Rica</option>
@@ -281,12 +286,22 @@
             </select>
             <p class="campo__error" id="inv-ciudad-error" aria-live="polite"></p>
           </div>
+          <div class="campo">
+            <label for="inv-entrada">Entrada *</label>
+            <select id="inv-entrada" name="entrada" required aria-describedby="inv-entrada-error">
+              <option value="">Elige</option>
+              <option>General</option><option>Gala</option><option>VIP</option>
+              <option value="No sé cuál me corresponde">No sé cuál me corresponde</option>
+            </select>
+            <p class="campo__error" id="inv-entrada-error" aria-live="polite"></p>
+          </div>
+          </div>
           <div class="campo campo--check">
             <label class="check"><input type="checkbox" name="privacidad" required aria-describedby="inv-privacidad-error"><span>Acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> *</span></label>
             <p class="campo__error" id="inv-privacidad-error" aria-live="polite"></p>
           </div>
-          <button class="btn btn--primary btn--block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Quiero mi invitación</button>
-          <p class="invitacion__ayuda">Se abrirá WhatsApp con tus datos para que nos los envíes.</p>
+          <button class="btn btn--primary btn--block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Comprar mi entrada</button>
+          <p class="invitacion__ayuda">Se abrirá WhatsApp con tus datos para coordinar el pago y reservar tu lugar.</p>
           <p class="form__estado" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -303,38 +318,117 @@
         </ul>
       </div>
     </a>
-    <!-- Primera edición del evento -->
-    <div class="container">
-      <article class="evento" data-reveal aria-labelledby="titulo-evento">
-        <div class="evento__fecha" aria-hidden="true">
-          <span class="evento__mes">Marzo</span>
-          <span class="evento__anio">2027</span>
+    <!-- =====================================================
+         PRIMERA EDICIÓN · datos oficiales del afiche
+         ===================================================== -->
+    <section class="evento" id="evento" aria-labelledby="titulo-evento">
+      <div class="container">
+        <header class="evento__head" data-reveal>
+          <p class="evento__tag">Primera edición · DXN Perú – Pichanaki 2027</p>
+          <h2 class="evento__titulo" id="titulo-evento">26, 27 y 28 de marzo de 2027</h2>
+        </header>
+
+        <div class="evento__grid">
+          <!-- Video promocional (se carga solo al darle play) -->
+          <figure class="evento__video" data-reveal>
+            <video controls playsinline preload="none" poster="assets/video/confluencia-2027-poster.webp" width="1280" height="720">
+              <source src="assets/video/confluencia-2027-720p.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video. <a href="assets/video/confluencia-2027-720p.mp4">Descárgalo aquí</a>.
+            </video>
+            <figcaption>Mira el video: así se vive la Selva Central rumbo a la Confluencia.</figcaption>
+          </figure>
+
+          <div class="evento__datos" data-reveal>
+            <ul class="evento__lista">
+              <li><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><strong>26, 27 y 28 de marzo de 2027</strong><span>Tres días de formación y liderazgo</span></div></li>
+              <li><svg aria-hidden="true"><use href="#i-ubicacion"/></svg><div><strong>Calle Mellizas s/n – Nueva Esperanza, Pichanaki</strong><span>Ref. costado del puente Bayli · Chanchamayo · Perú</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle%20Mellizas%2C%20Nueva%20Esperanza%2C%20Pichanaki" target="_blank" rel="noopener">Cómo llegar</a></div></li>
+            </ul>
+            <div class="precios" aria-label="Precios de la entrada">
+              <p class="precio precio--destacado"><span>Preventa</span><strong>S/ 50</strong></p>
+              <p class="precio"><span>Venta</span><strong>S/ 70</strong></p>
+            </div>
+            <div class="evento__ctas">
+              <a class="btn btn--primary btn--lg" href="#invitacion">Compra tu entrada</a>
+              <a class="btn btn--ghost" href="https://wa.me/51960881653" data-wa-mensaje="evento" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Consultas por WhatsApp</a>
+            </div>
+          </div>
         </div>
-        <div class="evento__texto">
-          <p class="evento__tag">Primera edición</p>
-          <h2 class="evento__titulo" id="titulo-evento">Te esperamos en Pichanaki</h2>
-          <p class="evento__lugar"><svg aria-hidden="true"><use href="#i-ubicacion"/></svg>Pichanaki, Selva Central del Perú · Marzo 2027</p>
-          <!-- PENDIENTE: fecha exacta, lugar y programa -->
-          <p class="evento__nota" data-brief="evento-detalle">Fecha exacta, lugar y programa: muy pronto.</p>
+
+        <!-- Expositores -->
+        <div class="expositores">
+          <h3 class="evento__subtitulo" data-reveal>Expositores</h3>
+          <ul class="expositores__lista" data-reveal>
+            <li class="expositor">
+              <img src="assets/img/evento/expositores/niel-arroe.webp" width="320" height="400" loading="lazy" decoding="async" alt="Foto de Niel Arroe">
+              <p class="expositor__nombre"><svg class="bandera" viewBox="0 0 3 2" aria-label="Perú" role="img"><rect width="3" height="2" fill="#D91023"/><rect x="1" width="1" height="2" fill="#fff"/></svg> Niel Arroe</p>
+              <p class="expositor__rango">Embajador Corona</p>
+            </li>
+            <li class="expositor">
+              <img src="assets/img/evento/expositores/abel-barrera.webp" width="320" height="400" loading="lazy" decoding="async" alt="Foto de Abel Barrera">
+              <p class="expositor__nombre"><svg class="bandera" viewBox="0 0 3 2" aria-label="Perú" role="img"><rect width="3" height="2" fill="#D91023"/><rect x="1" width="1" height="2" fill="#fff"/></svg> Abel Barrera</p>
+              <p class="expositor__rango">Embajador Corona</p>
+            </li>
+            <li class="expositor">
+              <img src="assets/img/evento/expositores/tomas-rios.webp" width="320" height="400" loading="lazy" decoding="async" alt="Foto de Tomás Ríos">
+              <p class="expositor__nombre"><svg class="bandera" viewBox="0 0 3 2" aria-label="Bolivia" role="img"><rect width="3" height="2" fill="#007934"/><rect width="3" height="1.333" fill="#F9E300"/><rect width="3" height=".667" fill="#D52B1E"/></svg> Tomás Ríos</p>
+              <p class="expositor__rango">Diamante Corona</p>
+            </li>
+            <li class="expositor">
+              <img src="assets/img/evento/expositores/jose-luis-lima.webp" width="320" height="400" loading="lazy" decoding="async" alt="Foto de José Luis Lima">
+              <p class="expositor__nombre"><svg class="bandera" viewBox="0 0 3 2" aria-label="Perú" role="img"><rect width="3" height="2" fill="#D91023"/><rect x="1" width="1" height="2" fill="#fff"/></svg> José Luis Lima</p>
+              <p class="expositor__rango">Diamante Corona Ejecutivo</p>
+            </li>
+            <li class="expositor">
+              <img src="assets/img/evento/expositores/ricardo-cordoba.webp" width="320" height="400" loading="lazy" decoding="async" alt="Foto de Ricardo Córdoba">
+              <p class="expositor__nombre"><svg class="bandera" viewBox="0 0 3 2" aria-label="Perú" role="img"><rect width="3" height="2" fill="#D91023"/><rect x="1" width="1" height="2" fill="#fff"/></svg> Ricardo Córdoba</p>
+              <p class="expositor__rango">Diamante Oro</p>
+            </li>
+            <li class="expositor expositor--sorpresa">
+              <img src="assets/img/evento/expositores/invitada-sorpresa.webp" width="320" height="400" loading="lazy" decoding="async" alt="Silueta de la invitada sorpresa">
+              <p class="expositor__nombre">Invitada sorpresa</p>
+              <p class="expositor__rango">Próximamente</p>
+            </li>
+          </ul>
         </div>
-        <div class="evento__ctas">
-          <a class="btn btn--primary" href="#invitacion">Quiero mi invitación</a>
-          <a class="btn btn--ghost" href="https://wa.me/51960881653" data-wa-mensaje="evento" target="_blank" rel="noopener">Pide información</a>
+
+        <!-- Entradas -->
+        <div class="entradas-wrap">
+          <h3 class="evento__subtitulo" data-reveal>Entradas</h3>
+          <div class="entradas" data-reveal>
+            <article class="entrada entrada--vip">
+              <h4 class="entrada__tipo">VIP</h4>
+              <p>Desarrollar 6 líneas Agentes Estrellas QSA o Nueva Estrella Diamante.</p>
+            </article>
+            <article class="entrada entrada--gala">
+              <h4 class="entrada__tipo">Gala</h4>
+              <p>Desarrollar 3 líneas Agentes Estrellas QSA o Nuevo Estrella Rubí.</p>
+            </article>
+            <article class="entrada entrada--general">
+              <h4 class="entrada__tipo">General</h4>
+              <p>Calificar con 100 PV mensual.</p>
+            </article>
+            <figure class="afiche">
+              <a href="assets/img/evento/afiche-confluencia-2027.jpg" target="_blank" rel="noopener">
+                <img src="assets/img/evento/afiche-confluencia-2027-600.webp" width="600" height="756" loading="lazy" decoding="async" alt="Afiche oficial de Confluencia de Liderazgo, DXN Perú – Pichanaki 2027, con fechas, expositores, entradas y precios">
+              </a>
+              <figcaption><a href="assets/img/evento/afiche-confluencia-2027.jpg" download>Descargar afiche</a></figcaption>
+            </figure>
+          </div>
         </div>
 
         <!-- Ciclo trimestral: un encuentro cada tres meses (fechas siguientes por confirmar) -->
-        <div class="evento__ciclo">
-          <p class="evento__ciclo-titulo">Una nueva confluencia <strong>cada tres meses</strong></p>
+        <div class="evento__ciclo" data-reveal>
+          <p class="evento__ciclo-titulo">Después de Pichanaki, una nueva confluencia <strong>cada tres meses</strong></p>
           <ol class="ciclo" data-brief="evento-calendario">
-            <li class="ciclo__item is-actual"><span class="ciclo__mes">Mar 2027</span><span class="ciclo__label">1.ª edición · Pichanaki</span></li>
+            <li class="ciclo__item is-actual"><span class="ciclo__mes">26–28 Mar 2027</span><span class="ciclo__label">1.ª edición · Pichanaki</span></li>
             <li class="ciclo__item"><span class="ciclo__mes">Jun 2027</span><span class="ciclo__label">2.ª edición</span></li>
             <li class="ciclo__item"><span class="ciclo__mes">Set 2027</span><span class="ciclo__label">3.ª edición</span></li>
             <li class="ciclo__item"><span class="ciclo__mes">Dic 2027</span><span class="ciclo__label">4.ª edición</span></li>
           </ol>
           <p class="evento__nota">Fechas y sedes de las próximas ediciones: por confirmar.</p>
         </div>
-      </article>
-    </div>
+      </div>
+    </section>
 
     <div class="container intro__grid">
       <div class="intro__texto" data-reveal>
@@ -703,7 +797,7 @@
         <li class="hito" data-reveal><span class="hito__anio">2021</span><div class="hito__card"><h4>Formación constante</h4><p>Empiezan las capacitaciones periódicas, presenciales y virtuales.</p></div></li>
         <li class="hito" data-reveal><span class="hito__anio">2023</span><div class="hito__card"><h4>Un sueño en común</h4><p>Surge la idea de reunir a líderes de toda la Selva Central en un gran encuentro.</p></div></li>
         <li class="hito" data-reveal><span class="hito__anio">2025</span><div class="hito__card"><h4>Más ciudades</h4><p>Llegamos a Satipo, Pangoa y otras ciudades de la Selva Central.</p></div></li>
-        <li class="hito hito--destacado" data-reveal><span class="hito__anio">Marzo 2027</span><div class="hito__card"><h4>Primera edición de Confluencia</h4><p>Nos reunimos por primera vez en Pichanaki, Selva Central del Perú. Desde entonces, una nueva confluencia cada tres meses. ¡Te esperamos!</p></div></li>
+        <li class="hito hito--destacado" data-reveal><span class="hito__anio">26–28 Mar 2027</span><div class="hito__card"><h4>Primera edición de Confluencia</h4><p>Nos reunimos por primera vez en Pichanaki, Selva Central del Perú. Desde entonces, una nueva confluencia cada tres meses. ¡Te esperamos!</p></div></li>
       </ol>
     </div>
 
@@ -802,7 +896,11 @@
         <h3 class="titulo-sub">Preguntas frecuentes</h3>
         <details class="faq__item" name="faq">
           <summary>¿Cada cuánto son los encuentros?</summary>
-          <div class="faq__resp" data-brief="6.4"><p>Cada tres meses. La primera edición será en marzo de 2027, en Pichanaki, Selva Central del Perú. Entre un encuentro y otro, la comunidad sigue activa con mentoría y capacitaciones.</p></div>
+          <div class="faq__resp" data-brief="6.4"><p>Cada tres meses. La primera edición será el 26, 27 y 28 de marzo de 2027, en Calle Mellizas s/n – Nueva Esperanza, Pichanaki. Entre un encuentro y otro, la comunidad sigue activa con mentoría y capacitaciones.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>¿Cuánto cuesta la entrada?</summary>
+          <div class="faq__resp"><p>En preventa, S/ 50; después, S/ 70. Hay tres tipos de entrada según tu calificación en DXN: <strong>General</strong> (calificar con 100 PV mensual), <strong>Gala</strong> (desarrollar 3 líneas Agentes Estrellas QSA o Nuevo Estrella Rubí) y <strong>VIP</strong> (desarrollar 6 líneas Agentes Estrellas QSA o Nueva Estrella Diamante). Escríbenos por WhatsApp y te ayudamos a elegir.</p></div>
         </details>
         <details class="faq__item" name="faq">
           <summary>¿Cuánto necesito invertir para empezar?</summary>
@@ -1003,7 +1101,7 @@
   <div class="asesor__saludo" hidden>
     <button class="asesor__saludo-abrir" type="button">
       <span class="asesor__avatar asesor__avatar--sm" aria-hidden="true"><img src="assets/img/logos/favicon-192.png" width="192" height="192" alt=""></span>
-      <span class="asesor__saludo-texto"><strong>Asesor Confluencia</strong><span class="asesor__saludo-msg" data-brief="7.5">¡Hola! Estás invitado a la Confluencia de Liderazgo, marzo 2027. ¿Te cuento más?</span></span>
+      <span class="asesor__saludo-texto"><strong>Asesor Confluencia</strong><span class="asesor__saludo-msg" data-brief="7.5">¡Hola! ¿Compras tu entrada para la Confluencia o te afilias a DXN?</span></span>
     </button>
     <button class="asesor__saludo-cerrar" type="button" aria-label="Cerrar saludo"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
   </div>

@@ -23,7 +23,8 @@ Cada texto provisional tiene un atributo `data-brief="x.x"` con el número de pr
 | `delivery` | Bloque "Delivery de productos a toda la Selva Central": confirmar ciudades, costos y tiempos de entrega |
 | `productos` | Las 6 fichas de productos (nombre, tipo y descripción sin afirmaciones de salud) |
 | `dxn-modelo` | Cómo funciona la venta directa multinivel y el aviso "no prometemos ingresos" |
-| (sin marcador) `#invitacion` | Tarjeta "Déjanos tus datos y te contactaremos" con formulario (nombre, WhatsApp, ciudad). En escritorio flota a la derecha de la portada; en móvil va justo debajo. Envía los datos por WhatsApp |
+| `#evento` (sin marcador) | Sección oficial de la **primera edición**: video, fechas (26, 27 y 28 de marzo de 2027), lugar (Calle Mellizas s/n – Nueva Esperanza, Pichanaki), precios (preventa S/ 50, venta S/ 70), expositores, entradas VIP/Gala/General y afiche. Datos tomados del afiche oficial |
+| `#invitacion` (sin marcador) | Tarjeta **Compra tu entrada** (nombre, WhatsApp, ciudad, tipo de entrada). Abre WhatsApp con el pedido |
 | `evento-detalle` | Bloque "Primera edición" al inicio de la intro: fecha exacta, lugar y programa |
 | `evento-calendario` | Ciclo trimestral (Mar · Jun · Set · Dic 2027): fechas y sedes de las próximas ediciones |
 | `hero-frase-<ciudad>` | Frase de cada ciudad en el carrusel |
@@ -82,3 +83,12 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 
 ## Si los cambios no se ven en el sitio publicado
 El sitio se publica con GitHub Pages desde la rama de trabajo y tarda 1 o 2 minutos en actualizarse. Para que los navegadores no sigan usando una versión guardada de los estilos, `index.html` y `privacidad.html` cargan `css/styles.css?v=…` y `js/main.js?v=…`: **cambia ese número cada vez que modifiques el CSS o el JS** (por ejemplo, la fecha). Si aun así no ves el cambio, recarga con Ctrl+F5 (Cmd+Shift+R en Mac).
+
+## Asesor Confluencia (chat del botón de WhatsApp)
+El guion está en la constante `ASESOR` de `js/main.js`. Primero pregunta qué quiere hacer la persona:
+- **Compra tu entrada ya** → elige General, Gala, VIP o "No sé cuál me corresponde" → WhatsApp con el pedido.
+- **Afíliate y sé distribuidor independiente de DXN** → WhatsApp con el mensaje "¡Hola, Yuriko! … quiero afiliarme a DXN … ¿Me ayudas con mi inscripción?", para que la afiliación se haga con Yuriko.
+- **Tengo otra pregunta** → mensaje libre.
+
+## Video
+`assets/video/confluencia-2027-720p.mp4` (720p, H.264 + AAC, ~16 MB) y su portada `confluencia-2027-poster.webp`. El original (.mov de 258 MB) no se sube al repositorio: GitHub no acepta archivos de más de 100 MB. Para cambiar el video, conviértelo a MP4 720p con [HandBrake](https://handbrake.fr) (preset "Fast 720p30") y reemplaza el archivo con el mismo nombre.

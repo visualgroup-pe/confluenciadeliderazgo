@@ -27,6 +27,13 @@ Los archivos dentro de cualquier carpeta `originales/` no se modifican nunca. La
 ## og/
 - `og-pichanaki.jpg`: imagen de 1200×630 para compartir en redes (Open Graph).
 
+## evento/ (primera edición, marzo 2027)
+- `afiche-confluencia-2027-original.webp`: afiche oficial recibido. `afiche-confluencia-2027.jpg` (para descargar) y `-600.webp` (miniatura).
+- `expositores/`: retratos recortados del afiche (Niel Arroe, Abel Barrera, Tomás Ríos, José Luis Lima, Ricardo Córdoba e invitada sorpresa).
+
+## video/ (en `assets/video/`)
+- `confluencia-2027-720p.mp4` y `confluencia-2027-poster.webp`. El .mov original no está en el repositorio.
+
 ## eventos/
 - `originales/`: fotos recibidas de las sesiones de liderazgo y la graduación 2026 (con los textos y logos superpuestos de la página de Facebook).
 - `web/`: versiones recortadas **sin** esos textos superpuestos, en 1200 px (visor) y 600 px (miniatura).
