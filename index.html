@@ -36,8 +36,8 @@
         imagesrcset="assets/img/eventos/hero/graduacion-2026-grupo-800.webp 800w, assets/img/eventos/hero/graduacion-2026-grupo-1600.webp 1600w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261222">
-  <script src="js/main.js?v=20261222" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body>
 
@@ -1013,15 +1013,13 @@
         <span class="red-card__cta">Ver publicaciones</span>
       </a></li>
     </ul>
-    <!-- Videos de TikTok dentro de la página (bajo demanda) -->
+    <!-- Videos recientes de TikTok: se actualizan solos con cada publicación nueva del perfil.
+         El reproductor se carga automáticamente al llegar a esta sección. -->
     <div class="tiktok-embed-wrap" data-reveal>
-      <div class="tiktok-embed-wrap__aviso">
-        <p><strong>Mira nuestros últimos videos de TikTok aquí mismo.</strong> Al cargarlos, TikTok puede usar cookies propias.</p>
-        <button class="btn btn--primary" type="button" id="cargar-tiktok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>Cargar videos</button>
-      </div>
-      <div class="tiktok-embed-wrap__contenido" hidden>
+      <h3 class="titulo-sub">Nuestros videos más recientes</h3>
+      <div class="tiktok-embed-wrap__contenido" id="tiktok-recientes">
         <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@confluenciadeliderazgo" data-unique-id="confluenciadeliderazgo" data-embed-type="creator" style="max-width: 780px; min-width: 288px;">
-          <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@confluenciadeliderazgo">@confluenciadeliderazgo</a></section>
+          <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@confluenciadeliderazgo">Ver los videos de @confluenciadeliderazgo en TikTok</a></section>
         </blockquote>
       </div>
     </div>

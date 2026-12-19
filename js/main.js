@@ -650,18 +650,24 @@ const ASESOR = {
     }
   })();
 
-  /* ---------- 11. VIDEOS DE TIKTOK (se cargan solo al pedirlo) ---------- */
-  const btnTikTok = $('#cargar-tiktok');
-  if (btnTikTok) {
-    btnTikTok.addEventListener('click', () => {
-      const wrap = btnTikTok.closest('.tiktok-embed-wrap');
-      $('.tiktok-embed-wrap__aviso', wrap).hidden = true;
-      $('.tiktok-embed-wrap__contenido', wrap).hidden = false;
+  /* ---------- 11. VIDEOS RECIENTES DE TIKTOK ----------
+     El reproductor oficial de TikTok muestra siempre los últimos videos del perfil.
+     Se carga cuando la sección está por aparecer, para no frenar la portada. */
+  const tiktok = $('#tiktok-recientes');
+  if (tiktok) {
+    const cargarTikTok = () => {
+      if (document.querySelector('script[src*="tiktok.com/embed.js"]')) return;
       const sc = document.createElement('script');
       sc.src = 'https://www.tiktok.com/embed.js';
       sc.async = true;
       document.body.appendChild(sc);
-    });
+    };
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((en) => {
+        if (en.some((e) => e.isIntersecting)) { cargarTikTok(); obs.disconnect(); }
+      }, { rootMargin: '600px 0px' });
+      obs.observe(tiktok);
+    } else cargarTikTok();
   }
 
   /* ---------- 9. ENLACES DE WHATSAPP CON MENSAJE PREDEFINIDO ---------- */
