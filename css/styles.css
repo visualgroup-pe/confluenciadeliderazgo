@@ -495,6 +495,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .precio strong { display: block; font-size: 2rem; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; }
 .precio--destacado { border-color: var(--c-dorado-claro); background: var(--c-dorado-claro); color: var(--c-marino-900); }
 .precio--destacado span { color: var(--c-marino-900); }
+.evento__pago { display: flex; align-items: center; gap: var(--sp-2); margin: calc(var(--sp-2) * -1) 0 var(--sp-4); font-size: .9rem; color: #CFE6E8; }
+.nowrap { white-space: nowrap; color: #fff; }
+.evento__pago svg { width: 18px; height: 18px; flex: none; color: #5BE38F; }
 .evento__ctas { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
 .evento__ctas .btn { flex: 1 1 200px; }
 .evento__nota { margin: 0; font-size: .875rem; color: #CFE6E8; }

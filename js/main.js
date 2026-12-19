@@ -41,7 +41,7 @@ const ASESOR = {
   opciones: [
     {
       texto: 'Compra tu entrada ya',
-      respuesta: '¡Excelente! La preventa está a S/ 50 (luego, S/ 70). ¿Qué entrada te interesa?',
+      respuesta: '¡Excelente! La preventa está a S/ 50 (luego, S/ 70) y el pago se coordina por WhatsApp. ¿Qué entrada te interesa?',
       // Sub-opciones: tipos de entrada del afiche oficial
       sub: [
         { texto: 'General', respuesta: 'Entrada General: calificas con 100 PV mensual. Reserva tu lugar por WhatsApp.', wa: '¡Hola! Quiero comprar mi entrada GENERAL para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).', cta: 'Comprar por WhatsApp' },
