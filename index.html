@@ -36,8 +36,8 @@
         imagesrcset="assets/img/eventos/hero/banderas-ciudades-dxn-960.webp 960w, assets/img/eventos/hero/banderas-ciudades-dxn-1920.webp 1920w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261228">
-  <script src="js/main.js?v=20261228" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261229">
+  <script src="js/main.js?v=20261229" defer></script>
 </head>
 <body>
 
@@ -316,7 +316,7 @@
             <label class="check"><input type="checkbox" name="privacidad" required aria-describedby="inv-privacidad-error"><span>Acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> *</span></label>
             <p class="campo__error" id="inv-privacidad-error" aria-live="polite"></p>
           </div>
-          <button class="btn btn--primary btn--block" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Comprar mi entrada</button>
+          <button class="btn btn--primary btn--block invitacion__cta" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Comprar mi entrada <span class="invitacion__cta-precio">· S/ 50</span></button>
           <p class="invitacion__ayuda">El pago se coordina solo por WhatsApp: al enviar, se abrirá con tus datos para reservar tu lugar.</p>
           <p class="form__estado" role="status" aria-live="polite"></p>
         </form>
@@ -1141,6 +1141,12 @@
     <p>© <span data-anio>2026</span> Confluencia de Liderazgo · <a href="privacidad.html">Aviso de privacidad</a></p>
   </div>
 </footer>
+
+<!-- Barra fija "Compra tu entrada" (solo móvil y tablet) -->
+<div class="cta-movil" id="cta-movil" aria-hidden="true">
+  <p><strong>26–28 de marzo · Pichanaki</strong>Preventa S/ 50</p>
+  <a class="btn btn--primary" href="#invitacion" tabindex="-1">Compra tu entrada</a>
+</div>
 
 <!-- =========================================================
      ASESOR CONFLUENCIA · chat guiado sobre el botón de WhatsApp

@@ -670,6 +670,38 @@ const ASESOR = {
     } else cargarTikTok();
   }
 
+  /* ---------- 12. CTA DE COMPRA ----------
+     - Botones "Compra tu entrada": en escritorio la tarjeta está a la vista, así que
+       sube a la portada y pone el cursor en el primer campo.
+     - Móvil/tablet: barra fija que aparece al pasar la portada y se oculta cuando
+       el formulario está en pantalla. */
+  const cardInv = $('#invitacion');
+  const nombreInv = $('#inv-nombre');
+  $$('a[href="#invitacion"]').forEach((a) => a.addEventListener('click', (e) => {
+    if (!cardInv || !nombreInv) return;
+    if (getComputedStyle(cardInv).position === 'absolute') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+      setTimeout(() => nombreInv.focus({ preventScroll: true }), reduceMotion.matches ? 0 : 450);
+    } else {
+      setTimeout(() => nombreInv.focus({ preventScroll: true }), 600);
+    }
+  }));
+  const barra = $('#cta-movil');
+  const heroEl = $('#carrusel');
+  if (barra && heroEl && cardInv && 'IntersectionObserver' in window) {
+    let heroVisible = true; let cardVisible = false;
+    const actualizar = () => {
+      const mostrar = !heroVisible && !cardVisible;
+      barra.classList.toggle('is-visible', mostrar);
+      barra.setAttribute('aria-hidden', String(!mostrar));
+      $('a', barra).tabIndex = mostrar ? 0 : -1;
+      document.body.classList.toggle('cta-movil-on', mostrar);
+    };
+    new IntersectionObserver((en) => { heroVisible = en[0].isIntersecting; actualizar(); }, { threshold: 0.15 }).observe(heroEl);
+    new IntersectionObserver((en) => { cardVisible = en[0].isIntersecting; actualizar(); }).observe(cardInv);
+  }
+
   /* ---------- 9. ENLACES DE WHATSAPP CON MENSAJE PREDEFINIDO ---------- */
   $$('[data-wa-mensaje]').forEach((a) => {
     const msg = WHATSAPP_MENSAJES[a.dataset.waMensaje];

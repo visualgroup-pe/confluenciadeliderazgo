@@ -399,7 +399,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Invitación: "Déjanos tus datos y te contactaremos" ----------
    Móvil y tablet: primer bloque bajo la portada.
-   Escritorio (≥1024 px de ancho y ≥700 px de alto): flota a la derecha del carrusel. */
+   Desde 900 px de ancho: siempre a la derecha del carrusel (se compacta en pantallas bajas). */
 .invitacion { position: relative; z-index: 5; padding: var(--sp-6) var(--gutter) var(--sp-7); }
 .invitacion__card {
   max-width: 520px; margin: 0 auto; padding: var(--sp-5); border-top: 6px solid var(--c-dorado-claro);
@@ -417,7 +417,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .invitacion__form .campo { margin-bottom: var(--sp-3); }
 .invitacion__form .campo label { font-size: .85rem; }
 .invitacion__ayuda { margin: var(--sp-2) 0 0; font-size: .8rem; text-align: center; color: var(--c-gris); }
-@media (min-width: 1024px) and (min-height: 700px) {
+@media (min-width: 900px) {
   .invitacion {
     position: absolute; padding: 0; width: min(400px, 36vw);
     right: max(var(--gutter), calc((100% - var(--max-w)) / 2));
@@ -437,14 +437,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero__inner { padding-bottom: calc(var(--onda-h) + 160px); }
 }
 /* Escritorio de altura media: sin la imagen de productos para que la tarjeta quepa */
-@media (min-width: 1024px) and (min-height: 700px) and (max-height: 999px) {
+@media (min-width: 900px) and (max-height: 999px) {
   .invitacion__entrada { width: 64%; margin: 0 auto var(--sp-3); transform: none; }
   .invitacion__fecha { display: none; }
   .invitacion__card { padding-top: var(--sp-4); }
   .invitacion__precios { display: none; } /* la entrada ya muestra los precios */
 }
 /* Escritorio bajo (laptops): tarjeta compacta, sin imagen de productos ni etiqueta de fecha */
-@media (min-width: 1024px) and (min-height: 700px) and (max-height: 879px) {
+@media (min-width: 900px) and (max-height: 879px) {
   .invitacion__fecha { display: none; }
   .invitacion__entrada { width: 52%; margin: 0 auto var(--sp-2); transform: none; }
   .invitacion__card { padding: var(--sp-4) var(--sp-5); }
@@ -457,9 +457,49 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .invitacion__form .campo input:not([type="checkbox"]), .invitacion__form .campo select { min-height: 42px; padding-block: .5rem; }
   .invitacion__ayuda { margin-top: 6px; }
 }
-@media (min-width: 1024px) and (min-height: 700px) and (max-height: 879px) {
+@media (min-width: 900px) and (max-height: 879px) {
   .invitacion__card { max-height: calc(100vh - var(--header-h) - var(--onda-h) - 92px); overflow-y: auto; }
 }
+
+/* Pantallas bajas (laptops pequeñas, zoom): formulario en 2 columnas, sin la imagen de la entrada */
+@media (min-width: 900px) and (max-height: 699px) {
+  .invitacion { bottom: calc(100% + var(--onda-h) + 64px); width: min(440px, 40vw); }
+  .invitacion__entrada { display: none; }
+  .invitacion__card { max-height: none; overflow: visible; padding: var(--sp-3) var(--sp-4); }
+  .invitacion__titulo { font-size: 1.05rem; margin-bottom: var(--sp-2); }
+  .invitacion__form { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--sp-3); }
+  .invitacion__form > * { grid-column: 1 / -1; }
+  .invitacion__form > .campo:nth-child(1), .invitacion__form > .campo:nth-child(2) { grid-column: auto; }
+  .invitacion__form .campo { margin-bottom: 6px; }
+  .invitacion__form .campo label { font-size: .78rem; margin-bottom: 1px; }
+  .invitacion__form .campo input:not([type="checkbox"]), .invitacion__form .campo select { min-height: 38px; padding-block: .35rem; }
+  .invitacion__ayuda { display: none; }
+  .hero__inner > * { max-width: min(48vw, 560px); }
+  .hero__inner { padding-top: calc(var(--header-h) + 16px); padding-bottom: calc(var(--onda-h) + 110px); }
+  .hero .hero__titulo { font-size: clamp(2rem, 1rem + 2.6vw, 2.8rem); }
+  .slide__caption { display: none; }
+}
+
+/* CTA de compra: grande y claro */
+.invitacion__cta { min-height: 56px; font-size: 1.05rem; font-weight: 800; letter-spacing: .01em; box-shadow: 0 10px 22px -10px rgba(186, 137, 61, .9); }
+.invitacion__cta:hover { background: #EAC273; }
+.invitacion__cta-precio { font-weight: 600; opacity: .8; }
+.invitacion__cta { white-space: nowrap; }
+.hero__badge { white-space: nowrap; }
+@media (max-width: 1199px) { .invitacion__cta-precio, .hero__badge-ed { display: none; } }
+
+/* Barra fija de compra en móvil y tablet */
+.cta-movil {
+  position: fixed; z-index: 80; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: var(--sp-3);
+  padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: var(--c-petroleo-900);
+  box-shadow: 0 -8px 24px -12px rgba(0, 0, 0, .5); transform: translateY(110%); transition: transform .3s var(--ease);
+}
+.cta-movil.is-visible { transform: none; }
+.cta-movil p { margin: 0; flex: 1; color: #fff; font-size: .8rem; line-height: 1.3; }
+.cta-movil p strong { display: block; color: var(--c-dorado-claro); font-size: .95rem; }
+.cta-movil .btn { flex: none; }
+body.cta-movil-on .asesor { bottom: 84px; }
+@media (min-width: 900px) { .cta-movil { display: none; } }
 
 /* Franja de productos */
 .intro { padding-top: 0; }
