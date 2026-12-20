@@ -754,7 +754,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .relato { display: grid; gap: var(--sp-6); align-items: start; }
 @media (min-width: 1024px) { .relato { grid-template-columns: 5fr 7fr; gap: var(--sp-8); } }
 .relato__foto { position: relative; margin: 0; }
+@media (min-width: 768px) { .relato__foto .relato__insignia { right: -14px; } }
 .relato__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-lg); }
+.relato__foto .relato__insignia {
+  position: absolute; top: -18px; right: -4px; width: clamp(96px, 26%, 140px); height: auto; aspect-ratio: 1; border-radius: 0;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .35)); transform: rotate(8deg);
+}
 .relato__foto figcaption { margin-top: var(--sp-3); padding-left: var(--sp-3); border-left: 3px solid var(--c-dorado); }
 .relato__foto figcaption strong { display: block; font-size: 1rem; color: var(--c-petroleo-900); }
 .relato__foto figcaption span { font-size: .85rem; color: var(--c-gris); }
