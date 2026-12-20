@@ -405,7 +405,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   max-width: 520px; margin: 0 auto; padding: var(--sp-5); border-top: 6px solid var(--c-dorado-claro);
   border-radius: var(--r-lg); background: #fff; color: var(--c-tinta); box-shadow: 0 24px 50px -24px rgba(5, 30, 36, .55);
 }
-.invitacion__productos { display: block; width: 100%; height: auto; margin: 0 auto var(--sp-3); filter: drop-shadow(0 12px 14px rgba(23, 41, 44, .25)); }
+.invitacion__entrada { display: block; width: 100%; height: auto; margin: 0 auto var(--sp-4); border-radius: 6px; box-shadow: 0 12px 24px -10px rgba(5, 30, 36, .5); transform: rotate(-1.5deg); }
 .invitacion__fecha { display: inline-block; margin: 0 0 var(--sp-2); padding: .3rem .7rem; border-radius: var(--r-sm); background: var(--c-petroleo-900); color: var(--c-dorado-claro); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .invitacion__precios { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); margin: 0 0 var(--sp-4); }
 .invitacion__precios p { margin: 0; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--c-borde); border-radius: var(--r-md); }
@@ -424,7 +424,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
     bottom: calc(100% + var(--onda-h) + 76px);
   }
   .invitacion__card { max-width: none; padding: var(--sp-4) var(--sp-5) var(--sp-4); }
-  .invitacion__productos { width: 94%; margin-top: -72px; } /* los productos "asoman" sobre la tarjeta */
+  .invitacion__entrada { width: 108%; max-width: none; margin: -56px -4% var(--sp-4); } /* la entrada "asoma" sobre la tarjeta */
   .hero__inner > * { max-width: min(50vw, 620px); }
   /* El rótulo de la ciudad pasa abajo a la izquierda para no chocar con la tarjeta */
   .slide__caption {
@@ -438,11 +438,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 /* Escritorio de altura media: sin la imagen de productos para que la tarjeta quepa */
 @media (min-width: 1024px) and (min-height: 700px) and (max-height: 999px) {
-  .invitacion__productos { display: none; }
+  .invitacion__entrada { width: 64%; margin: 0 auto var(--sp-3); transform: none; }
+  .invitacion__fecha { display: none; }
+  .invitacion__card { padding-top: var(--sp-4); }
+  .invitacion__precios { display: none; } /* la entrada ya muestra los precios */
 }
 /* Escritorio bajo (laptops): tarjeta compacta, sin imagen de productos ni etiqueta de fecha */
 @media (min-width: 1024px) and (min-height: 700px) and (max-height: 879px) {
-  .invitacion__productos, .invitacion__fecha { display: none; }
+  .invitacion__fecha { display: none; }
+  .invitacion__entrada { width: 52%; margin: 0 auto var(--sp-2); transform: none; }
   .invitacion__card { padding: var(--sp-4) var(--sp-5); }
   .invitacion__titulo { font-size: 1.15rem; margin-bottom: var(--sp-3); }
   .invitacion__precios { margin-bottom: var(--sp-3); }
