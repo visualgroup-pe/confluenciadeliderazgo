@@ -1246,3 +1246,59 @@ body.cta-movil-on .asesor { bottom: 84px; }
   .franja__pista { animation: none; }
 }
 
+
+/* ---------- Portada: texto con más fuerza ---------- */
+.hero .hero__titulo { max-width: none; margin-bottom: var(--sp-3); line-height: 1.02; }
+@media (min-width: 768px) { .hero .hero__titulo { font-size: clamp(2.6rem, 1.2rem + 3vw, 4.2rem); } }
+@media (min-width: 768px) and (max-height: 879px) { .hero .hero__titulo { font-size: clamp(2.2rem, 1rem + 2.4vw, 3.1rem); } }
+.hero__titulo-pre { display: block; margin-bottom: .2em; font-size: .46em; font-weight: 600; letter-spacing: .01em; color: #fff; }
+.hero__titulo em {
+  display: block; text-transform: uppercase; letter-spacing: -.02em; font-weight: 800;
+  background: linear-gradient(180deg, #FBE7B0 0%, #E0B35A 45%, #B8862F 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 3px 14px rgba(0, 0, 0, .45));
+}
+.hero__oferta { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--sp-3); margin: 0 0 var(--sp-3); }
+.hero__fechas { display: flex; align-items: center; gap: 6px; margin: 0; padding: 8px 12px; border-radius: var(--r-md); background: rgba(5, 30, 36, .72); border: 1px solid rgba(255, 255, 255, .18); }
+.hero__dia { display: grid; place-items: center; width: 44px; height: 48px; border-radius: 6px; background: #fff; color: var(--c-petroleo-900); font-size: 1.5rem; font-weight: 800; line-height: 1; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12); }
+.hero__mes { margin-left: 6px; font-size: .78rem; font-weight: 800; line-height: 1.15; letter-spacing: .1em; text-transform: uppercase; color: var(--c-dorado-claro); }
+.hero__precio {
+  position: relative; display: grid; grid-template-columns: auto auto; grid-template-rows: auto auto; column-gap: 12px; align-items: center; margin: 0;
+  padding: 8px 18px 8px 16px; border-radius: var(--r-md); color: var(--c-marino-900);
+  background: linear-gradient(135deg, #F6D88C 0%, #E0B35A 55%, #C9963E 100%); box-shadow: 0 12px 26px -10px rgba(224, 179, 90, .75);
+  overflow: hidden;
+}
+.hero__precio::after { /* destello */
+  content: ""; position: absolute; top: -30%; bottom: -30%; left: -50%; width: 35%; transform: skewX(-18deg);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .7), rgba(255, 255, 255, 0)); animation: destello-entrada 4.5s ease-in-out infinite;
+}
+.hero__precio-etq { grid-column: 1; grid-row: 1; font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.hero__precio-num { grid-column: 1; grid-row: 2; font-size: 2.1rem; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+.hero__precio-antes { grid-column: 2; grid-row: 1 / span 2; font-size: .85rem; font-weight: 600; line-height: 1.2; opacity: .85; }
+.hero__precio-antes s { display: block; font-size: 1.05rem; font-weight: 700; text-decoration-thickness: 2px; }
+.hero__cuenta { margin: 0 0 var(--sp-4); font-size: .95rem; color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+.hero__cuenta strong { display: inline-block; min-width: 2ch; padding: 0 6px; border-radius: 4px; background: var(--c-dorado-claro); color: var(--c-marino-900); font-weight: 800; text-shadow: none; }
+.hero__expositores { display: flex; align-items: center; gap: var(--sp-3); margin: 0 0 var(--sp-4); color: #fff; font-size: .9rem; text-decoration: none; text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+.hero__expositores:hover { color: var(--c-dorado-claro); }
+.hero__expositores strong { color: var(--c-dorado-claro); }
+.hero__avatares { display: flex; flex: none; }
+.hero__avatares img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; border: 2px solid var(--c-dorado-claro); background: #0b3b40; }
+.hero__avatares img + img { margin-left: -12px; }
+@media (prefers-reduced-motion: reduce) { .hero__precio::after { display: none; } }
+@media (max-width: 479px) {
+  .hero__titulo-pre { font-size: .5em; }
+  .hero__dia { width: 36px; height: 40px; font-size: 1.2rem; }
+  .hero__precio-num { font-size: 1.6rem; }
+  .hero__expositores, .hero__cuenta { display: none; }
+  .hero__oferta { gap: var(--sp-2); }
+}
+/* Pantallas de altura media/baja: compacto */
+@media (min-width: 768px) and (max-height: 879px) {
+  .hero__dia { width: 38px; height: 42px; font-size: 1.25rem; }
+  .hero__precio-num { font-size: 1.7rem; }
+  .hero__expositores { display: none; }
+  .hero__cuenta { margin-bottom: var(--sp-3); }
+}
+@media (min-width: 768px) and (max-height: 699px) {
+  .hero__cuenta { display: none; }
+  .hero__lema { display: none; }
+}

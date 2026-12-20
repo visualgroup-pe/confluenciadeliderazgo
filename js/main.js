@@ -702,6 +702,17 @@ const ASESOR = {
     new IntersectionObserver((en) => { cardVisible = en[0].isIntersecting; actualizar(); }).observe(cardInv);
   }
 
+  /* ---------- 13. CUENTA REGRESIVA AL EVENTO (26 de marzo de 2027, hora de Perú) ---------- */
+  const cuenta = $('#cuenta-regresiva');
+  if (cuenta) {
+    const inicio = new Date('2027-03-26T09:00:00-05:00');
+    const dias = Math.ceil((inicio - new Date()) / 86400000);
+    if (dias > 0) {
+      $('[data-cuenta]', cuenta).textContent = dias;
+      cuenta.hidden = false;
+    }
+  }
+
   /* ---------- 9. ENLACES DE WHATSAPP CON MENSAJE PREDEFINIDO ---------- */
   $$('[data-wa-mensaje]').forEach((a) => {
     const msg = WHATSAPP_MENSAJES[a.dataset.waMensaje];

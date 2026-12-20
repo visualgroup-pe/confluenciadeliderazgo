@@ -36,8 +36,8 @@
         imagesrcset="assets/img/eventos/hero/banderas-ciudades-dxn-960.webp 960w, assets/img/eventos/hero/banderas-ciudades-dxn-1920.webp 1920w"
         imagesizes="100vw" fetchpriority="high">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261231">
-  <script src="js/main.js?v=20261231" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20270101">
+  <script src="js/main.js?v=20270101" defer></script>
 </head>
 <body>
 
@@ -224,12 +224,36 @@
     <!-- Capa fija sobre todas las slides: titular + CTA -->
     <div class="hero__inner container">
       <!-- Invitación al evento -->
-      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span><span class="hero__badge-ed">Primera edición · </span>26, 27 y 28 de marzo 2027<span class="hero__badge-lugar"> · Pichanaki</span></p>
+      <p class="hero__badge"><span class="hero__badge-punto" aria-hidden="true"></span>Primera edición<span class="hero__badge-ed"> · DXN Perú</span> · Pichanaki</p>
       <!-- BRIEF (sin número): titular principal -->
-      <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular">Estás invitado a&nbsp;la <em>Confluencia de Liderazgo</em></h1>
+      <h1 class="hero__titulo" id="titulo-hero" data-brief="hero-titular"><span class="hero__titulo-pre">Estás invitado a la</span> <em>Confluencia<br> de Liderazgo</em></h1>
       <p class="hero__lema" data-brief="hero-lema">Expandiendo el propósito con DXN</p>
-      <!-- Qué es, en una línea: deja claro que es una comunidad DXN -->
-      <p class="hero__desc" data-brief="hero-desc"><strong>DXN Perú – Pichanaki 2027.</strong> Tres días con líderes Embajador Corona y Diamante. Preventa: <strong>S/ 50</strong>.</p>
+
+      <!-- Oferta: fechas, preventa y cuenta regresiva -->
+      <div class="hero__oferta">
+        <p class="hero__fechas" aria-label="26, 27 y 28 de marzo de 2027">
+          <span class="hero__dia">26</span><span class="hero__dia">27</span><span class="hero__dia">28</span>
+          <span class="hero__mes">Marzo<br>2027</span>
+        </p>
+        <p class="hero__precio">
+          <span class="hero__precio-etq">Preventa</span>
+          <strong class="hero__precio-num">S/ 50</strong>
+          <span class="hero__precio-antes">Luego <s>S/ 70</s></span>
+        </p>
+      </div>
+      <p class="hero__cuenta" id="cuenta-regresiva" hidden>Faltan <strong data-cuenta>—</strong> días · ¡Asegura tu lugar a precio de preventa!</p>
+
+      <!-- Expositores -->
+      <a class="hero__expositores" href="#evento">
+        <span class="hero__avatares" aria-hidden="true">
+          <img src="assets/img/evento/expositores/niel-arroe.webp" width="320" height="400" alt="">
+          <img src="assets/img/evento/expositores/abel-barrera.webp" width="320" height="400" alt="">
+          <img src="assets/img/evento/expositores/tomas-rios.webp" width="320" height="400" alt="">
+          <img src="assets/img/evento/expositores/jose-luis-lima.webp" width="320" height="400" alt="">
+          <img src="assets/img/evento/expositores/ricardo-cordoba.webp" width="320" height="400" alt="">
+        </span>
+        <span>Con <strong>Embajadores Corona</strong> y <strong>Diamantes</strong> de DXN</span>
+      </a>
       <div class="hero__ctas">
         <a class="btn btn--primary btn--lg" href="#invitacion">Compra tu entrada</a>
         <a class="btn btn--ghost btn--lg" href="#evento"><svg aria-hidden="true"><use href="#i-play"/></svg>Ver el video</a>
