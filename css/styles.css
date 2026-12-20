@@ -407,9 +407,23 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 /* Entrada oficial: siempre visible, encima del formulario y del mismo ancho */
 .invitacion__entrada {
-  position: relative; z-index: 1; display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto -10px;
+  position: relative; z-index: 1; display: block; width: 100%; max-width: 520px; margin: 0 auto -10px; overflow: hidden;
   border-radius: 8px; box-shadow: 0 16px 30px -12px rgba(5, 30, 36, .6);
 }
+.invitacion__entrada-img { display: block; width: 100%; height: auto; }
+/* Destello de luz que recorre la entrada cada pocos segundos */
+.invitacion__entrada::after {
+  content: ""; position: absolute; top: -20%; bottom: -20%; left: -60%; width: 38%; pointer-events: none;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 250, 230, .25) 35%, rgba(255, 252, 240, .85) 50%, rgba(255, 250, 230, .25) 65%, rgba(255, 255, 255, 0) 100%);
+  transform: skewX(-18deg); animation: destello-entrada 4.5s ease-in-out infinite;
+}
+.invitacion__entrada::before { /* brillo dorado suave en el borde */
+  content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(224, 179, 90, .55); animation: borde-entrada 4.5s ease-in-out infinite;
+}
+@keyframes destello-entrada { 0%, 55% { left: -60%; } 85%, 100% { left: 130%; } }
+@keyframes borde-entrada { 0%, 55%, 100% { box-shadow: inset 0 0 0 1px rgba(224, 179, 90, .35); } 70% { box-shadow: inset 0 0 0 2px rgba(224, 179, 90, .95), 0 0 18px rgba(224, 179, 90, .6); } }
+@media (prefers-reduced-motion: reduce) { .invitacion__entrada::after, .invitacion__entrada::before { animation: none; display: none; } }
 .invitacion__fecha { display: inline-block; margin: 0 0 var(--sp-2); padding: .3rem .7rem; border-radius: var(--r-sm); background: var(--c-petroleo-900); color: var(--c-dorado-claro); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .invitacion__precios { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); margin: 0 0 var(--sp-4); }
 .invitacion__precios p { margin: 0; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--c-borde); border-radius: var(--r-md); }
@@ -422,6 +436,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .invitacion__form .campo label { font-size: .85rem; }
 .invitacion__ayuda { margin: var(--sp-2) 0 0; font-size: .8rem; text-align: center; color: var(--c-gris); }
 @media (min-width: 900px) {
+  .invitacion__entrada { max-width: none; }
   .invitacion {
     position: absolute; padding: 0; width: min(400px, 36vw);
     right: max(var(--gutter), calc((100% - var(--max-w)) / 2));
@@ -479,6 +494,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero__inner { padding-top: calc(var(--header-h) + 16px); padding-bottom: calc(var(--onda-h) + 110px); }
   .hero .hero__titulo { font-size: clamp(2rem, 1rem + 2.6vw, 2.8rem); }
   .slide__caption { display: none; }
+}
+@media (min-width: 900px) and (max-height: 699px) {
+  .invitacion { width: min(400px, 38vw); }
+  .invitacion__titulo { display: none; }
+  .invitacion__card { padding-top: var(--sp-4); }
 }
 
 /* CTA de compra: grande y claro */
@@ -1226,7 +1246,3 @@ body.cta-movil-on .asesor { bottom: 84px; }
   .franja__pista { animation: none; }
 }
 
-/* Pantallas muy bajas: la entrada se ve más pequeña */
-@media (min-width: 900px) and (max-height: 699px) {
-  .invitacion__entrada { width: 74%; }
-}
