@@ -810,6 +810,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .mvv__card { padding-top: var(--sp-4); border-top: 2px solid var(--c-petroleo-900); }
 .mvv__card h3 { font-size: 1.25rem; margin-bottom: var(--sp-2); }
 .mvv__card p { margin: 0; color: var(--c-gris); }
+.mvv__card p + p { margin-top: var(--sp-3); }
+.mvv__sueno { font-style: italic; color: var(--c-petroleo-900) !important; }
 .valores { display: flex; flex-wrap: wrap; gap: var(--sp-1) 0; }
 .valores li { font-family: var(--f-lectura); font-size: 1.1rem; color: var(--c-petroleo-900); }
 .valores li:not(:last-child)::after { content: "·"; margin: 0 .55rem; color: var(--c-dorado); }
