@@ -93,7 +93,7 @@ El guion está en la constante `ASESOR` de `js/main.js`. Primero pregunta qué q
 - **Tengo otra pregunta** → mensaje libre.
 
 ## Video
-`assets/video/confluencia-2027-720p.mp4` (720p, H.264 + AAC, ~16 MB) y su portada `confluencia-2027-poster.webp`. El original (.mov de 258 MB) no se sube al repositorio: GitHub no acepta archivos de más de 100 MB. Para cambiar el video, conviértelo a MP4 720p con [HandBrake](https://handbrake.fr) (preset "Fast 720p30") y reemplaza el archivo con el mismo nombre.
+`assets/video/confluencia-2027-oficial-720p.mp4` (video oficial, 720p, H.264 + AAC, ~28 MB) y su portada `confluencia-2027-oficial-poster.webp`. El original (343 MB) no se sube al repositorio: GitHub no acepta archivos de más de 100 MB. Para cambiar el video, conviértelo a MP4 720p con [HandBrake](https://handbrake.fr) (preset "Fast 720p30") y reemplaza el archivo con el mismo nombre.
 
 ## Redes sociales (sección «Síguenos»)
 Tarjetas con enlace a Instagram, TikTok y Facebook, y los videos más recientes del perfil de TikTok con el reproductor oficial: se actualizan solos cada vez que se publica un video nuevo y se cargan al llegar a la sección. Instagram y Facebook no permiten mostrar automáticamente las últimas publicaciones sin una cuenta de desarrollador de Meta.
