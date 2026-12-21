@@ -80,7 +80,7 @@ Todo está en `:root`, al inicio de `css/styles.css`:
 - Fotos de **La Merced** (640 px), **Satipo** (1000 px) y **Pichanaki** (1024 px) son de baja resolución para pantalla completa: conviene reemplazarlas por fotos de 1920 px o más.
 - La foto de **Satipo** muestra a tres mujeres reconocibles en primer plano: confirmar que hay permiso de las personas y licencia de uso de la foto.
 - Nombres y textos reales de los testimonios, y textos del brief. La galería ya usa fotos reales; para cambiarlas, edita los `<li>` de `.galeria` en `index.html`.
-- Dominio: cuando exista, poner URLs absolutas en las etiquetas Open Graph (`og:image`, `og:url`).
+- Dominio: `www.confluenciadeliderazgo.com` (archivo `CNAME`; DNS en Hostinger). No borrar `CNAME`: GitHub Pages lo usa para el dominio.
 - El aviso de privacidad es un borrador: completar datos y pedir revisión legal.
 
 ## Si los cambios no se ven en el sitio publicado
