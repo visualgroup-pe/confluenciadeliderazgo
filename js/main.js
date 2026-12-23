@@ -177,6 +177,13 @@ const ASESOR = {
       return b;
     });
 
+    // Con muchas fotos: puntos compactos y, en móvil, contador "3 / 19"
+    const contador = document.createElement('span');
+    contador.className = 'hero__contador';
+    contador.setAttribute('aria-hidden', 'true');
+    dotsWrap.appendChild(contador);
+    if (slides.length > 8) hero.classList.add('hero--muchas');
+
     // Las slides inactivas quedan ocultas para lectores de pantalla
     const marcar = () => {
       slides.forEach((s, i) => {
@@ -184,6 +191,7 @@ const ASESOR = {
         s.setAttribute('aria-hidden', activa ? 'false' : 'true');
         dots[i].setAttribute('aria-current', activa ? 'true' : 'false');
       });
+      contador.textContent = `${actual + 1} / ${slides.length}`;
     };
 
     // Barra de progreso: al terminar su animación pasa a la siguiente slide
