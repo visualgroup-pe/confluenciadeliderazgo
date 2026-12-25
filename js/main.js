@@ -15,6 +15,10 @@
    ========================================================================== */
 
 /* ---------- 0. CONFIGURACIÓN ---------- */
+// Google Analytics 4: pega aquí el ID de medición (empieza con "G-").
+// Vacío = no se carga nada y no se mide.
+const GA4_ID = '';
+
 // Número de WhatsApp: código de país + número, solo dígitos, sin "+" ni espacios.
 const WHATSAPP_NUMERO = '51960881653';
 
@@ -74,6 +78,51 @@ const ASESOR = {
   const waUrl = (texto) => `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(texto)}`;
 
   document.documentElement.classList.add('js');
+
+  /* ---------- MEDICIÓN (Google Analytics 4) ----------
+     Eventos que se envían (ver README, sección Medición):
+       cta_click      → clic en cualquier botón de compra o WhatsApp (cta, ubicacion)
+       form_start     → la persona empieza a llenar un formulario (formulario)
+       generate_lead  → envío válido de un formulario; abre WhatsApp (formulario, entrada, ciudad)
+       asesor_abrir / asesor_opcion → uso del chat del botón de WhatsApp
+       video_play     → reproduce el video oficial */
+  const track = (evento, params = {}) => {
+    if (typeof window.gtag === 'function') window.gtag('event', evento, params);
+  };
+  if (GA4_ID) {
+    const sc = document.createElement('script');
+    sc.async = true;
+    sc.src = `https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`;
+    document.head.appendChild(sc);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA4_ID);
+  }
+  // Clics en botones de acción: se detectan por destino o clase, sin tocar cada botón
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest('a, button');
+    if (!el || el.matches('.wa-flotante')) return; // el botón flotante abre el chat: se mide como asesor_abrir
+    const href = el.getAttribute('href') || '';
+    const zona = el.closest('#header') ? 'menu'
+      : el.closest('.hero') ? 'portada'
+      : el.closest('.cta-movil') ? 'barra_movil'
+      : el.closest('#asesor') ? 'asesor'
+      : (el.closest('section[id]') || {}).id || 'pagina';
+    const texto = (el.textContent || el.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    if (href === '#invitacion') track('cta_click', { cta: 'compra_tu_entrada', ubicacion: zona, texto });
+    else if (href.includes('wa.me/')) track('cta_click', { cta: 'whatsapp', ubicacion: zona, texto });
+    else if (el.matches('.invitacion__cta')) track('cta_click', { cta: 'comprar_mi_entrada', ubicacion: 'formulario', texto });
+    else if (href === '#evento') track('cta_click', { cta: 'ver_video_evento', ubicacion: zona, texto });
+  }, { capture: true });
+  // Inicio de formulario (una vez por formulario y visita)
+  document.querySelectorAll('form[data-form]').forEach((f) => {
+    f.addEventListener('focusin', () => track('form_start', { formulario: { invitacion: 'compra_entrada', unete: 'quiero_ser_parte' }[f.dataset.form] || f.dataset.form }), { once: true });
+  });
+  // Reproducción del video
+  document.querySelectorAll('#evento video').forEach((v) => {
+    v.addEventListener('play', () => track('video_play', { video: 'confluencia_2027_oficial' }), { once: true });
+  });
   $$('[data-anio]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
   /* ---------- 2. HEADER ---------- */
@@ -429,6 +478,7 @@ const ASESOR = {
       ok = mostrarError(f.entrada, 'inv-entrada-error', !f.entrada.value ? 'Elige tu entrada.' : '') && ok;
       ok = mostrarError(f.privacidad, 'inv-privacidad-error', !f.privacidad.checked ? 'Debes aceptar el aviso de privacidad.' : '') && ok;
       if (!ok) { fInv.querySelector('[aria-invalid="true"]').focus(); return; }
+      track('generate_lead', { formulario: 'compra_entrada', entrada: f.entrada.value, ciudad: f.ciudad.value });
       abrirWhatsApp(fInv, [
         '¡Hola! Quiero comprar mi entrada para la Confluencia de Liderazgo (26, 27 y 28 de marzo de 2027, Pichanaki).',
         '',
@@ -478,6 +528,7 @@ const ASESOR = {
         `• Me interesa: ${interes}`
       ];
       if (f.origen.value) lineas.push(`• Los conocí por: ${f.origen.value}`);
+      track('generate_lead', { formulario: 'quiero_ser_parte', ciudad });
       abrirWhatsApp(fUnete, lineas.join('\n'));
     });
   }
@@ -492,6 +543,7 @@ const ASESOR = {
       ok = mostrarError(f.mensaje, 'c-mensaje-error', f.mensaje.value.trim().length < 10 ? 'Cuéntanos un poco más (mínimo 10 caracteres).' : '') && ok;
       ok = mostrarError(f.privacidad, 'c-privacidad-error', !f.privacidad.checked ? 'Debes aceptar el aviso de privacidad.' : '') && ok;
       if (!ok) { fContacto.querySelector('[aria-invalid="true"]').focus(); return; }
+      track('generate_lead', { formulario: 'contacto' });
       abrirWhatsApp(fContacto, `¡Hola! Soy ${f.nombre.value.trim()}.\n\n${f.mensaje.value.trim()}`);
     });
   }
@@ -576,6 +628,7 @@ const ASESOR = {
 
     async function elegir(op) {
       if (ocupado) return;
+      if (!op.volver) track('asesor_opcion', { opcion: op.texto });
       ocupado = true;
       opciones.innerHTML = '';
       burbuja(op.texto, 'user');
@@ -604,6 +657,7 @@ const ASESOR = {
     };
 
     const abrir = () => {
+      track('asesor_abrir');
       ocultarSaludo();
       panel.hidden = false;
       raiz.classList.add('is-abierto');

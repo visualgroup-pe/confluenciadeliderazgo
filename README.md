@@ -97,3 +97,20 @@ El guion está en la constante `ASESOR` de `js/main.js`. Primero pregunta qué q
 
 ## Redes sociales (sección «Síguenos»)
 Tarjetas con enlace a Instagram, TikTok y Facebook, y los videos más recientes del perfil de TikTok con el reproductor oficial: se actualizan solos cada vez que se publica un video nuevo y se cargan al llegar a la sección. Instagram y Facebook no permiten mostrar automáticamente las últimas publicaciones sin una cuenta de desarrollador de Meta.
+
+## Medición de visitas y clics (Google Analytics 4)
+1. Crea una propiedad en https://analytics.google.com (Administrar → Crear → Propiedad → Flujo de datos «Web» con la dirección del sitio).
+2. Copia el **ID de medición** (empieza con `G-`) y pégalo en `js/main.js`, en `const GA4_ID = '';`. Cambia también el `?v=` del `<script>` en `index.html`.
+3. En Analytics → Administrar → Eventos, marca **`generate_lead`** como evento clave (conversión).
+
+Eventos que envía la web:
+| Evento | Cuándo | Datos |
+|---|---|---|
+| `page_view` (automático) | Cada visita | — |
+| `cta_click` | Clic en «Compra tu entrada», «Comprar mi entrada», WhatsApp o «Ver el video» | `cta`, `ubicacion` (menu, portada, barra_movil, asesor, sección), `texto` |
+| `form_start` | La persona empieza a llenar un formulario | `formulario` |
+| `generate_lead` | Envío válido de un formulario (se abre WhatsApp) | `formulario` (compra_entrada, quiero_ser_parte, contacto), `entrada`, `ciudad` |
+| `asesor_abrir`, `asesor_opcion` | Uso del chat del botón de WhatsApp | `opcion` |
+| `video_play` | Reproduce el video oficial | — |
+
+Para el reporte mensual: Informes → Interacción → Eventos (filtra por mes). `generate_lead` con `formulario = compra_entrada` es el número de pedidos de entrada enviados a WhatsApp. No se envían nombres ni teléfonos a Google. La web no puede saber si la persona terminó de enviar el mensaje en WhatsApp: `generate_lead` cuenta los formularios completos que abrieron WhatsApp.
