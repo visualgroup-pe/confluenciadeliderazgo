@@ -17,7 +17,7 @@
 /* ---------- 0. CONFIGURACIÓN ---------- */
 // Google Analytics 4: pega aquí el ID de medición (empieza con "G-").
 // Vacío = no se carga nada y no se mide.
-const GA4_ID = '';
+const GA4_ID = 'G-VST74V462E';
 
 // Número de WhatsApp: código de país + número, solo dígitos, sin "+" ni espacios.
 const WHATSAPP_NUMERO = '51960881653';
